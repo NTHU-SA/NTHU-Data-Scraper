@@ -1,6 +1,20 @@
 {
     "news": [
         {
+            "guid": "2086",
+            "category": "服務消息",
+            "title": "【服務異動】12/4（五）-12/7（一）校史展示區暫停開放公告",
+            "link": null,
+            "pubDate": "Wed, 18 Nov 2026 14:58:17 +0800",
+            "description": "12月4日（五）中午12:00至12月7日（二）上午10:30，總圖書館2F校史展示區配合校內工程停電措施，暫停開放使用，造成不便，敬請見諒。",
+            "author": "ycchiang@lib.nthu.edu.tw (NTHU Library 校史與特藏組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/15/services.jpg",
+                "title": "【服務異動】12/4（五）-12/7（一）校史展示區暫停開放公告",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
+        {
             "guid": "2094",
             "category": "展覽與活動",
             "title": "【活動快訊】12/2(三) 週三響時光｜妮娜‧西蒙：狂野之風",
@@ -81,20 +95,6 @@
             "image": {
                 "url": "https://www.lib.nthu.edu.tw/image/news/6/recruit.jpg",
                 "title": "【徵才資訊】清華大學總圖書館櫃台工讀招募(寒假)",
-                "link": "https://www.lib.nthu.edu.tw/"
-            }
-        },
-        {
-            "guid": "2087",
-            "category": "服務消息",
-            "title": "【服務公告】11/28（六）適逢115年地方公職人員選舉與全國性公民投票，總圖書館、各分館及夜讀區閉館一日。",
-            "link": null,
-            "pubDate": "Thu, 26 Nov 2026 20:15:07 +0800",
-            "description": "11/28（六）適逢2026年地方公職人員選舉與全國性公民投票，總圖書館、各分館及夜讀區閉館一日。\n閉館期間各項線上檢索服務正常提供，還書請利用自助還書機，各項到館服務暫停，敬請提前因應。\n🌙夜讀區服務時間配合調整如下:\n📅 11/27(五)下午5:00開放至11/28(六)上午10:00。\n📅 11/29(日)下午5:00起開始服務。",
-            "author": "cir@my.nthu.edu.tw (NTHU Library 典藏閱覽組)",
-            "image": {
-                "url": "https://www.lib.nthu.edu.tw/image/news/6/services.jpg",
-                "title": "【服務公告】11/28（六）適逢115年地方公職人員選舉與全國性公民投票，總圖書館、各分館及夜讀區閉館一日。",
                 "link": "https://www.lib.nthu.edu.tw/"
             }
         },
