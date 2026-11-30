@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-11-30T20:18:27.344236+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "announcements.json",
-        "sha256": "447b15fce129501a24023dc4da26f5761de10417d228dac83e0221cdf855eba0",
-        "version": "447b15fce129501a24023dc4da26f5761de10417d228dac83e0221cdf855eba0"
+        "sha256": "06fad129193c4812354ccd087cda4530cde9d3fb5bd58e2d9c9ab9ce58960e8a",
+        "version": "06fad129193c4812354ccd087cda4530cde9d3fb5bd58e2d9c9ab9ce58960e8a"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -84,10 +84,10 @@
         "version": "f5b2143c22cf40692726bb218cae070898146e9e6bc6fbefafff46f1c336c29b"
       },
       {
-        "last_updated": "2026-11-30T00:12:15.520769+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "活動訊息_zh-tw.json",
-        "sha256": "432b7db6cef535505bddf1ccbf92e3a7ca6d05c9b530f715f254a4a59ac7b438",
-        "version": "432b7db6cef535505bddf1ccbf92e3a7ca6d05c9b530f715f254a4a59ac7b438"
+        "sha256": "a8a39523ecb06d7e833fa11a1a0ab3a7ab10bf93f9bea29c1295a3d83b448015",
+        "version": "a8a39523ecb06d7e833fa11a1a0ab3a7ab10bf93f9bea29c1295a3d83b448015"
       },
       {
         "last_updated": "2026-11-18T12:14:18.813846+08:00",
@@ -386,16 +386,16 @@
     ],
     "announcements/學務處學生住宿組(水木生活中心1樓)": [
       {
-        "last_updated": "2026-11-24T12:14:45.645816+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "Application_en.json",
-        "sha256": "53225d04c981d68fde71a1c30b39bfcf0dee66fb87fec2990f0a8e60b5a73daf",
-        "version": "53225d04c981d68fde71a1c30b39bfcf0dee66fb87fec2990f0a8e60b5a73daf"
+        "sha256": "46e688c2c0bfaec47c7a570f1def0435684d6a8dce9f879b0b87b4c104caf699",
+        "version": "46e688c2c0bfaec47c7a570f1def0435684d6a8dce9f879b0b87b4c104caf699"
       },
       {
-        "last_updated": "2026-11-24T16:16:47.799709+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "Maintenance_Construction_en.json",
-        "sha256": "b7265b80556a4198ffff55e586db0b61837678e0350ac8b5851239ea99b338b2",
-        "version": "b7265b80556a4198ffff55e586db0b61837678e0350ac8b5851239ea99b338b2"
+        "sha256": "ec901a9c57098ac58622313a9e6a620bb85fac78c3b37c1894d4c92b77f9ec6b",
+        "version": "ec901a9c57098ac58622313a9e6a620bb85fac78c3b37c1894d4c92b77f9ec6b"
       },
       {
         "last_updated": "2026-11-26T10:16:41.001165+08:00",
@@ -410,10 +410,10 @@
         "version": "2c6396594a936b3f61b5513e61a72e5143c24a8a0706f2010ab67112af43d189"
       },
       {
-        "last_updated": "2026-11-01T00:11:35.683930+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "其他_zh-tw.json",
-        "sha256": "92c0ee3ecf0d046537d7c34ce88c66c97ce73d636f21fd93251d5e8927e21f18",
-        "version": "92c0ee3ecf0d046537d7c34ce88c66c97ce73d636f21fd93251d5e8927e21f18"
+        "sha256": "554dbb348c39c8767ef6daa0131d68c09c1eef873f9ec32a8997b8933d09a134",
+        "version": "554dbb348c39c8767ef6daa0131d68c09c1eef873f9ec32a8997b8933d09a134"
       },
       {
         "last_updated": "2026-11-18T10:16:56.975929+08:00",
@@ -422,22 +422,22 @@
         "version": "356848ba6b4e011f0f3f0e519130a7b7c74feb85b20b6d226e00ce220847642c"
       },
       {
-        "last_updated": "2026-11-24T16:16:47.799709+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "宿舍施工公告_zh-tw.json",
-        "sha256": "78c842c022c8de52ba20638779406881e366e5be8f07e68e82673bcce6e7b592",
-        "version": "78c842c022c8de52ba20638779406881e366e5be8f07e68e82673bcce6e7b592"
+        "sha256": "255e90a966990484f9d3b8870967cbdc4761ec56ad8f62898b6c26dad74e2244",
+        "version": "255e90a966990484f9d3b8870967cbdc4761ec56ad8f62898b6c26dad74e2244"
       },
       {
-        "last_updated": "2026-11-26T14:20:59.793712+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "活動_會議_zh-tw.json",
-        "sha256": "a0c8e2635d597021f3f2de0dc902808a34deac98685a098a8d3d055486182bbe",
-        "version": "a0c8e2635d597021f3f2de0dc902808a34deac98685a098a8d3d055486182bbe"
+        "sha256": "947edad2d3b7c0d0e1d70e4f6e25918094ff1948aa2f003ee7b8283feb2258d5",
+        "version": "947edad2d3b7c0d0e1d70e4f6e25918094ff1948aa2f003ee7b8283feb2258d5"
       },
       {
-        "last_updated": "2026-11-24T12:14:45.645816+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "申請_zh-tw.json",
-        "sha256": "22c59e9b67866f199d244a0416bceb72e91b691c0b602c9a711e3d1b18ec3a55",
-        "version": "22c59e9b67866f199d244a0416bceb72e91b691c0b602c9a711e3d1b18ec3a55"
+        "sha256": "461c19d27fcb6d67e99640bbd9e263d7c70fed3400ecbc4435001e9826c232ad",
+        "version": "461c19d27fcb6d67e99640bbd9e263d7c70fed3400ecbc4435001e9826c232ad"
       }
     ],
     "announcements/學務處校園安全中心(水木生活中心2樓)": [
@@ -494,10 +494,10 @@
         "version": "ef83d4181493c53a523e3746b56d1ce4ad31065301ac47180e79eff060f9c13a"
       },
       {
-        "last_updated": "2026-11-20T00:13:14.257418+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "公告_zh-tw.json",
-        "sha256": "659c8e2d41d620fc561cf0a84f1c63e6724f7403076811af6ee3b72d436a4c66",
-        "version": "659c8e2d41d620fc561cf0a84f1c63e6724f7403076811af6ee3b72d436a4c66"
+        "sha256": "3470e7718698b3f4d99b41e857da15d03d8d549e25eba8cc026c910a8a133417",
+        "version": "3470e7718698b3f4d99b41e857da15d03d8d549e25eba8cc026c910a8a133417"
       },
       {
         "last_updated": "2026-11-30T00:12:15.520769+08:00",
@@ -834,10 +834,10 @@
         "version": "7c2396a486c53a56737ef1a879397d1e8fba919dfe5b1f687538ddadcdfc3029"
       },
       {
-        "last_updated": "2026-11-19T16:16:40.324162+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "博士班最新公告_zh-tw.json",
-        "sha256": "ea17b08c3b60fb6aebd6eedabf5aa4e926c6f98a93392c85682d59d8919a736d",
-        "version": "ea17b08c3b60fb6aebd6eedabf5aa4e926c6f98a93392c85682d59d8919a736d"
+        "sha256": "1074871037d8c2842abbe714c89a2b4f9a5682105242d6aabbe86759b587add6",
+        "version": "1074871037d8c2842abbe714c89a2b4f9a5682105242d6aabbe86759b587add6"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -2244,10 +2244,10 @@
         "version": "a2dcf1055e131f76506c8fcd5c371c091eaf070b3020dfd130ae2161111dde17"
       },
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "實習_徵才訊息_zh-tw.json",
-        "sha256": "f3fbd2c8bc154e0c05d3201843e04ec8f7057b1344faa40d390d8afb0cb9a1db",
-        "version": "f3fbd2c8bc154e0c05d3201843e04ec8f7057b1344faa40d390d8afb0cb9a1db"
+        "sha256": "62a9187646de9547710fa826f1fd31e4f203ada8faab57dfe3dc02a2b068bd1f",
+        "version": "62a9187646de9547710fa826f1fd31e4f203ada8faab57dfe3dc02a2b068bd1f"
       },
       {
         "last_updated": "2026-11-20T12:14:38.518134+08:00",
@@ -2262,10 +2262,10 @@
         "version": "3041f3f6c113ce167af91e4c1bc9af17eb89b1573b41ebfbc1b3410b8f8bd159"
       },
       {
-        "last_updated": "2026-11-25T10:17:26.440433+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "活動公告_zh-tw.json",
-        "sha256": "ca86f80e1c2e0d6bf5866ad00b4eb351b261418c94463c6f48ddfdc5af4ffa95",
-        "version": "ca86f80e1c2e0d6bf5866ad00b4eb351b261418c94463c6f48ddfdc5af4ffa95"
+        "sha256": "a71e2083afbb43444c7b2456678a5422ad5180a8e32545371d0bc4e38c6b85e3",
+        "version": "a71e2083afbb43444c7b2456678a5422ad5180a8e32545371d0bc4e38c6b85e3"
       },
       {
         "last_updated": "2026-11-20T12:14:38.518134+08:00",
@@ -2422,10 +2422,10 @@
     ],
     "announcements/總務處駐衛警察隊": [
       {
-        "last_updated": "2026-11-10T12:14:08.337984+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "9bcedde12b145129fc81aa3d9b6af1a669085fe3c26ddc119bac9db382d81003",
-        "version": "9bcedde12b145129fc81aa3d9b6af1a669085fe3c26ddc119bac9db382d81003"
+        "sha256": "1978740cc6b7de6876992b6c00a211467aa27cd01ae5dd564314445b823fc34c",
+        "version": "1978740cc6b7de6876992b6c00a211467aa27cd01ae5dd564314445b823fc34c"
       }
     ],
     "announcements/藝文總中心": [
@@ -2974,10 +2974,10 @@
         "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-11-30T12:16:30.480756+08:00",
+        "last_updated": "2026-12-01T00:14:18.806906+08:00",
         "name": "rss.json",
-        "sha256": "1dbb678f85f62847f7e8063f1085375d6c05d954eec889d533d55095d5a2fe78",
-        "version": "1dbb678f85f62847f7e8063f1085375d6c05d954eec889d533d55095d5a2fe78"
+        "sha256": "1370bf9d81c006db83093b3936786f2840737c33b760031018303281533d23ac",
+        "version": "1370bf9d81c006db83093b3936786f2840737c33b760031018303281533d23ac"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-30T20:18:27.344236+08:00"
+  "last_updated": "2026-12-01T00:14:18.806906+08:00"
 }
