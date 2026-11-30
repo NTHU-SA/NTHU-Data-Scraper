@@ -10343,16 +10343,16 @@
                 "all_day": true
             },
             {
-                "id": "c4e3227fd04e8e8e",
-                "title": "夜讀區 Moonlight Study Area 17:00-23:00",
+                "id": "e0732f247a58d739",
+                "title": "❌ CLOSED Main Library (including the Moonlight Study Area) is closed for facility maintenance and preparatory work for a scheduled power outage.",
                 "description": null,
                 "start": "2027-01-02",
                 "end": "2027-01-03",
                 "all_day": true
             },
             {
-                "id": "8d50fc73f228b27f",
-                "title": "總圖 Main Library 10:00-18:00",
+                "id": "c4e3227fd04e8e8e",
+                "title": "❌CLOSED 總圖館內整備及停電前置作業，閉館(含夜讀區)",
                 "description": null,
                 "start": "2027-01-02",
                 "end": "2027-01-03",
@@ -15647,7 +15647,7 @@
                 "all_day": true
             },
             {
-                "id": "b4419f362c8a098d",
+                "id": "7218fe9ad688e4de",
                 "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
                 "description": null,
                 "start": "2027-12-06",
@@ -15655,7 +15655,7 @@
                 "all_day": true
             },
             {
-                "id": "7218fe9ad688e4de",
+                "id": "b4419f362c8a098d",
                 "title": "總圖 Main Library 08:00-22:00",
                 "description": null,
                 "start": "2027-12-06",
@@ -15951,6 +15951,14 @@
                 "all_day": true
             },
             {
+                "id": "93f516d418f82fd4",
+                "title": "夜讀區_17:00恢復服務 Moonlight Study Area - Normal hours resume at 17:00",
+                "description": null,
+                "start": "2027-12-26",
+                "end": "2027-12-27",
+                "all_day": true
+            },
+            {
                 "id": "92a57b56b3ac7942",
                 "title": "總圖 Main Library 10:00-18:00",
                 "description": null,
@@ -15960,6 +15968,14 @@
             },
             {
                 "id": "742866d622ec8181",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "description": null,
+                "start": "2027-12-27",
+                "end": "2027-12-28",
+                "all_day": true
+            },
+            {
+                "id": "7a6f10636af76fb2",
                 "title": "總圖 Main Library 08:00-20:00",
                 "description": null,
                 "start": "2027-12-27",
@@ -15968,6 +15984,14 @@
             },
             {
                 "id": "d076ce3dc7335c85",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "description": null,
+                "start": "2027-12-28",
+                "end": "2027-12-29",
+                "all_day": true
+            },
+            {
+                "id": "4841cb6baa4a8e3c",
                 "title": "總圖 Main Library 08:00-20:00",
                 "description": null,
                 "start": "2027-12-28",
@@ -15976,6 +16000,14 @@
             },
             {
                 "id": "951f88d64aa8269e",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "description": null,
+                "start": "2027-12-29",
+                "end": "2027-12-30",
+                "all_day": true
+            },
+            {
+                "id": "ee4613a9e92dd165",
                 "title": "總圖 Main Library 08:00-20:00",
                 "description": null,
                 "start": "2027-12-29",
@@ -15984,10 +16016,26 @@
             },
             {
                 "id": "5904fb9fbbd8840d",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "description": null,
+                "start": "2027-12-30",
+                "end": "2027-12-31",
+                "all_day": true
+            },
+            {
+                "id": "c935cc7815013b7a",
                 "title": "總圖 Main Library 08:00-20:00",
                 "description": null,
                 "start": "2027-12-30",
                 "end": "2027-12-31",
+                "all_day": true
+            },
+            {
+                "id": "d504899484f71ccb",
+                "title": "❌夜讀區_12:00起閉館-元旦-補假 Moonlight Study Area - Closed from 09:00 CLOSED (New Year's Day - Adjusted holiday)",
+                "description": null,
+                "start": "2027-12-31",
+                "end": "2028-01-01",
                 "all_day": true
             }
         ]
