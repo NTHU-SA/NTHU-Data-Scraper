@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-11-30T14:29:32.482870+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "announcements.json",
-        "sha256": "2dc35263df57bf029fe3394d8fc89855609789755faa100964ac57e622250b9a",
-        "version": "2dc35263df57bf029fe3394d8fc89855609789755faa100964ac57e622250b9a"
+        "sha256": "c8bbcf25b8f2aba5ea86f3223b9c9ecb976367ed286cb9ab476fd15d01508c49",
+        "version": "c8bbcf25b8f2aba5ea86f3223b9c9ecb976367ed286cb9ab476fd15d01508c49"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-11-30T12:16:30.480756+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "dining.json",
-        "sha256": "0fa8968228e3e42a9a7e397d97760edf4b1702030c2bcd62833b13a4154ec81b",
-        "version": "0fa8968228e3e42a9a7e397d97760edf4b1702030c2bcd62833b13a4154ec81b"
+        "sha256": "e8cd4c820f907912c642a5caed7499e9ae60f7455e0c40495dd5413b127ae2ee",
+        "version": "e8cd4c820f907912c642a5caed7499e9ae60f7455e0c40495dd5413b127ae2ee"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -628,10 +628,10 @@
         "version": "0b4a1efe8374cbe13b4ee2d9260311dd8e7e8d8259eac45b54fc365eb74cb01a"
       },
       {
-        "last_updated": "2026-11-24T16:16:47.799709+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "24c70e1cf0f15c1ab1dd4ab582c5da53ed707055a6e3201e55f7d6c522d75442",
-        "version": "24c70e1cf0f15c1ab1dd4ab582c5da53ed707055a6e3201e55f7d6c522d75442"
+        "sha256": "c7509fc05af2ab8b0f565224b87f6546fe72d99f16bd31248fa019b74d489d42",
+        "version": "c7509fc05af2ab8b0f565224b87f6546fe72d99f16bd31248fa019b74d489d42"
       }
     ],
     "announcements/工學院工學院學士班": [
@@ -778,10 +778,10 @@
     ],
     "announcements/師資培育中心": [
       {
-        "last_updated": "2026-11-30T14:29:32.482870+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "徵才_研習_zh-tw.json",
-        "sha256": "d3df925dc7a9ce4bced4bef6791e61199e1b7401a0a988ebd0d929fe17db91c1",
-        "version": "d3df925dc7a9ce4bced4bef6791e61199e1b7401a0a988ebd0d929fe17db91c1"
+        "sha256": "0d1955a4adbe4624b46eaec4deb7deac17cffde637bc5b95fbed6cd5e47be0cc",
+        "version": "0d1955a4adbe4624b46eaec4deb7deac17cffde637bc5b95fbed6cd5e47be0cc"
       },
       {
         "last_updated": "2026-11-27T12:14:26.693516+08:00",
@@ -1392,10 +1392,10 @@
     ],
     "announcements/清華學院體育室": [
       {
-        "last_updated": "2026-11-30T00:12:15.520769+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "最新消息 NEWS_zh-tw.json",
-        "sha256": "3103f254823fd915c755c1fee4e80576707fb95e6d42a744b44dc74f60c8a331",
-        "version": "3103f254823fd915c755c1fee4e80576707fb95e6d42a744b44dc74f60c8a331"
+        "sha256": "07d5335c7e982581db190cc17d7d8f367dc9362efb5d9e148a308913afb6da4c",
+        "version": "07d5335c7e982581db190cc17d7d8f367dc9362efb5d9e148a308913afb6da4c"
       }
     ],
     "announcements/理學院物理學系": [
@@ -2068,10 +2068,10 @@
         "version": "385606c42ed80885a72f5f3f6a0e33de9619c58907a1ded3ddf98eae59ad7075"
       },
       {
-        "last_updated": "2026-11-19T12:14:15.279002+08:00",
+        "last_updated": "2026-11-30T16:19:18.298811+08:00",
         "name": "系務公告_zh-tw.json",
-        "sha256": "ae803e2959c14431eea4106ea34dcfec5c8ceb95e92c3fe95349f666ce753dee",
-        "version": "ae803e2959c14431eea4106ea34dcfec5c8ceb95e92c3fe95349f666ce753dee"
+        "sha256": "d3e880e48f702be041c3c6225627abdf5ceee87756b144e686aa7a63d3914a9d",
+        "version": "d3e880e48f702be041c3c6225627abdf5ceee87756b144e686aa7a63d3914a9d"
       },
       {
         "last_updated": "2026-10-13T20:31:16.453406+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-30T14:29:32.482870+08:00"
+  "last_updated": "2026-11-30T16:19:18.298811+08:00"
 }
