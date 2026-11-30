@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-11-30T00:12:15.520769+08:00",
+        "last_updated": "2026-11-30T08:34:31.588886+08:00",
         "name": "announcements.json",
-        "sha256": "e030e24ba78a31d2b18991347cd70263a7d02d9a40711ccefe6ff1c3f07c6fa6",
-        "version": "e030e24ba78a31d2b18991347cd70263a7d02d9a40711ccefe6ff1c3f07c6fa6"
+        "sha256": "7d3bbb9d8ba7ca31cb3148c33759f0b4b32830364e131026b77d5ced48e98c66",
+        "version": "7d3bbb9d8ba7ca31cb3148c33759f0b4b32830364e131026b77d5ced48e98c66"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1400,10 +1400,10 @@
     ],
     "announcements/理學院物理學系": [
       {
-        "last_updated": "2026-11-27T14:21:14.750764+08:00",
+        "last_updated": "2026-11-30T08:34:31.588886+08:00",
         "name": "All seminar_en.json",
-        "sha256": "739319024df3fc5f64a27807b250dd44c5733b21538ce6d7a55dfea1b40f0090",
-        "version": "739319024df3fc5f64a27807b250dd44c5733b21538ce6d7a55dfea1b40f0090"
+        "sha256": "2e718a9fb4995bc2a47f673489867ced540ed2f235119c5425dd89784267a9eb",
+        "version": "2e718a9fb4995bc2a47f673489867ced540ed2f235119c5425dd89784267a9eb"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1424,10 +1424,10 @@
         "version": "b2543a915259995a541c62af7bee61163e05bd0baeb94edd1b8aabe23100c58a"
       },
       {
-        "last_updated": "2026-11-27T14:21:14.750764+08:00",
+        "last_updated": "2026-11-30T08:34:31.588886+08:00",
         "name": "所有演講_zh-tw.json",
-        "sha256": "17f09c350bb5aa74c4089885bd3852aaaf97f646d7188367f77b0b7dcd5740fc",
-        "version": "17f09c350bb5aa74c4089885bd3852aaaf97f646d7188367f77b0b7dcd5740fc"
+        "sha256": "54142b2ece1ed966c2119c772594988413ff069ff9a913f213e5937014fb2d81",
+        "version": "54142b2ece1ed966c2119c772594988413ff069ff9a913f213e5937014fb2d81"
       },
       {
         "last_updated": "2026-11-20T14:20:44.496593+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-30T00:12:15.520769+08:00"
+  "last_updated": "2026-11-30T08:34:31.588886+08:00"
 }
