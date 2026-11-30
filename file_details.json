@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "announcements.json",
-        "sha256": "156cc83cbb0bc4ae346e81882c6148b362f33a6f09d7be35cdf07885b3e3a0b0",
-        "version": "156cc83cbb0bc4ae346e81882c6148b362f33a6f09d7be35cdf07885b3e3a0b0"
+        "sha256": "3c2e228c02fadb8fff1795087e508eb3265824ffa773300ffd5a192fb20768f6",
+        "version": "3c2e228c02fadb8fff1795087e508eb3265824ffa773300ffd5a192fb20768f6"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "dining.json",
-        "sha256": "6bb0d431d5656bbe7b41b55bd68ab4d9f60d90eb933db24b93ecb244783576b2",
-        "version": "6bb0d431d5656bbe7b41b55bd68ab4d9f60d90eb933db24b93ecb244783576b2"
+        "sha256": "0fa8968228e3e42a9a7e397d97760edf4b1702030c2bcd62833b13a4154ec81b",
+        "version": "0fa8968228e3e42a9a7e397d97760edf4b1702030c2bcd62833b13a4154ec81b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -176,22 +176,22 @@
         "version": "169a6a23aee8e400470c537d04a889e10fd74674bf95c1f2e1179e760f31eae6"
       },
       {
-        "last_updated": "2026-11-02T18:13:07.209909+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "8640524480eb8680cf18ff29093cd258b50bd6d0178ff637703b73e1798cbe17",
-        "version": "8640524480eb8680cf18ff29093cd258b50bd6d0178ff637703b73e1798cbe17"
+        "sha256": "e9ef483fc2cfc3f79d3b06bd1439563cd371e86c45c77c556b500b4693a63ee8",
+        "version": "e9ef483fc2cfc3f79d3b06bd1439563cd371e86c45c77c556b500b4693a63ee8"
       },
       {
-        "last_updated": "2026-11-19T16:16:40.324162+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "榜單_榮譽榜_zh-tw.json",
-        "sha256": "da0e409e29ad8d573f68e61361e5d12824b853d385df471eb8bae934255d0b37",
-        "version": "da0e409e29ad8d573f68e61361e5d12824b853d385df471eb8bae934255d0b37"
+        "sha256": "8a4bea519f2eac1c7fac47010e0002ffa334b0dc8376e08a4a6eddfb9f11d930",
+        "version": "8a4bea519f2eac1c7fac47010e0002ffa334b0dc8376e08a4a6eddfb9f11d930"
       },
       {
-        "last_updated": "2026-11-19T16:16:40.324162+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "系所消息_zh-tw.json",
-        "sha256": "3d6f57433ea273944d84ec7376d04c5d98c1972b0004df29ee9a8ab8a282be9e",
-        "version": "3d6f57433ea273944d84ec7376d04c5d98c1972b0004df29ee9a8ab8a282be9e"
+        "sha256": "57fd1ee2ee4fa70cd58934e7e3dbdeee7349e4d006b728755049b38f540ee9a2",
+        "version": "57fd1ee2ee4fa70cd58934e7e3dbdeee7349e4d006b728755049b38f540ee9a2"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -474,16 +474,16 @@
         "version": "e1e972e04c83819fff6ad646c317a2ad9b68ae36127a5f6249110e8cb22ac65f"
       },
       {
-        "last_updated": "2026-11-27T16:16:41.714630+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "498e8675aad6032c4c92b2a8f012a200053b4f3b477e09413ca2a76d9eed1e4b",
-        "version": "498e8675aad6032c4c92b2a8f012a200053b4f3b477e09413ca2a76d9eed1e4b"
+        "sha256": "da30a0be5175ba364494909595372fef1325445d6d047568cd5e6d7790bd3db1",
+        "version": "da30a0be5175ba364494909595372fef1325445d6d047568cd5e6d7790bd3db1"
       },
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "申請_zh-tw.json",
-        "sha256": "7d149aeed73663765ce391385de17a2b86b8cc984a39ad5e233cd1f90b81ac16",
-        "version": "7d149aeed73663765ce391385de17a2b86b8cc984a39ad5e233cd1f90b81ac16"
+        "sha256": "aca14f6f7499b9dc742fe6c5f36db25f44477a1eb0caca7b10cb86e525cc807f",
+        "version": "aca14f6f7499b9dc742fe6c5f36db25f44477a1eb0caca7b10cb86e525cc807f"
       }
     ],
     "announcements/學務處衛生保健組(醫輔大樓1樓)": [
@@ -526,16 +526,16 @@
         "version": "ce0fb1be90105c20d3d74ceb608562d513840ed45d123b76764d5376edbb17c3"
       },
       {
-        "last_updated": "2026-11-27T18:12:23.548033+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "f589e38b2f868deace341acb9728d1ac8b79d6dbc59b9497ccd7764cb38ef2e8",
-        "version": "f589e38b2f868deace341acb9728d1ac8b79d6dbc59b9497ccd7764cb38ef2e8"
+        "sha256": "c4e45459c2691f562d72fa4b7ffa18751d35fad7aa4d5088e681753fbf964510",
+        "version": "c4e45459c2691f562d72fa4b7ffa18751d35fad7aa4d5088e681753fbf964510"
       },
       {
-        "last_updated": "2026-10-03T02:54:31.558374+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "獲獎資訊_zh-tw.json",
-        "sha256": "84790cdcd82ab2f183b6f270db212b39056ecb7cee1085163e229241c6dfb600",
-        "version": "84790cdcd82ab2f183b6f270db212b39056ecb7cee1085163e229241c6dfb600"
+        "sha256": "6858ef0f9d171b986b4208f85dc3e3c2e39f49e1e51b1ad0ceb4200528dc45aa",
+        "version": "6858ef0f9d171b986b4208f85dc3e3c2e39f49e1e51b1ad0ceb4200528dc45aa"
       },
       {
         "last_updated": "2026-11-30T00:12:15.520769+08:00",
@@ -1204,10 +1204,10 @@
         "version": "8031209a199d0d4cf36f23cfb05d6755ff815acbebbac598ca0ded078e43050b"
       },
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "43db7adabc0302df9e48410b45957d643f961506c0e4ffcd28e3d54d1b8cb85a",
-        "version": "43db7adabc0302df9e48410b45957d643f961506c0e4ffcd28e3d54d1b8cb85a"
+        "sha256": "182b72943c8092da31b8515e0e69417bfb10302c23e1585c6a7784390cad7abe",
+        "version": "182b72943c8092da31b8515e0e69417bfb10302c23e1585c6a7784390cad7abe"
       },
       {
         "last_updated": "2026-11-25T08:31:03.956536+08:00",
@@ -1688,10 +1688,10 @@
     ],
     "announcements/研究發展處人文社會研究中心": [
       {
-        "last_updated": "2026-10-15T13:46:16.093604+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "最新資訊_zh-tw.json",
-        "sha256": "1d07f5ac12be636ca4f6aa111c9a29ce5a9079237bceaa6266bf4b186d328f8e",
-        "version": "1d07f5ac12be636ca4f6aa111c9a29ce5a9079237bceaa6266bf4b186d328f8e"
+        "sha256": "8787b5568146b9e5b0c6367a3f34ca230e83779b378b510081c3e108c8278dcb",
+        "version": "8787b5568146b9e5b0c6367a3f34ca230e83779b378b510081c3e108c8278dcb"
       }
     ],
     "announcements/研究發展處當代中國研究中心": [
@@ -2968,16 +2968,16 @@
     ],
     "libraries": [
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "calendars.json",
-        "sha256": "ee3ccd187c0456a48a0989cfaa722fa69ee63f9e017ee638d7de996cbfa481b8",
-        "version": "ee3ccd187c0456a48a0989cfaa722fa69ee63f9e017ee638d7de996cbfa481b8"
+        "sha256": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a",
+        "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-11-30T12:16:30.480756+08:00",
         "name": "rss.json",
-        "sha256": "c884543e254cd2ce48198a20d3184e2c9d9e29deca8400d1ab317cd5675821be",
-        "version": "c884543e254cd2ce48198a20d3184e2c9d9e29deca8400d1ab317cd5675821be"
+        "sha256": "1dbb678f85f62847f7e8063f1085375d6c05d954eec889d533d55095d5a2fe78",
+        "version": "1dbb678f85f62847f7e8063f1085375d6c05d954eec889d533d55095d5a2fe78"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-11-30T10:18:40.021958+08:00"
+  "last_updated": "2026-11-30T12:16:30.480756+08:00"
 }

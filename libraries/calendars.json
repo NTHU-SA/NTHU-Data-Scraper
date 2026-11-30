@@ -10359,8 +10359,8 @@
                 "all_day": true
             },
             {
-                "id": "29ed6810b2a2a54b",
-                "title": "❌CLOSED 夜讀區停電閉館Moonlight Study Area Closure : Scheduled Power Outage",
+                "id": "2ec1421e7ef9a218",
+                "title": "❌CLOSED  Main Library Closure Due to Scheduled Power Outage (including the Moonlight Study Area)",
                 "description": null,
                 "start": "2027-01-03",
                 "end": "2027-01-04",
@@ -10368,7 +10368,7 @@
             },
             {
                 "id": "055113505c77e559",
-                "title": "❌CLOSED 總圖停電閉館Main Library Closure : Scheduled Power Outage",
+                "title": "❌CLOSED 總圖停電閉館（含夜讀區）",
                 "description": null,
                 "start": "2027-01-03",
                 "end": "2027-01-04",
@@ -11776,7 +11776,7 @@
             },
             {
                 "id": "166e0430ce702483",
-                "title": "❌CLOSED12:00兒童節-補假(Children's Day - Adjusted holiday)",
+                "title": "❌CLOSED兒童節-補假(Children's Day - Adjusted holiday)",
                 "description": null,
                 "start": "2027-04-06",
                 "end": "2027-04-07",
@@ -14992,7 +14992,7 @@
             },
             {
                 "id": "28147983dee2270b",
-                "title": "夜讀區 _期中考 Moonlight Study Area - Midterm Season 13:30～隔日(Next Day)12:00",
+                "title": "夜讀區_期中考13:30起恢復服務 Moonlight Study Area Midterm Season : Normal hours resume at 13:30",
                 "description": null,
                 "start": "2027-10-26",
                 "end": "2027-10-27",
@@ -15264,7 +15264,7 @@
             },
             {
                 "id": "881c6835596b41fb",
-                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)10:00",
                 "description": null,
                 "start": "2027-11-12",
                 "end": "2027-11-13",
@@ -15376,7 +15376,7 @@
             },
             {
                 "id": "31d469e437ade0d9",
-                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)10:00",
                 "description": null,
                 "start": "2027-11-19",
                 "end": "2027-11-20",
@@ -15488,7 +15488,7 @@
             },
             {
                 "id": "1eb4ecb8e8b56472",
-                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)10:00",
                 "description": null,
                 "start": "2027-11-26",
                 "end": "2027-11-27",
@@ -15600,7 +15600,7 @@
             },
             {
                 "id": "093f6053be1b3de8",
-                "title": "夜讀區Moonlight Study Area～隔日(Next Day)09:00",
+                "title": "夜讀區Moonlight Study Area～隔日(Next Day)10:00",
                 "description": null,
                 "start": "2027-12-03",
                 "end": "2027-12-04",
@@ -15936,7 +15936,7 @@
             },
             {
                 "id": "15511056ae5aede5",
-                "title": "❌夜讀區_12:00起閉館-行憲紀念日-補假 Moonlight Study Area - Closed from 12:00 CLOSED (Constitution Day holiday- Adjusted holiday)",
+                "title": "❌CLOSED夜讀區_12:00起閉館-行憲紀念日-補假 Moonlight Study Area - Closed from 12:00 CLOSED (Constitution Day holiday- Adjusted holiday)",
                 "description": null,
                 "start": "2027-12-24",
                 "end": "2027-12-25",
@@ -16031,8 +16031,16 @@
                 "all_day": true
             },
             {
+                "id": "fe86709b69f6e3f3",
+                "title": "❌CLOSED元旦-補假 (New Year's Day -  Adjusted holiday)",
+                "description": null,
+                "start": "2027-12-31",
+                "end": "2028-01-01",
+                "all_day": true
+            },
+            {
                 "id": "d504899484f71ccb",
-                "title": "❌夜讀區_12:00起閉館-元旦-補假 Moonlight Study Area - Closed from 09:00 CLOSED (New Year's Day - Adjusted holiday)",
+                "title": "❌夜讀區_09:00起閉館-元旦-補假 Moonlight Study Area - Closed from 09:00 CLOSED (New Year's Day - Adjusted holiday)",
                 "description": null,
                 "start": "2027-12-31",
                 "end": "2028-01-01",
