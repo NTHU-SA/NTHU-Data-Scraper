@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-01T18:16:17.538254+08:00",
+        "last_updated": "2026-12-01T22:15:39.580669+08:00",
         "name": "announcements.json",
-        "sha256": "5ba02878aa28d74a95b634ed3db1b9af446824fc099c2ff91af1f85a1d6e8771",
-        "version": "5ba02878aa28d74a95b634ed3db1b9af446824fc099c2ff91af1f85a1d6e8771"
+        "sha256": "1ecc2d0d5176327f23c924566b41b96fd41e4f87e505f86e698c54a56c2b8174",
+        "version": "1ecc2d0d5176327f23c924566b41b96fd41e4f87e505f86e698c54a56c2b8174"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1518,10 +1518,10 @@
         "version": "164ecf2156ed5d36ac5e844d3f4287ba2d00ff7d031c40a75ea3827d231a7855"
       },
       {
-        "last_updated": "2026-12-01T10:21:55.898302+08:00",
+        "last_updated": "2026-12-01T22:15:39.580669+08:00",
         "name": "banner_zh-tw.json",
-        "sha256": "bdfe6da4e7c1b3cd6c2658eb63f942732879cd081c51a8f974eacefb4583eb12",
-        "version": "bdfe6da4e7c1b3cd6c2658eb63f942732879cd081c51a8f974eacefb4583eb12"
+        "sha256": "b4fa0db27fe3ebbb9b3894d063ce1079dda4ba54261b36f670fdbb6f5ad7ad66",
+        "version": "b4fa0db27fe3ebbb9b3894d063ce1079dda4ba54261b36f670fdbb6f5ad7ad66"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -1542,10 +1542,10 @@
         "version": "1233b2d922df864c63d198105bc3502cfaf0933dca718db109be8826284fbc75"
       },
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-01T22:15:39.580669+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "fd629c869020efe40c696058729ae27978ef0d0c66c1e8cd9cb8860d0bfdeee9",
-        "version": "fd629c869020efe40c696058729ae27978ef0d0c66c1e8cd9cb8860d0bfdeee9"
+        "sha256": "b76528dbee5f544e7a55469e4517a25e09b8103ac37b07d50c9cb76459ddbf5e",
+        "version": "b76528dbee5f544e7a55469e4517a25e09b8103ac37b07d50c9cb76459ddbf5e"
       }
     ],
     "announcements/生命科學暨醫學院分子與細胞生物研究所": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-01T18:16:17.538254+08:00"
+  "last_updated": "2026-12-01T22:15:39.580669+08:00"
 }
