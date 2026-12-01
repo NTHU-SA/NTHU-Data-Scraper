@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-01T22:15:39.580669+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "announcements.json",
-        "sha256": "1ecc2d0d5176327f23c924566b41b96fd41e4f87e505f86e698c54a56c2b8174",
-        "version": "1ecc2d0d5176327f23c924566b41b96fd41e4f87e505f86e698c54a56c2b8174"
+        "sha256": "db65c995b05cf836dd46de6e70f9d512d407760aa5ce52ab35dec44a21b02fd3",
+        "version": "db65c995b05cf836dd46de6e70f9d512d407760aa5ce52ab35dec44a21b02fd3"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -572,10 +572,10 @@
         "version": "f77c2f4886d45c0caecf83259895625d71312d2a6aba21516c1954668d43f088"
       },
       {
-        "last_updated": "2026-11-06T12:15:05.530629+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "榮譽榜_zh-tw.json",
-        "sha256": "f5f0338c4e2d3930787b2f33a80726ee00844a48b1fc01983ac533bfd2a0a11e",
-        "version": "f5f0338c4e2d3930787b2f33a80726ee00844a48b1fc01983ac533bfd2a0a11e"
+        "sha256": "853101d322f620613bc3ab4fa3c47be04e61f6711726590448855c2de7c9517d",
+        "version": "853101d322f620613bc3ab4fa3c47be04e61f6711726590448855c2de7c9517d"
       }
     ],
     "announcements/工學院奈米工程與微系統研究所": [
@@ -1400,10 +1400,10 @@
     ],
     "announcements/理學院物理學系": [
       {
-        "last_updated": "2026-12-01T08:44:49.438838+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "All seminar_en.json",
-        "sha256": "209d455600680a0b6c95aff4720863d353a1d188b0b95b18af91f312832105cd",
-        "version": "209d455600680a0b6c95aff4720863d353a1d188b0b95b18af91f312832105cd"
+        "sha256": "0ae29270404735ba516cb1ab3490e9b26dcbbbdc11b204d9bbf90e1154196aa1",
+        "version": "0ae29270404735ba516cb1ab3490e9b26dcbbbdc11b204d9bbf90e1154196aa1"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1424,10 +1424,10 @@
         "version": "b2543a915259995a541c62af7bee61163e05bd0baeb94edd1b8aabe23100c58a"
       },
       {
-        "last_updated": "2026-12-01T08:44:49.438838+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "所有演講_zh-tw.json",
-        "sha256": "4f4dec163ec89bcf6bd945e2dab42e06d43fc6a0e7475a4ea4fc2f517d2dd868",
-        "version": "4f4dec163ec89bcf6bd945e2dab42e06d43fc6a0e7475a4ea4fc2f517d2dd868"
+        "sha256": "a2d06a15033f6c9377d894c7833ed1d6ccd82cb0d1455dc72464159ce8bb21b6",
+        "version": "a2d06a15033f6c9377d894c7833ed1d6ccd82cb0d1455dc72464159ce8bb21b6"
       },
       {
         "last_updated": "2026-11-20T14:20:44.496593+08:00",
@@ -2012,10 +2012,10 @@
         "version": "a8a5e0db9201e41d5952a44f4399a9fcd3552fbf56747312cff8752df0ebe0f3"
       },
       {
-        "last_updated": "2026-12-01T18:16:17.538254+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "徵才訊息_zh-tw.json",
-        "sha256": "6f05eef984bc61eafb34ec9204c4b8b3460cc0dc3bb2d92297e5dcc9282c9826",
-        "version": "6f05eef984bc61eafb34ec9204c4b8b3460cc0dc3bb2d92297e5dcc9282c9826"
+        "sha256": "7dac706c73bf70cc6a8f7dda45d1ec5c96cec5e2eae04f0df075dc8df24acfe2",
+        "version": "7dac706c73bf70cc6a8f7dda45d1ec5c96cec5e2eae04f0df075dc8df24acfe2"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -2974,10 +2974,10 @@
         "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-12-01T00:14:18.806906+08:00",
+        "last_updated": "2026-12-02T00:17:57.279914+08:00",
         "name": "rss.json",
-        "sha256": "1370bf9d81c006db83093b3936786f2840737c33b760031018303281533d23ac",
-        "version": "1370bf9d81c006db83093b3936786f2840737c33b760031018303281533d23ac"
+        "sha256": "033b3c1087fa85218742295645baf4b81a104433305f22d009740bc0fdd7236e",
+        "version": "033b3c1087fa85218742295645baf4b81a104433305f22d009740bc0fdd7236e"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-01T22:15:39.580669+08:00"
+  "last_updated": "2026-12-02T00:17:57.279914+08:00"
 }
