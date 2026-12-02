@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-02T08:39:17.008892+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "announcements.json",
-        "sha256": "3808dfae37f9a65067f5919e5c4bf0be2490205a5149ec158b36298e423a7de0",
-        "version": "3808dfae37f9a65067f5919e5c4bf0be2490205a5149ec158b36298e423a7de0"
+        "sha256": "39ff5435f533af861a41756f39486ae6c20bfb9891e6b45649eec1d797c84079",
+        "version": "39ff5435f533af861a41756f39486ae6c20bfb9891e6b45649eec1d797c84079"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -546,10 +546,10 @@
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
       {
-        "last_updated": "2026-11-27T10:16:50.719372+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "中心公告_zh-tw.json",
-        "sha256": "ca7c0fcefe271d003cc346c16e81872f6123b00cad9fef24351027e2ce0c512b",
-        "version": "ca7c0fcefe271d003cc346c16e81872f6123b00cad9fef24351027e2ce0c512b"
+        "sha256": "00e682ac23f97c697fdcc67f5b9b52d8179893365836454b73cdf342d272640c",
+        "version": "00e682ac23f97c697fdcc67f5b9b52d8179893365836454b73cdf342d272640c"
       },
       {
         "last_updated": "2026-11-25T12:15:09.918685+08:00",
@@ -1192,22 +1192,22 @@
         "version": "d88910d7dcf6aa1af4333c51b99fe6062a66e5a6f6d6fc37656d57a962d16875"
       },
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "其他公告_zh-tw.json",
-        "sha256": "5b080f169b14c545ea5440b7c17b5dd8435d085c47e2c507430c6e9743788147",
-        "version": "5b080f169b14c545ea5440b7c17b5dd8435d085c47e2c507430c6e9743788147"
+        "sha256": "29f241c178ca939bb753f6c6d9ddc17e4e4fa2d80f91c6e11f353d7fb504527a",
+        "version": "29f241c178ca939bb753f6c6d9ddc17e4e4fa2d80f91c6e11f353d7fb504527a"
       },
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "學生活動_zh-tw.json",
-        "sha256": "8031209a199d0d4cf36f23cfb05d6755ff815acbebbac598ca0ded078e43050b",
-        "version": "8031209a199d0d4cf36f23cfb05d6755ff815acbebbac598ca0ded078e43050b"
+        "sha256": "6b22ad2117d03b2b09bb618047f98d9f68a9dcb8822dd86e11096cdf3686161d",
+        "version": "6b22ad2117d03b2b09bb618047f98d9f68a9dcb8822dd86e11096cdf3686161d"
       },
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "324e59fb17838c0ad5ac09043f45cb938c589680b6eccced852e9f24c8623001",
-        "version": "324e59fb17838c0ad5ac09043f45cb938c589680b6eccced852e9f24c8623001"
+        "sha256": "6eb19798f98fb358587f0ba3978517a53da43a48d7d1d0a6054a30b05bc06f8a",
+        "version": "6eb19798f98fb358587f0ba3978517a53da43a48d7d1d0a6054a30b05bc06f8a"
       },
       {
         "last_updated": "2026-11-25T08:31:03.956536+08:00",
@@ -1234,10 +1234,10 @@
         "version": "7c514a49de5789f0b6f4790e619ba7cd78f7637b65b81d38752be8fe90e9a897"
       },
       {
-        "last_updated": "2026-12-01T14:27:44.780755+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "4d7ea8099e7b47a9e20da348ba3d923e141e202223004e8f3ae8496365fe1e43",
-        "version": "4d7ea8099e7b47a9e20da348ba3d923e141e202223004e8f3ae8496365fe1e43"
+        "sha256": "66e9d96b1eb5f5a3a42ffe9e1696584cf1ab426b26fb9a104deacc4b06684cda",
+        "version": "66e9d96b1eb5f5a3a42ffe9e1696584cf1ab426b26fb9a104deacc4b06684cda"
       }
     ],
     "announcements/清華學院": [
@@ -2974,10 +2974,10 @@
         "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-12-02T00:17:57.279914+08:00",
+        "last_updated": "2026-12-02T10:22:04.978299+08:00",
         "name": "rss.json",
-        "sha256": "033b3c1087fa85218742295645baf4b81a104433305f22d009740bc0fdd7236e",
-        "version": "033b3c1087fa85218742295645baf4b81a104433305f22d009740bc0fdd7236e"
+        "sha256": "4364adfcf3e1e362dcc7a0ec3edfa6c8d4aafa270dc836f1f3d0b12d3a334429",
+        "version": "4364adfcf3e1e362dcc7a0ec3edfa6c8d4aafa270dc836f1f3d0b12d3a334429"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-02T08:39:17.008892+08:00"
+  "last_updated": "2026-12-02T10:22:04.978299+08:00"
 }
