@@ -5091,11 +5091,6 @@
         "department": "總務處營繕組",
         "articles": [
             {
-                "title": "[MAINTENANCE NOTICE] National Tsing Hua University Campus-Wide Annual Major Maintenance of Generator Sets【Schedule Revision】 (No Power Outage)",
-                "link": "https://construc.site.nthu.edu.tw/p/406-1167-319835,r7725.php?Lang=en",
-                "date": "2026-12-02"
-            },
-            {
                 "title": "11/22 Power Outage Notice -Dormitory Hsin, Dormitory Tsing, Dormitory Shiue, Dormitory Ru, Dormitory Li, Dormitory Yi, Dormitory Cheng, Dormitory Hung, Radioisotope Laboratory",
                 "link": "https://construc.site.nthu.edu.tw/p/406-1167-318599,r7725.php?Lang=en",
                 "date": "2026-11-18"
@@ -5149,6 +5144,11 @@
                 "title": "8/9 Notice regarding power outage and restoration issues at General Building II due to the installation of a new generator",
                 "link": "https://construc.site.nthu.edu.tw/p/406-1167-312762,r7725.php?Lang=en",
                 "date": "2026-08-07"
+            },
+            {
+                "title": "8/10~9/10 Installation of Traffic Signals near General Building II and Food Court Intersection",
+                "link": "https://construc.site.nthu.edu.tw/p/406-1167-312609,r7725.php?Lang=en",
+                "date": "2026-08-05"
             }
         ]
     },
@@ -5167,11 +5167,6 @@
                 "title": "11512消防巡檢排程表",
                 "link": "https://construc.site.nthu.edu.tw/p/406-1167-317555,r992.php?Lang=zh-tw",
                 "date": "2026-11-04"
-            },
-            {
-                "title": "115/12/14~116/1/28 全校區「發電機組年度大保養」作業公告【排程更正】（全程不停電）",
-                "link": "https://construc.site.nthu.edu.tw/p/406-1167-319832,r992.php?Lang=zh-tw",
-                "date": "2026-12-02"
             },
             {
                 "title": "校本部「第一高壓站改壓工程」停電施工公告",
@@ -5217,6 +5212,11 @@
                 "title": "115/10/27~116/11/28第二高壓站供電系統更新及改壓工程施工公告",
                 "link": "https://construc.site.nthu.edu.tw/p/406-1167-316942,r992.php?Lang=zh-tw",
                 "date": "2026-10-27"
+            },
+            {
+                "title": "10/27~11/27 科管院新館新建工程地基調查工作-地質鑽探公告",
+                "link": "https://construc.site.nthu.edu.tw/p/406-1167-316635,r992.php?Lang=zh-tw",
+                "date": "2026-10-19"
             }
         ]
     },
@@ -8757,6 +8757,11 @@
         "department": "學務處課外活動組(蒙民偉樓2樓)",
         "articles": [
             {
+                "title": "「2026 AI創意校園形象英文海報設計競賽」",
+                "link": "https://dsa.site.nthu.edu.tw/p/406-1266-319855,r6890.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "2026 全國技專校院英語口說比賽",
                 "link": "https://dsa.site.nthu.edu.tw/p/406-1266-319819,r6890.php?Lang=zh-tw",
                 "date": ""
@@ -8809,11 +8814,6 @@
             {
                 "title": "「2027第三屆倫理與永續大專青年領袖營」",
                 "link": "https://dsa.site.nthu.edu.tw/p/406-1266-319244,r6890.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "建國科技大學美容系美容科技碩士班116級「RE:RITE 祭・ 變」畢業成果展活動",
-                "link": "https://dsa.site.nthu.edu.tw/p/406-1266-319242,r6890.php?Lang=zh-tw",
                 "date": ""
             }
         ]
@@ -22514,13 +22514,13 @@
                 "date": ""
             },
             {
-                "title": "[eREC]審查系統帳號申請表V4_11311版",
-                "link": "https://rec.site.nthu.edu.tw/p/406-1233-261260,r10590.php?Lang=zh-tw",
+                "title": "✏️持續報告、結案報告等追蹤報告，可直接自eREC系統送審(最後請記得點選送件)",
+                "link": "https://rec.site.nthu.edu.tw/p/406-1233-319825,r10590.php?Lang=zh-tw",
                 "date": ""
             },
             {
-                "title": "✏️持續報告、結案報告等追蹤報告，可直接自eREC系統送審(最後請記得點選送件)",
-                "link": "https://rec.site.nthu.edu.tw/p/406-1233-319825,r10590.php?Lang=zh-tw",
+                "title": "[eREC]審查系統帳號申請表V4_11311版",
+                "link": "https://rec.site.nthu.edu.tw/p/406-1233-261260,r10590.php?Lang=zh-tw",
                 "date": ""
             },
             {
@@ -22791,8 +22791,8 @@
                 "date": ""
             },
             {
-                "title": "*重要*[辦公室公告]113年起本校研究倫理審查-新案採線上送審(更新V4_11407)",
-                "link": "https://rec.site.nthu.edu.tw/p/406-1233-261219,r7436.php?Lang=zh-tw",
+                "title": "✏️持續報告、結案報告等追蹤報告，可直接自eREC系統送審(最後請記得點選送件)",
+                "link": "https://rec.site.nthu.edu.tw/p/406-1233-319825,r7436.php?Lang=zh-tw",
                 "date": ""
             }
         ]
