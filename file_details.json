@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-02T00:17:57.279914+08:00",
+        "last_updated": "2026-12-02T08:39:17.008892+08:00",
         "name": "announcements.json",
-        "sha256": "db65c995b05cf836dd46de6e70f9d512d407760aa5ce52ab35dec44a21b02fd3",
-        "version": "db65c995b05cf836dd46de6e70f9d512d407760aa5ce52ab35dec44a21b02fd3"
+        "sha256": "3808dfae37f9a65067f5919e5c4bf0be2490205a5149ec158b36298e423a7de0",
+        "version": "3808dfae37f9a65067f5919e5c4bf0be2490205a5149ec158b36298e423a7de0"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-01T14:27:44.780755+08:00",
+        "last_updated": "2026-12-02T08:39:17.008892+08:00",
         "name": "dining.json",
-        "sha256": "b47f076fb3dedcb09c8f1b329ba68e0a787c51b87e852295251c803f73426abf",
-        "version": "b47f076fb3dedcb09c8f1b329ba68e0a787c51b87e852295251c803f73426abf"
+        "sha256": "439f3c22c3e0c096da1aa6b05ee29cb316fce0280b446715c4e0446fcfe0545b",
+        "version": "439f3c22c3e0c096da1aa6b05ee29cb316fce0280b446715c4e0446fcfe0545b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -1448,10 +1448,10 @@
         "version": "dc9917653add083f0ad73496a8aa76156816ff9b44aef000592c23e491df2ddd"
       },
       {
-        "last_updated": "2026-11-19T10:16:09.404556+08:00",
+        "last_updated": "2026-12-02T08:39:17.008892+08:00",
         "name": "系辦公告_zh-tw.json",
-        "sha256": "751ed787927c2d336a8c4e4ff491d2cbd5951703a830ac22cb8b44863760e75a",
-        "version": "751ed787927c2d336a8c4e4ff491d2cbd5951703a830ac22cb8b44863760e75a"
+        "sha256": "a8bc9beb5fd0d351e2ccbad9c549e32b3effa60461179eaa54d68267c11cdb89",
+        "version": "a8bc9beb5fd0d351e2ccbad9c549e32b3effa60461179eaa54d68267c11cdb89"
       }
     ],
     "announcements/環境保護暨安全衛生中心": [
@@ -1474,10 +1474,10 @@
         "version": "f2909327de4e7cdb78163b5f1d2690f7f9337eabdf609076c4d987a074437eaf"
       },
       {
-        "last_updated": "2026-12-01T10:21:55.898302+08:00",
+        "last_updated": "2026-12-02T08:39:17.008892+08:00",
         "name": "最近公告_zh-tw.json",
-        "sha256": "604c43513c33c15f77189889709345cd77c3add3e0d39fc1f5c9006799d3da19",
-        "version": "604c43513c33c15f77189889709345cd77c3add3e0d39fc1f5c9006799d3da19"
+        "sha256": "159d06b0b90b6820acd71c1b9fd2277f09a967eaaeb7261a2e30d8113d307bc0",
+        "version": "159d06b0b90b6820acd71c1b9fd2277f09a967eaaeb7261a2e30d8113d307bc0"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -1688,10 +1688,10 @@
     ],
     "announcements/研究發展處人文社會研究中心": [
       {
-        "last_updated": "2026-11-30T12:16:30.480756+08:00",
+        "last_updated": "2026-12-02T08:39:17.008892+08:00",
         "name": "最新資訊_zh-tw.json",
-        "sha256": "8787b5568146b9e5b0c6367a3f34ca230e83779b378b510081c3e108c8278dcb",
-        "version": "8787b5568146b9e5b0c6367a3f34ca230e83779b378b510081c3e108c8278dcb"
+        "sha256": "27e26349b25fb7ad70f3db401f1ea3d2bdfa7cd142770ad9230f3ce706280f1a",
+        "version": "27e26349b25fb7ad70f3db401f1ea3d2bdfa7cd142770ad9230f3ce706280f1a"
       }
     ],
     "announcements/研究發展處當代中國研究中心": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-02T00:17:57.279914+08:00"
+  "last_updated": "2026-12-02T08:39:17.008892+08:00"
 }
