@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-03T18:15:53.191681+08:00",
+        "last_updated": "2026-12-04T00:17:33.203850+08:00",
         "name": "announcements.json",
-        "sha256": "aae9daa267fe4b60cafc190fa0533876a27a30ada2ec2756ca5c15faaa36d64c",
-        "version": "aae9daa267fe4b60cafc190fa0533876a27a30ada2ec2756ca5c15faaa36d64c"
+        "sha256": "1be0777eb8999811dbf8ff06c5ab7647513ab2d2e8798b91237e22bac4e7d36a",
+        "version": "1be0777eb8999811dbf8ff06c5ab7647513ab2d2e8798b91237e22bac4e7d36a"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1392,18 +1392,18 @@
     ],
     "announcements/清華學院體育室": [
       {
-        "last_updated": "2026-11-30T16:19:18.298811+08:00",
+        "last_updated": "2026-12-04T00:17:33.203850+08:00",
         "name": "最新消息 NEWS_zh-tw.json",
-        "sha256": "07d5335c7e982581db190cc17d7d8f367dc9362efb5d9e148a308913afb6da4c",
-        "version": "07d5335c7e982581db190cc17d7d8f367dc9362efb5d9e148a308913afb6da4c"
+        "sha256": "d94f4a55bd83c82cd36bd15d907c2897577de81f07856bf53786df2755448862",
+        "version": "d94f4a55bd83c82cd36bd15d907c2897577de81f07856bf53786df2755448862"
       }
     ],
     "announcements/理學院物理學系": [
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-04T00:17:33.203850+08:00",
         "name": "All seminar_en.json",
-        "sha256": "6ea57fc0051924338db421186fc5671adb42732a62f2b0cdb6a46bd7d4b0cae1",
-        "version": "6ea57fc0051924338db421186fc5671adb42732a62f2b0cdb6a46bd7d4b0cae1"
+        "sha256": "ce00ea805f732d2f729dd502c5ab78db057f0fead37e5dd686d48ca15250939a",
+        "version": "ce00ea805f732d2f729dd502c5ab78db057f0fead37e5dd686d48ca15250939a"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1424,10 +1424,10 @@
         "version": "b2543a915259995a541c62af7bee61163e05bd0baeb94edd1b8aabe23100c58a"
       },
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-04T00:17:33.203850+08:00",
         "name": "所有演講_zh-tw.json",
-        "sha256": "6cf250829c645c9ffb7c897d896e36f58940326dabe467190daae1c5b54fdcdc",
-        "version": "6cf250829c645c9ffb7c897d896e36f58940326dabe467190daae1c5b54fdcdc"
+        "sha256": "5a7de52ea7ef99f02cb817be834f39cabef783f84f5d9716405b256dd64e7caf",
+        "version": "5a7de52ea7ef99f02cb817be834f39cabef783f84f5d9716405b256dd64e7caf"
       },
       {
         "last_updated": "2026-11-20T14:20:44.496593+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-03T18:15:53.191681+08:00"
+  "last_updated": "2026-12-04T00:17:33.203850+08:00"
 }
