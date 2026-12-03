@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-03T14:27:55.115259+08:00",
         "name": "announcements.json",
-        "sha256": "fb2872c90ec62763a8708c2126c712fb0b58c8f558668d2b82729f13374d8647",
-        "version": "fb2872c90ec62763a8708c2126c712fb0b58c8f558668d2b82729f13374d8647"
+        "sha256": "24954b86e65a4550f2b663f67605680f1c1ce0205a3c2afe2a476b40791607f7",
+        "version": "24954b86e65a4550f2b663f67605680f1c1ce0205a3c2afe2a476b40791607f7"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-03T10:23:00.788641+08:00",
+        "last_updated": "2026-12-03T14:27:55.115259+08:00",
         "name": "dining.json",
-        "sha256": "b432e184426ea0e9fc924b299d0e905a8cdf9249e670d996abc8a15751277813",
-        "version": "b432e184426ea0e9fc924b299d0e905a8cdf9249e670d996abc8a15751277813"
+        "sha256": "3afd39889dfd85ac41d9f4e87f176eec89f0db1970fff667c93398e1663df01b",
+        "version": "3afd39889dfd85ac41d9f4e87f176eec89f0db1970fff667c93398e1663df01b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -778,10 +778,10 @@
     ],
     "announcements/師資培育中心": [
       {
-        "last_updated": "2026-11-30T16:19:18.298811+08:00",
+        "last_updated": "2026-12-03T14:27:55.115259+08:00",
         "name": "徵才_研習_zh-tw.json",
-        "sha256": "0d1955a4adbe4624b46eaec4deb7deac17cffde637bc5b95fbed6cd5e47be0cc",
-        "version": "0d1955a4adbe4624b46eaec4deb7deac17cffde637bc5b95fbed6cd5e47be0cc"
+        "sha256": "b2697dc8593971ed2007b3f3fc4969bb46cb94340263664fa22dcbccd6f26847",
+        "version": "b2697dc8593971ed2007b3f3fc4969bb46cb94340263664fa22dcbccd6f26847"
       },
       {
         "last_updated": "2026-12-03T10:23:00.788641+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-03T12:18:20.778118+08:00"
+  "last_updated": "2026-12-03T14:27:55.115259+08:00"
 }
