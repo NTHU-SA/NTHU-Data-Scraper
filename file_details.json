@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-03T02:20:38.568903+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "announcements.json",
-        "sha256": "3f3a234a8aaf9aef3be8e7028c59ca2bd8eeb976df37ef47e04ebf619270f90c",
-        "version": "3f3a234a8aaf9aef3be8e7028c59ca2bd8eeb976df37ef47e04ebf619270f90c"
+        "sha256": "4d14f4685c8132acd4938b1a9c26825980aa23852b252c86314822cfed8fe3c9",
+        "version": "4d14f4685c8132acd4938b1a9c26825980aa23852b252c86314822cfed8fe3c9"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -690,10 +690,10 @@
         "version": "7f0470f15fa5bfaba1c6314dc317caf62eea586e35e932c8c67ade0538178558"
       },
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "最新-校園資訊_zh-tw.json",
-        "sha256": "54765fcb0277611e0fe158ed525adbf448abb020b509caca88534b5d2b36e311",
-        "version": "54765fcb0277611e0fe158ed525adbf448abb020b509caca88534b5d2b36e311"
+        "sha256": "4b4d581720f7517ef277f5eca9c8f5099b249f2f372f60a1f6a9133106ae228a",
+        "version": "4b4d581720f7517ef277f5eca9c8f5099b249f2f372f60a1f6a9133106ae228a"
       },
       {
         "last_updated": "2026-11-26T08:30:21.997929+08:00",
@@ -714,10 +714,10 @@
         "version": "888690ac368ed46686c46213e4400149b6f6257d5f1c4d80b997760f6f101c2b"
       },
       {
-        "last_updated": "2026-11-26T16:16:23.239959+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "系上資訊_zh-tw.json",
-        "sha256": "19fd154389cefa3c1a4694b21abc3dd39fc0b4832db572de7f8789a439fbd93f",
-        "version": "19fd154389cefa3c1a4694b21abc3dd39fc0b4832db572de7f8789a439fbd93f"
+        "sha256": "bd8143e347d489c6b29c7686816ca95210dad77457dab854dbb9394a9922aba6",
+        "version": "bd8143e347d489c6b29c7686816ca95210dad77457dab854dbb9394a9922aba6"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1366,10 +1366,10 @@
         "version": "841a592e2addfc5c127d38fef80dfbe69ed2bb357ad15a9ed63495d98a225031"
       },
       {
-        "last_updated": "2026-11-19T10:16:09.404556+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "e91bbfcc4cda85c6844ab3a5ed004d50e1918f6644cc62559b9e98c661e7e20b",
-        "version": "e91bbfcc4cda85c6844ab3a5ed004d50e1918f6644cc62559b9e98c661e7e20b"
+        "sha256": "79f82f6acab34d1ce7dafa396cf920bd6129d0cedb411dc63e2a2c976e77711d",
+        "version": "79f82f6acab34d1ce7dafa396cf920bd6129d0cedb411dc63e2a2c976e77711d"
       },
       {
         "last_updated": "2026-11-27T10:16:50.719372+08:00",
@@ -2546,10 +2546,10 @@
     ],
     "announcements/電機資訊學院電子工程研究所": [
       {
-        "last_updated": "2026-11-30T10:18:40.021958+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "8291c19e8fcb9fbb094b17e8f8d39b7724afd649c35ec0dffc56d8ad3608667e",
-        "version": "8291c19e8fcb9fbb094b17e8f8d39b7724afd649c35ec0dffc56d8ad3608667e"
+        "sha256": "9d0ea9053e5e7249533ef82139e318aa1da6d3e29bcc58fcefcb202443de34e8",
+        "version": "9d0ea9053e5e7249533ef82139e318aa1da6d3e29bcc58fcefcb202443de34e8"
       },
       {
         "last_updated": "2026-11-10T16:17:10.681339+08:00",
@@ -2974,10 +2974,10 @@
         "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-12-03T00:17:47.455863+08:00",
+        "last_updated": "2026-12-03T08:41:56.006691+08:00",
         "name": "rss.json",
-        "sha256": "04435e545e31a87865e4236cad752f41f5fff98d24d6511ef04b6bc1fc3a4199",
-        "version": "04435e545e31a87865e4236cad752f41f5fff98d24d6511ef04b6bc1fc3a4199"
+        "sha256": "8a29101067b1d75963695c86ad4e427265902f6f2d2da0b5bf8fb67d1fb56ad0",
+        "version": "8a29101067b1d75963695c86ad4e427265902f6f2d2da0b5bf8fb67d1fb56ad0"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-03T02:20:38.568903+08:00"
+  "last_updated": "2026-12-03T08:41:56.006691+08:00"
 }
