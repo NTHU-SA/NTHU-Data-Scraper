@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-04T08:46:50.302095+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "announcements.json",
-        "sha256": "1cc7592132804fcc30f8b522789368bf98dff5bb07ae9a02e54ac1743f33b42e",
-        "version": "1cc7592132804fcc30f8b522789368bf98dff5bb07ae9a02e54ac1743f33b42e"
+        "sha256": "682fd8862fe7ad8fdc15508aeb541b60004e0a381cf4a042231a580f43c30d49",
+        "version": "682fd8862fe7ad8fdc15508aeb541b60004e0a381cf4a042231a580f43c30d49"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-03T14:27:55.115259+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "dining.json",
-        "sha256": "3afd39889dfd85ac41d9f4e87f176eec89f0db1970fff667c93398e1663df01b",
-        "version": "3afd39889dfd85ac41d9f4e87f176eec89f0db1970fff667c93398e1663df01b"
+        "sha256": "a76a9847f8c0fca6e382f089b36587fa726ff18c1d19836d51573c45fd10c6e5",
+        "version": "a76a9847f8c0fca6e382f089b36587fa726ff18c1d19836d51573c45fd10c6e5"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -546,16 +546,16 @@
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "中心公告_zh-tw.json",
-        "sha256": "6bfd0154e1edf2ab6ed2c61e478d8c5be63beeba4a6b632a182e698ef7e482dd",
-        "version": "6bfd0154e1edf2ab6ed2c61e478d8c5be63beeba4a6b632a182e698ef7e482dd"
+        "sha256": "3e54f85ff8cf15345fd2cd435527ed387d1c67e03ade328852d1782bf60c5a26",
+        "version": "3e54f85ff8cf15345fd2cd435527ed387d1c67e03ade328852d1782bf60c5a26"
       },
       {
-        "last_updated": "2026-11-25T12:15:09.918685+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "校園輔導活動-本學期_zh-tw.json",
-        "sha256": "014f5b934428ca0a7bf6c6f81d6c76cc6e751525b1d8944d8637bdbe86eece27",
-        "version": "014f5b934428ca0a7bf6c6f81d6c76cc6e751525b1d8944d8637bdbe86eece27"
+        "sha256": "de79e83dc55830271503ad26d756e1e2919dce6949da1ec8761a059f1587b36d",
+        "version": "de79e83dc55830271503ad26d756e1e2919dce6949da1ec8761a059f1587b36d"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -580,10 +580,10 @@
     ],
     "announcements/工學院奈米工程與微系統研究所": [
       {
-        "last_updated": "2026-11-09T16:56:48.679686+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "Lecture_en.json",
-        "sha256": "2a8d4a4956fdfac6f38a5cd73e7132bf57bd34dfea7de9917004e4878175ea2a",
-        "version": "2a8d4a4956fdfac6f38a5cd73e7132bf57bd34dfea7de9917004e4878175ea2a"
+        "sha256": "fda4d47ebd3acfee038aef0bfbd730eb00b657a87f3eb00d3115f593ebc7c38c",
+        "version": "fda4d47ebd3acfee038aef0bfbd730eb00b657a87f3eb00d3115f593ebc7c38c"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -616,10 +616,10 @@
         "version": "7ccb33b183b792b22b4a1e55d43a6d98e9f5d13e41c668ebdf5fe3c269917ba5"
       },
       {
-        "last_updated": "2026-11-09T16:56:48.679686+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "演講訊息_zh-tw.json",
-        "sha256": "c6241aa62fef1e2c0a3c3868fada702ecd06efdef371b0461c04cc4cee01ea62",
-        "version": "c6241aa62fef1e2c0a3c3868fada702ecd06efdef371b0461c04cc4cee01ea62"
+        "sha256": "9470327b4f043421bf7c20507bdbd09088828843ae11c36c2185192b0ea760cf",
+        "version": "9470327b4f043421bf7c20507bdbd09088828843ae11c36c2185192b0ea760cf"
       },
       {
         "last_updated": "2026-11-18T18:12:28.942211+08:00",
@@ -690,10 +690,10 @@
         "version": "7f0470f15fa5bfaba1c6314dc317caf62eea586e35e932c8c67ade0538178558"
       },
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "最新-校園資訊_zh-tw.json",
-        "sha256": "89aef7edfd7ff8a2dd4a00e258b4a44af80fa9fcb02ed67124ffa885e58765eb",
-        "version": "89aef7edfd7ff8a2dd4a00e258b4a44af80fa9fcb02ed67124ffa885e58765eb"
+        "sha256": "e5776b4cdac6b32fb2a85868e394c40440ece419dc40d0152fb73d6a2f44d46d",
+        "version": "e5776b4cdac6b32fb2a85868e394c40440ece419dc40d0152fb73d6a2f44d46d"
       },
       {
         "last_updated": "2026-12-03T16:21:18.273763+08:00",
@@ -702,10 +702,10 @@
         "version": "f418e384b64770bf99b5286ddab3a48541c3c588d9bd47a352088dc10cf561a1"
       },
       {
-        "last_updated": "2026-11-26T16:16:23.239959+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "最新-海外學習_zh-tw.json",
-        "sha256": "fc14309cd2157a7cf54fc15dc2b6f466195e21b996e907c2540ca5c4073f812b",
-        "version": "fc14309cd2157a7cf54fc15dc2b6f466195e21b996e907c2540ca5c4073f812b"
+        "sha256": "8535c96d8b648c86ca8410429d630cd5bb13915027112eed09ef71a81d8ab640",
+        "version": "8535c96d8b648c86ca8410429d630cd5bb13915027112eed09ef71a81d8ab640"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -714,10 +714,10 @@
         "version": "888690ac368ed46686c46213e4400149b6f6257d5f1c4d80b997760f6f101c2b"
       },
       {
-        "last_updated": "2026-12-03T10:23:00.788641+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "系上資訊_zh-tw.json",
-        "sha256": "584120fdbf8faa0aba4fdda3622591819864ce307554bbf3322ec63442a1d41e",
-        "version": "584120fdbf8faa0aba4fdda3622591819864ce307554bbf3322ec63442a1d41e"
+        "sha256": "117f717534116fdfc52606ed6fb1221ea2e84aba8583867403e9a25c7b35d7cd",
+        "version": "117f717534116fdfc52606ed6fb1221ea2e84aba8583867403e9a25c7b35d7cd"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -778,10 +778,10 @@
     ],
     "announcements/師資培育中心": [
       {
-        "last_updated": "2026-12-03T14:27:55.115259+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "徵才_研習_zh-tw.json",
-        "sha256": "b2697dc8593971ed2007b3f3fc4969bb46cb94340263664fa22dcbccd6f26847",
-        "version": "b2697dc8593971ed2007b3f3fc4969bb46cb94340263664fa22dcbccd6f26847"
+        "sha256": "9a477193ca671ec46450a187a6239d89762b21f587f6cbc76e26e12530f724d9",
+        "version": "9a477193ca671ec46450a187a6239d89762b21f587f6cbc76e26e12530f724d9"
       },
       {
         "last_updated": "2026-12-03T16:21:18.273763+08:00",
@@ -1216,16 +1216,16 @@
         "version": "de40bac90dbd59399728e77df23b81b59f4b6a91bd48e53c88c5a2af8def395b"
       },
       {
-        "last_updated": "2026-12-02T16:20:32.323401+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "d6e220353d08a1b9665f155f6c86fd1a7b80ee379f5389c5114fff2b780d3af2",
-        "version": "d6e220353d08a1b9665f155f6c86fd1a7b80ee379f5389c5114fff2b780d3af2"
+        "sha256": "aa960e942c16e2abd5e704be31cf92c714cfccc5b1ffa30c00cf23f4766016a3",
+        "version": "aa960e942c16e2abd5e704be31cf92c714cfccc5b1ffa30c00cf23f4766016a3"
       },
       {
-        "last_updated": "2026-12-02T16:20:32.323401+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "31332e609bf04727464aba014f669d94b5d11d9690bb9f9d32e1d7e4acfdd683",
-        "version": "31332e609bf04727464aba014f669d94b5d11d9690bb9f9d32e1d7e4acfdd683"
+        "sha256": "fc9217b053446d1c16c94054c9677dc02ec59f0627a18643877a12c9343ea9ae",
+        "version": "fc9217b053446d1c16c94054c9677dc02ec59f0627a18643877a12c9343ea9ae"
       },
       {
         "last_updated": "2026-12-01T16:21:47.827036+08:00",
@@ -1536,10 +1536,10 @@
         "version": "d2ff8509e9b6f5df2847ccfb8dc49dbfc4b62f81b6898a443803515013fee62c"
       },
       {
-        "last_updated": "2026-11-26T12:14:42.396497+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "最新活動_zh-tw.json",
-        "sha256": "1233b2d922df864c63d198105bc3502cfaf0933dca718db109be8826284fbc75",
-        "version": "1233b2d922df864c63d198105bc3502cfaf0933dca718db109be8826284fbc75"
+        "sha256": "de78fe8820687df52deff8844e31742f92db60c20d1a6b29d9d627fa4df7c0e2",
+        "version": "de78fe8820687df52deff8844e31742f92db60c20d1a6b29d9d627fa4df7c0e2"
       },
       {
         "last_updated": "2026-12-03T16:21:18.273763+08:00",
@@ -1966,10 +1966,10 @@
         "version": "4e2b237d2c815a5823dee7e1b8ff688d4f167f622e6c20f37c1e4e9d939933ef"
       },
       {
-        "last_updated": "2026-10-19T18:19:25.812480+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "40e83e07587041da267eb48bd477dd928b52640e94c908e8e0532f3022dd9eb5",
-        "version": "40e83e07587041da267eb48bd477dd928b52640e94c908e8e0532f3022dd9eb5"
+        "sha256": "d07ae1d06391092d5a30cb09dddac737e1f9fdca9ecd7dc5eb741f866f340db5",
+        "version": "d07ae1d06391092d5a30cb09dddac737e1f9fdca9ecd7dc5eb741f866f340db5"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1978,10 +1978,10 @@
         "version": "8856583e0f54567a024f84e213ec5f27e42bf4e4e36d4cfe1461860cf0c60cf7"
       },
       {
-        "last_updated": "2026-12-02T14:27:17.147797+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "校內外活動_zh-tw.json",
-        "sha256": "231aabdea42b4ee9e264285782988eebc86327e2fc4bd129ab0607cd76d2ecd7",
-        "version": "231aabdea42b4ee9e264285782988eebc86327e2fc4bd129ab0607cd76d2ecd7"
+        "sha256": "e969ea0c0a4787b5e097c3c245c486cc576a405a95abd14c9512ba0fa11eb89e",
+        "version": "e969ea0c0a4787b5e097c3c245c486cc576a405a95abd14c9512ba0fa11eb89e"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -2062,10 +2062,10 @@
         "version": "bb8427149282d1a52e339f457c75227a4c8125bcdbff0b7ced85d965b0aaf5c2"
       },
       {
-        "last_updated": "2026-10-02T10:28:29.519079+08:00",
+        "last_updated": "2026-12-04T10:19:34.933799+08:00",
         "name": "榮譽榜_zh-tw.json",
-        "sha256": "385606c42ed80885a72f5f3f6a0e33de9619c58907a1ded3ddf98eae59ad7075",
-        "version": "385606c42ed80885a72f5f3f6a0e33de9619c58907a1ded3ddf98eae59ad7075"
+        "sha256": "bb1e6ad5c082c9f88cd3c4ae02d12e582c924c8a47eba74a29a8e0e4bfd81b92",
+        "version": "bb1e6ad5c082c9f88cd3c4ae02d12e582c924c8a47eba74a29a8e0e4bfd81b92"
       },
       {
         "last_updated": "2026-12-02T14:27:17.147797+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T08:46:50.302095+08:00"
+  "last_updated": "2026-12-04T10:19:34.933799+08:00"
 }
