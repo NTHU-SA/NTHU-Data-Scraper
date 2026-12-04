@@ -2488,6 +2488,11 @@
         "department": "清華公佈欄",
         "articles": [
             {
+                "title": "115年國立清華大學積體電路中心誠徵專題計畫助理一名",
+                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320147,r5075.php?Lang=zh-tw",
+                "date": "2026-12-04"
+            },
+            {
                 "title": "【徵才】國立清華大學材料科學工程學系 吳志明教授實驗室誠徵博士後研究員一名",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320106,r5075.php?Lang=zh-tw",
                 "date": "2026-12-04"
@@ -2541,11 +2546,6 @@
                 "title": "【徵才】國立清華大學圖書館綜合館務組誠徵「技術組員」1名",
                 "link": "https://bulletin.site.nthu.edu.tw/p/450-1086-319095,c0.php?Lang=zh-tw",
                 "date": "2026-11-26"
-            },
-            {
-                "title": "【徵才】理學院徵長期工讀生 (12月底開始工讀)",
-                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-309916,r5075.php?Lang=zh-tw",
-                "date": "2026-11-25"
             }
         ]
     },
@@ -2555,6 +2555,11 @@
         "language": "zh-tw",
         "department": "清華公佈欄",
         "articles": [
+            {
+                "title": "115年國立清華大學積體電路中心誠徵專題計畫助理一名",
+                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320147,r5081.php?Lang=zh-tw",
+                "date": "2026-12-04"
+            },
             {
                 "title": "【徵才】國立清華大學材料科學工程學系 吳志明教授實驗室誠徵博士後研究員一名",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320106,r5081.php?Lang=zh-tw",
@@ -2608,11 +2613,6 @@
             {
                 "title": "國科會計畫誠徵專任助理 1 名",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-318991,r5081.php?Lang=zh-tw",
-                "date": "2026-11-24"
-            },
-            {
-                "title": "【徵才】國立清華大學音樂學系誠徵技術組員1名",
-                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-318982,r5081.php?Lang=zh-tw",
                 "date": "2026-11-24"
             }
         ]
@@ -10579,6 +10579,16 @@
         "department": "清華學院實創中心",
         "articles": [
             {
+                "title": "2026.08.03 SWC 得獎團隊專訪：NunoX、LongLink 分享 AI 數位布料與無人機通訊技術",
+                "link": "https://my.nthu.edu.tw/~netfin/blog.html",
+                "date": ""
+            },
+            {
+                "title": "2026.06.06 Startup World Cup 新竹區域賽成果：NunoX 奪冠、Phasetrum 第二名、LongLink 第三名",
+                "link": "https://my.nthu.edu.tw/~netfin/blog.html",
+                "date": ""
+            },
+            {
                 "title": "2024.11.28 第十三屆團隊 恰口科研、Morale AI、第十六屆團隊 巨獸綠色科技 獲得2024綠色科技新創企業優勝",
                 "link": "https://garage.site.nthu.edu.tw/p/404-1468-279325.php",
                 "date": ""
@@ -10626,16 +10636,6 @@
             {
                 "title": "2023.11.01 第十三屆 恰口科研團隊 獲得第八屆綠獎 綠色創新獎",
                 "link": "https://ecoechoaward.com/",
-                "date": ""
-            },
-            {
-                "title": "2023.07.27 第二屆團隊 已成先進科技 獲得新竹區 傑出青年經理獎",
-                "link": "https://udn.com/news/story/7241/7329874",
-                "date": ""
-            },
-            {
-                "title": "2023.07.27 第二屆團隊 捷絡生技 與Illumina、台基盟MOU推3D病理影像基因定序 助癌症精準用藥",
-                "link": "https://news.gbimonthly.com/tw/article/show.php?num=60756&kind=1&fbclid=IwAR2At-dPIJw9_VMax4lYnHSHxuRMJQ9HgxW847czReQ4naHyJd-6Uy6aC0A",
                 "date": ""
             }
         ]
