@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-04T16:16:27.752063+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "announcements.json",
-        "sha256": "16ca984eba2211b90300a8645747f11c56cca3af5e5eeab3045a70b18d78605e",
-        "version": "16ca984eba2211b90300a8645747f11c56cca3af5e5eeab3045a70b18d78605e"
+        "sha256": "e49ccbdfde8cc708d94b193a34c38f291773f8e2f9e709248ba529aa3c210e80",
+        "version": "e49ccbdfde8cc708d94b193a34c38f291773f8e2f9e709248ba529aa3c210e80"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -72,10 +72,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-11-30T00:12:15.520769+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "7052dc382477bebb737341523d51cf59a82035e46123516d8ac6d4899b3c73f1",
-        "version": "7052dc382477bebb737341523d51cf59a82035e46123516d8ac6d4899b3c73f1"
+        "sha256": "d3705557bd390700fdd4a85788645577b8dbbde0e071560e579ab24f07643808",
+        "version": "d3705557bd390700fdd4a85788645577b8dbbde0e071560e579ab24f07643808"
       },
       {
         "last_updated": "2026-11-26T20:17:13.791154+08:00",
@@ -566,10 +566,10 @@
     ],
     "announcements/工學院": [
       {
-        "last_updated": "2026-12-02T14:27:17.147797+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "e6b9430302564f3ad0eb947bd687996862a8ffc248295cc3de0efaf72e916959",
-        "version": "e6b9430302564f3ad0eb947bd687996862a8ffc248295cc3de0efaf72e916959"
+        "sha256": "783d0c2684fc4ee63bad1d60cd459b9dd436722d1f0f8066db911169291f91b5",
+        "version": "783d0c2684fc4ee63bad1d60cd459b9dd436722d1f0f8066db911169291f91b5"
       },
       {
         "last_updated": "2026-12-02T00:17:57.279914+08:00",
@@ -784,10 +784,10 @@
         "version": "9a477193ca671ec46450a187a6239d89762b21f587f6cbc76e26e12530f724d9"
       },
       {
-        "last_updated": "2026-12-03T16:21:18.273763+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "c7f3d5e33afde3ba970ce92421746e0403e4b43da7413ebd3f202436dc7dfa92",
-        "version": "c7f3d5e33afde3ba970ce92421746e0403e4b43da7413ebd3f202436dc7dfa92"
+        "sha256": "52d43ca63dd853adbf09e90b91c5834116f403a26d692d1c5a16d88be98263e8",
+        "version": "52d43ca63dd853adbf09e90b91c5834116f403a26d692d1c5a16d88be98263e8"
       }
     ],
     "announcements/師資培育中心特殊教育中心": [
@@ -1234,10 +1234,10 @@
         "version": "7c514a49de5789f0b6f4790e619ba7cd78f7637b65b81d38752be8fe90e9a897"
       },
       {
-        "last_updated": "2026-12-04T16:16:27.752063+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "1ff35254f78ddc8be528bb7d0f826ca3e0bea1e4a7f2a7793cacc0ad255134d6",
-        "version": "1ff35254f78ddc8be528bb7d0f826ca3e0bea1e4a7f2a7793cacc0ad255134d6"
+        "sha256": "04b529b4ede59c347add0c48e683c8cebb2bc339ba22306098d2ebcfd139dc4c",
+        "version": "04b529b4ede59c347add0c48e683c8cebb2bc339ba22306098d2ebcfd139dc4c"
       }
     ],
     "announcements/清華學院": [
@@ -1288,10 +1288,10 @@
     ],
     "announcements/清華學院實創中心": [
       {
-        "last_updated": "2026-12-02T12:18:32.546720+08:00",
+        "last_updated": "2026-12-04T18:12:19.840103+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "ffdf0d19cabde828b0283ad21aa75c2ee69c25f4f0cb9a072d79891f455ad6cc",
-        "version": "ffdf0d19cabde828b0283ad21aa75c2ee69c25f4f0cb9a072d79891f455ad6cc"
+        "sha256": "b826f72739ad411ff6486ddc3c8815dbacf817300cc96ac9840bd6a470d88d96",
+        "version": "b826f72739ad411ff6486ddc3c8815dbacf817300cc96ac9840bd6a470d88d96"
       },
       {
         "last_updated": "2026-12-04T12:12:39.298777+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T16:16:27.752063+08:00"
+  "last_updated": "2026-12-04T18:12:19.840103+08:00"
 }
