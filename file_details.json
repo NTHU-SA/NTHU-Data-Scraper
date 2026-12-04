@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-04T00:17:33.203850+08:00",
+        "last_updated": "2026-12-04T08:46:50.302095+08:00",
         "name": "announcements.json",
-        "sha256": "1be0777eb8999811dbf8ff06c5ab7647513ab2d2e8798b91237e22bac4e7d36a",
-        "version": "1be0777eb8999811dbf8ff06c5ab7647513ab2d2e8798b91237e22bac4e7d36a"
+        "sha256": "1cc7592132804fcc30f8b522789368bf98dff5bb07ae9a02e54ac1743f33b42e",
+        "version": "1cc7592132804fcc30f8b522789368bf98dff5bb07ae9a02e54ac1743f33b42e"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1326,10 +1326,10 @@
         "version": "e93dbd082f8274f1531dcaee7004bd0265c8cee188fde8590e103c0ec64be828"
       },
       {
-        "last_updated": "2026-12-01T18:16:17.538254+08:00",
+        "last_updated": "2026-12-04T08:46:50.302095+08:00",
         "name": "訊息公告_zh-tw.json",
-        "sha256": "e29a602d9407a6cf3d438e433d1eae8b020980b88575a32920ebaf1cfa1cd2a5",
-        "version": "e29a602d9407a6cf3d438e433d1eae8b020980b88575a32920ebaf1cfa1cd2a5"
+        "sha256": "984d19066521c3e6b561325b76957226b2d8e631d8ecf2be0114be822d1b3145",
+        "version": "984d19066521c3e6b561325b76957226b2d8e631d8ecf2be0114be822d1b3145"
       }
     ],
     "announcements/清華學院語文中心": [
@@ -2546,10 +2546,10 @@
     ],
     "announcements/電機資訊學院電子工程研究所": [
       {
-        "last_updated": "2026-12-03T10:23:00.788641+08:00",
+        "last_updated": "2026-12-04T08:46:50.302095+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "9c1174a43e71421df32470b111015e8d8883d95b287d72b8cf66209a4268a3a7",
-        "version": "9c1174a43e71421df32470b111015e8d8883d95b287d72b8cf66209a4268a3a7"
+        "sha256": "c4ca1f345f04e598ed7a4677be4e99bf03e1156a9368376141a9ff14599085f2",
+        "version": "c4ca1f345f04e598ed7a4677be4e99bf03e1156a9368376141a9ff14599085f2"
       },
       {
         "last_updated": "2026-11-10T16:17:10.681339+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-04T06:14:14.112842+08:00"
+  "last_updated": "2026-12-04T08:46:50.302095+08:00"
 }
