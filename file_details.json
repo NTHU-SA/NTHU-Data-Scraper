@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-05T00:14:32.182255+08:00",
+        "last_updated": "2026-12-05T16:14:09.054341+08:00",
         "name": "announcements.json",
-        "sha256": "827779208cda8845136d9617c1f0df99f5ab597ebb9895182322166cc8e4163d",
-        "version": "827779208cda8845136d9617c1f0df99f5ab597ebb9895182322166cc8e4163d"
+        "sha256": "cd14097fbba2118078a58a7bdad22a7616a8ee5641b9f5a1faf89351ec76aa2f",
+        "version": "cd14097fbba2118078a58a7bdad22a7616a8ee5641b9f5a1faf89351ec76aa2f"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1430,10 +1430,10 @@
         "version": "5a7de52ea7ef99f02cb817be834f39cabef783f84f5d9716405b256dd64e7caf"
       },
       {
-        "last_updated": "2026-11-20T14:20:44.496593+08:00",
+        "last_updated": "2026-12-05T16:14:09.054341+08:00",
         "name": "招生訊息_zh-tw.json",
-        "sha256": "c5b18c56ef097eacb2ece9a2a2fe077e24bd068437b60e250c769d9696b55ef2",
-        "version": "c5b18c56ef097eacb2ece9a2a2fe077e24bd068437b60e250c769d9696b55ef2"
+        "sha256": "d04e307e080f38ec825d52435450516208a11a64bc704edd5b59a82e3ee614e0",
+        "version": "d04e307e080f38ec825d52435450516208a11a64bc704edd5b59a82e3ee614e0"
       },
       {
         "last_updated": "2026-11-03T12:14:46.455757+08:00",
@@ -1442,16 +1442,16 @@
         "version": "aa37903007281e4aa9903edbbc961f8d6654771439ad4e69f17caf7ca194c393"
       },
       {
-        "last_updated": "2026-12-04T14:20:16.776039+08:00",
+        "last_updated": "2026-12-05T16:14:09.054341+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "5ac66c0a5fc1202a435abc73cd5879bb0bba1888b33582ff31ab1d2bf3e3958b",
-        "version": "5ac66c0a5fc1202a435abc73cd5879bb0bba1888b33582ff31ab1d2bf3e3958b"
+        "sha256": "eccb204c606144359cc6bb8c1f67b0fdb39e8b2504e182354f629ff775f43530",
+        "version": "eccb204c606144359cc6bb8c1f67b0fdb39e8b2504e182354f629ff775f43530"
       },
       {
-        "last_updated": "2026-12-04T14:20:16.776039+08:00",
+        "last_updated": "2026-12-05T16:14:09.054341+08:00",
         "name": "系辦公告_zh-tw.json",
-        "sha256": "bdc00724c60a79a303ff5b388b38d4da9864d24bd55bc205f8379a0f218a88fb",
-        "version": "bdc00724c60a79a303ff5b388b38d4da9864d24bd55bc205f8379a0f218a88fb"
+        "sha256": "698e2b016abd501ab3f30381145f6a55bff8b8901b3a01dc7789cff8133ab0dc",
+        "version": "698e2b016abd501ab3f30381145f6a55bff8b8901b3a01dc7789cff8133ab0dc"
       }
     ],
     "announcements/環境保護暨安全衛生中心": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T00:14:32.182255+08:00"
+  "last_updated": "2026-12-05T16:14:09.054341+08:00"
 }
