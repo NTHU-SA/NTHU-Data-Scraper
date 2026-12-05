@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-05T20:15:57.966094+08:00",
+        "last_updated": "2026-12-06T00:12:00.346958+08:00",
         "name": "announcements.json",
-        "sha256": "3df78c841755547500e26e21187130ef39ac1d650165d3d391f73797081d068e",
-        "version": "3df78c841755547500e26e21187130ef39ac1d650165d3d391f73797081d068e"
+        "sha256": "f45c639cb2b0a1e8ff93e52cffdd1b0364403c789920a5305475a462307c53f6",
+        "version": "f45c639cb2b0a1e8ff93e52cffdd1b0364403c789920a5305475a462307c53f6"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -916,10 +916,10 @@
         "version": "76b9103ec5b7e1d8038b849df4146ff9d42f20c2b395381cb9c695a64cffd786"
       },
       {
-        "last_updated": "2026-12-03T18:15:53.191681+08:00",
+        "last_updated": "2026-12-06T00:12:00.346958+08:00",
         "name": "修業規定_zh-tw.json",
-        "sha256": "680bd8eac07e40ebf5073f896cc637da11640b2c651b043bc0afdec37c8ebd1d",
-        "version": "680bd8eac07e40ebf5073f896cc637da11640b2c651b043bc0afdec37c8ebd1d"
+        "sha256": "e7a68b79a40e2c53460aec9e824e41e580730a512d25a130520f37cc375b8d3d",
+        "version": "e7a68b79a40e2c53460aec9e824e41e580730a512d25a130520f37cc375b8d3d"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T20:15:57.966094+08:00"
+  "last_updated": "2026-12-06T00:12:00.346958+08:00"
 }
