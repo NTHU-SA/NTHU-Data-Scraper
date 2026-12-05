@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-05T16:14:09.054341+08:00",
+        "last_updated": "2026-12-05T18:11:29.327481+08:00",
         "name": "announcements.json",
-        "sha256": "cd14097fbba2118078a58a7bdad22a7616a8ee5641b9f5a1faf89351ec76aa2f",
-        "version": "cd14097fbba2118078a58a7bdad22a7616a8ee5641b9f5a1faf89351ec76aa2f"
+        "sha256": "123b5767267d35cb2292221b76d0a67fd2435fdade70aa504cba63e8e236c427",
+        "version": "123b5767267d35cb2292221b76d0a67fd2435fdade70aa504cba63e8e236c427"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1192,10 +1192,10 @@
         "version": "d88910d7dcf6aa1af4333c51b99fe6062a66e5a6f6d6fc37656d57a962d16875"
       },
       {
-        "last_updated": "2026-12-02T10:22:04.978299+08:00",
+        "last_updated": "2026-12-05T18:11:29.327481+08:00",
         "name": "其他公告_zh-tw.json",
-        "sha256": "29f241c178ca939bb753f6c6d9ddc17e4e4fa2d80f91c6e11f353d7fb504527a",
-        "version": "29f241c178ca939bb753f6c6d9ddc17e4e4fa2d80f91c6e11f353d7fb504527a"
+        "sha256": "41f1b15d5f6fecdc30d7e68d78fe9e849b2d6109b79c9b4aec8c6ba3d0701ed5",
+        "version": "41f1b15d5f6fecdc30d7e68d78fe9e849b2d6109b79c9b4aec8c6ba3d0701ed5"
       },
       {
         "last_updated": "2026-12-02T10:22:04.978299+08:00",
@@ -1216,16 +1216,16 @@
         "version": "de40bac90dbd59399728e77df23b81b59f4b6a91bd48e53c88c5a2af8def395b"
       },
       {
-        "last_updated": "2026-12-04T16:16:27.752063+08:00",
+        "last_updated": "2026-12-05T18:11:29.327481+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "28e5cc793eca037f63a785b783760747ef85744ebca7fc834ac22ae984b40c95",
-        "version": "28e5cc793eca037f63a785b783760747ef85744ebca7fc834ac22ae984b40c95"
+        "sha256": "50a06feb65fc746ee34f53d9c48e35857777d4d6631258845513f3b5a60b58bf",
+        "version": "50a06feb65fc746ee34f53d9c48e35857777d4d6631258845513f3b5a60b58bf"
       },
       {
-        "last_updated": "2026-12-05T00:14:32.182255+08:00",
+        "last_updated": "2026-12-05T18:11:29.327481+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "0128e7d6c30a1eaee4f111e5f454d36221800be3cb99f57cc32073e5e4f2c717",
-        "version": "0128e7d6c30a1eaee4f111e5f454d36221800be3cb99f57cc32073e5e4f2c717"
+        "sha256": "fcc6577229f7adb07607194398dd949f4797121d4af26438d206d641b19a1c36",
+        "version": "fcc6577229f7adb07607194398dd949f4797121d4af26438d206d641b19a1c36"
       },
       {
         "last_updated": "2026-12-01T16:21:47.827036+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-05T16:14:09.054341+08:00"
+  "last_updated": "2026-12-05T18:11:29.327481+08:00"
 }
