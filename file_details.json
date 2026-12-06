@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-06T00:12:00.346958+08:00",
+        "last_updated": "2026-12-07T00:11:28.040652+08:00",
         "name": "announcements.json",
-        "sha256": "f45c639cb2b0a1e8ff93e52cffdd1b0364403c789920a5305475a462307c53f6",
-        "version": "f45c639cb2b0a1e8ff93e52cffdd1b0364403c789920a5305475a462307c53f6"
+        "sha256": "2d85aeefb117c435049e83fc6c64ea41df61b7ba2ddd9758f3a2e1418ba20ee4",
+        "version": "2d85aeefb117c435049e83fc6c64ea41df61b7ba2ddd9758f3a2e1418ba20ee4"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2012,10 +2012,10 @@
         "version": "a8a5e0db9201e41d5952a44f4399a9fcd3552fbf56747312cff8752df0ebe0f3"
       },
       {
-        "last_updated": "2026-12-03T18:15:53.191681+08:00",
+        "last_updated": "2026-12-07T00:11:28.040652+08:00",
         "name": "徵才訊息_zh-tw.json",
-        "sha256": "561dea4920ca314dc9d4b7db7aa22e79d8442dd28a7c060dcf27f03260e91051",
-        "version": "561dea4920ca314dc9d4b7db7aa22e79d8442dd28a7c060dcf27f03260e91051"
+        "sha256": "d4b285ac84a2a9c34b4274386801eeece30a2920c11bde39cdda8f6b384b65e3",
+        "version": "d4b285ac84a2a9c34b4274386801eeece30a2920c11bde39cdda8f6b384b65e3"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -2974,10 +2974,10 @@
         "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
       },
       {
-        "last_updated": "2026-12-03T08:41:56.006691+08:00",
+        "last_updated": "2026-12-07T00:11:28.040652+08:00",
         "name": "rss.json",
-        "sha256": "8a29101067b1d75963695c86ad4e427265902f6f2d2da0b5bf8fb67d1fb56ad0",
-        "version": "8a29101067b1d75963695c86ad4e427265902f6f2d2da0b5bf8fb67d1fb56ad0"
+        "sha256": "180e8b7bcb199f3218f5ebcba5d05427b1c650e981c0442cf74efd23d1c6a84a",
+        "version": "180e8b7bcb199f3218f5ebcba5d05427b1c650e981c0442cf74efd23d1c6a84a"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-06T00:12:00.346958+08:00"
+  "last_updated": "2026-12-07T00:11:28.040652+08:00"
 }
