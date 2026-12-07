@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-07T08:32:57.695642+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "announcements.json",
-        "sha256": "8e2d89933f2046fa5cf152da576e75a26ec8667b33ddc1c150b7cb599e973329",
-        "version": "8e2d89933f2046fa5cf152da576e75a26ec8667b33ddc1c150b7cb599e973329"
+        "sha256": "2986a3793ea7de4fc626575a09d4a9e0e7a08822c85c9d91e4e4149a7aad1ee3",
+        "version": "2986a3793ea7de4fc626575a09d4a9e0e7a08822c85c9d91e4e4149a7aad1ee3"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-07T08:32:57.695642+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "dining.json",
-        "sha256": "4c780a1a443249bf32a07137f4ff062fb1fe10ca805a3efec9ede37d138c7f29",
-        "version": "4c780a1a443249bf32a07137f4ff062fb1fe10ca805a3efec9ede37d138c7f29"
+        "sha256": "709241bae7ae303eeb5113a7d8bdfa7bf1aca0e543ede38a0d4ed78ee9275221",
+        "version": "709241bae7ae303eeb5113a7d8bdfa7bf1aca0e543ede38a0d4ed78ee9275221"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -398,16 +398,16 @@
         "version": "ec901a9c57098ac58622313a9e6a620bb85fac78c3b37c1894d4c92b77f9ec6b"
       },
       {
-        "last_updated": "2026-11-26T10:16:41.001165+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "News_en.json",
-        "sha256": "dd87eb0636c15d1b77ade7f0175a9f1f96392778cdbd5d026213e4f9aafd5fcc",
-        "version": "dd87eb0636c15d1b77ade7f0175a9f1f96392778cdbd5d026213e4f9aafd5fcc"
+        "sha256": "4c9ed133e445c4a62b12483de19da68312a06211784e8e5a359b70451335e6b6",
+        "version": "4c9ed133e445c4a62b12483de19da68312a06211784e8e5a359b70451335e6b6"
       },
       {
-        "last_updated": "2026-12-03T16:21:18.273763+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "公告_zh-tw.json",
-        "sha256": "054763dfaaa0a2400481d257cc744105454e0016fcf9d6168ff224fc31525e9b",
-        "version": "054763dfaaa0a2400481d257cc744105454e0016fcf9d6168ff224fc31525e9b"
+        "sha256": "ceafd02ebb31c7d03843f1af20ae88c036edffe87ba559d8305219d579c04a3a",
+        "version": "ceafd02ebb31c7d03843f1af20ae88c036edffe87ba559d8305219d579c04a3a"
       },
       {
         "last_updated": "2026-12-01T00:14:18.806906+08:00",
@@ -428,10 +428,10 @@
         "version": "255e90a966990484f9d3b8870967cbdc4761ec56ad8f62898b6c26dad74e2244"
       },
       {
-        "last_updated": "2026-12-01T14:27:44.780755+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "活動_會議_zh-tw.json",
-        "sha256": "3768fb2153eb5f7bb680c5efa6f1f6566c003d0a9e99123ff6911ab293b2470c",
-        "version": "3768fb2153eb5f7bb680c5efa6f1f6566c003d0a9e99123ff6911ab293b2470c"
+        "sha256": "69f13668b4528ead48ea80173bdf0993705b4d68123917553370e15936afd982",
+        "version": "69f13668b4528ead48ea80173bdf0993705b4d68123917553370e15936afd982"
       },
       {
         "last_updated": "2026-12-01T00:14:18.806906+08:00",
@@ -494,10 +494,10 @@
         "version": "ef83d4181493c53a523e3746b56d1ce4ad31065301ac47180e79eff060f9c13a"
       },
       {
-        "last_updated": "2026-12-01T00:14:18.806906+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "公告_zh-tw.json",
-        "sha256": "3470e7718698b3f4d99b41e857da15d03d8d549e25eba8cc026c910a8a133417",
-        "version": "3470e7718698b3f4d99b41e857da15d03d8d549e25eba8cc026c910a8a133417"
+        "sha256": "53d125b3a7c0cbbc742b61bad5a29bbf3e76cc3d964106017502d4f898c17335",
+        "version": "53d125b3a7c0cbbc742b61bad5a29bbf3e76cc3d964106017502d4f898c17335"
       },
       {
         "last_updated": "2026-11-30T00:12:15.520769+08:00",
@@ -628,10 +628,10 @@
         "version": "0b4a1efe8374cbe13b4ee2d9260311dd8e7e8d8259eac45b54fc365eb74cb01a"
       },
       {
-        "last_updated": "2026-12-03T16:21:18.273763+08:00",
+        "last_updated": "2026-12-07T10:18:08.378988+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "1ff015f269717e6b0ba24a9132abfcce826dae76c5b3a5d53ef6b6526fd04135",
-        "version": "1ff015f269717e6b0ba24a9132abfcce826dae76c5b3a5d53ef6b6526fd04135"
+        "sha256": "3125b07d73448318208824b9fa59cf45bd8579dfbab0f1b599bbcc957a1481ae",
+        "version": "3125b07d73448318208824b9fa59cf45bd8579dfbab0f1b599bbcc957a1481ae"
       }
     ],
     "announcements/工學院工學院學士班": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-07T08:32:57.695642+08:00"
+  "last_updated": "2026-12-07T10:18:08.378988+08:00"
 }
