@@ -139,7 +139,7 @@
             "id": "latest",
             "url": "https://www.ccxp.nthu.edu.tw/ccxp/INQUIRE/JH/OPENDATA/open_course_data.json",
             "path": "raw/latest.json",
-            "sha256": "826720f10e34e47472c3d18f22604c41acc23b48fbb44a9d020ec3b75853d878",
+            "sha256": "80607084a070d0fffa0b081c015b100faa402e8ea15e479548eb38278fca6904",
             "format": "json",
             "sheets": [],
             "supplemental_sheets": [],
@@ -149,7 +149,7 @@
             ],
             "converted": {
                 "path": "raw/converted/latest.json",
-                "sha256": "a12c75a677f520e95d38775f83aeb1b9d79607dc42d42774abf568cf2f095c59",
+                "sha256": "c95806ce78ed0617612d688b916459ee52057f95eae2be931d285aee10600a17",
                 "schema_version": 1
             }
         }
