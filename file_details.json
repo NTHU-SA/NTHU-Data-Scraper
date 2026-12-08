@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-08T12:13:54.575086+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "announcements.json",
-        "sha256": "97e30c996ed3f868c43c5bd2ba5f89cc8cd9571c4af9e495fff9be216098405b",
-        "version": "97e30c996ed3f868c43c5bd2ba5f89cc8cd9571c4af9e495fff9be216098405b"
+        "sha256": "db7a65e0012bfd04cb6432dd63abcce52849268e8c8b64c6c91b23df93b2cfe8",
+        "version": "db7a65e0012bfd04cb6432dd63abcce52849268e8c8b64c6c91b23df93b2cfe8"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -690,10 +690,10 @@
         "version": "7f0470f15fa5bfaba1c6314dc317caf62eea586e35e932c8c67ade0538178558"
       },
       {
-        "last_updated": "2026-12-07T14:28:49.499637+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "最新-校園資訊_zh-tw.json",
-        "sha256": "f09e5972a1c0fd25e47348c76c1745ffd4a1bdf0a20ff1b7bd2834fa2020c997",
-        "version": "f09e5972a1c0fd25e47348c76c1745ffd4a1bdf0a20ff1b7bd2834fa2020c997"
+        "sha256": "2b4dae9a8d5cca47e25f522ba5475292d88e3b47712874a4becb8bdd059633be",
+        "version": "2b4dae9a8d5cca47e25f522ba5475292d88e3b47712874a4becb8bdd059633be"
       },
       {
         "last_updated": "2026-12-03T16:21:18.273763+08:00",
@@ -904,10 +904,10 @@
         "version": "2fc225940e9790895906aa30befb2dcb8755570e2c812d472ffd70c9f8721142"
       },
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "News_en.json",
-        "sha256": "30a4caa9a45e1241c121bb754585c8f3b03fac8e0645467221158f77226b0082",
-        "version": "30a4caa9a45e1241c121bb754585c8f3b03fac8e0645467221158f77226b0082"
+        "sha256": "9928b9acc0e79f2bd1623a6b9f21fdd864dc40c3ccd4503a1fe9952bf33969cf",
+        "version": "9928b9acc0e79f2bd1623a6b9f21fdd864dc40c3ccd4503a1fe9952bf33969cf"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -934,10 +934,10 @@
         "version": "c844815bf59599ca825c51fe475fc813989d217bc70cd101dd664ff31494e63e"
       },
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "1aec2d7668dcd213d128eb4cdaee5722dd10cd31c305f8c58ac0029322574ba2",
-        "version": "1aec2d7668dcd213d128eb4cdaee5722dd10cd31c305f8c58ac0029322574ba2"
+        "sha256": "0b63b81e46d01c4d0ce548e1b3167ed01e1d944a2e6d7275da73c69bc5915d80",
+        "version": "0b63b81e46d01c4d0ce548e1b3167ed01e1d944a2e6d7275da73c69bc5915d80"
       }
     ],
     "announcements/教務處智慧製造跨院高階主管碩士在職學位學程": [
@@ -1366,10 +1366,10 @@
         "version": "841a592e2addfc5c127d38fef80dfbe69ed2bb357ad15a9ed63495d98a225031"
       },
       {
-        "last_updated": "2026-12-08T12:13:54.575086+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "f34b58ed35b73f89a021473cccdc45d3d217c06b043b7c57f292259ddfe184b2",
-        "version": "f34b58ed35b73f89a021473cccdc45d3d217c06b043b7c57f292259ddfe184b2"
+        "sha256": "3179ac870a17953e983a7e530ea59fae40740d517091913c44d3d699a0aab339",
+        "version": "3179ac870a17953e983a7e530ea59fae40740d517091913c44d3d699a0aab339"
       },
       {
         "last_updated": "2026-11-27T10:16:50.719372+08:00",
@@ -1990,10 +1990,10 @@
         "version": "a0035d155c29fa4a41091d83487d479e8062fcbe75a0fa1a526d9890897c5881"
       },
       {
-        "last_updated": "2026-12-07T16:18:27.388693+08:00",
+        "last_updated": "2026-12-08T14:19:54.300498+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "00885da54d73811f0fa8920cb82265dcaaa062eccc7253443b9c2fe5b7efa955",
-        "version": "00885da54d73811f0fa8920cb82265dcaaa062eccc7253443b9c2fe5b7efa955"
+        "sha256": "d3893c17117e93d5175944871508736990065b8f73d3d9d85992cd377ac3376d",
+        "version": "d3893c17117e93d5175944871508736990065b8f73d3d9d85992cd377ac3376d"
       }
     ],
     "announcements/竹師教育學院性_別教育發展中心": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T12:13:54.575086+08:00"
+  "last_updated": "2026-12-08T14:19:54.300498+08:00"
 }
