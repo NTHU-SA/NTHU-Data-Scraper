@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-08T16:16:05.533185+08:00",
+        "last_updated": "2026-12-08T18:12:34.016439+08:00",
         "name": "announcements.json",
-        "sha256": "5dfe76e9ab62fadcaf650581516cb366849fd4202e5ba62d457e1405d6ded1aa",
-        "version": "5dfe76e9ab62fadcaf650581516cb366849fd4202e5ba62d457e1405d6ded1aa"
+        "sha256": "dfef67e08c7578047cddcb7ef3fde9c8f7d123ec50d6c019d65bcf7ae0c26e7e",
+        "version": "dfef67e08c7578047cddcb7ef3fde9c8f7d123ec50d6c019d65bcf7ae0c26e7e"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -904,10 +904,10 @@
         "version": "2fc225940e9790895906aa30befb2dcb8755570e2c812d472ffd70c9f8721142"
       },
       {
-        "last_updated": "2026-12-08T14:19:54.300498+08:00",
+        "last_updated": "2026-12-08T18:12:34.016439+08:00",
         "name": "News_en.json",
-        "sha256": "9928b9acc0e79f2bd1623a6b9f21fdd864dc40c3ccd4503a1fe9952bf33969cf",
-        "version": "9928b9acc0e79f2bd1623a6b9f21fdd864dc40c3ccd4503a1fe9952bf33969cf"
+        "sha256": "17517402cb775a8eb58f0cb210351a059ae28d6dd788264851e0337713c1d4ff",
+        "version": "17517402cb775a8eb58f0cb210351a059ae28d6dd788264851e0337713c1d4ff"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -934,10 +934,10 @@
         "version": "c844815bf59599ca825c51fe475fc813989d217bc70cd101dd664ff31494e63e"
       },
       {
-        "last_updated": "2026-12-08T14:19:54.300498+08:00",
+        "last_updated": "2026-12-08T18:12:34.016439+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "0b63b81e46d01c4d0ce548e1b3167ed01e1d944a2e6d7275da73c69bc5915d80",
-        "version": "0b63b81e46d01c4d0ce548e1b3167ed01e1d944a2e6d7275da73c69bc5915d80"
+        "sha256": "ec5e8402af8efc06502df0764a0166b0400d920d418eeca3f0e181514700fb68",
+        "version": "ec5e8402af8efc06502df0764a0166b0400d920d418eeca3f0e181514700fb68"
       }
     ],
     "announcements/教務處智慧製造跨院高階主管碩士在職學位學程": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-08T16:16:05.533185+08:00"
+  "last_updated": "2026-12-08T18:12:34.016439+08:00"
 }
