@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-09T18:14:35.292893+08:00",
+        "last_updated": "2026-12-10T00:16:04.879000+08:00",
         "name": "announcements.json",
-        "sha256": "dc81567d724e67f606a6b033c4472730205a7c7567b1e51d490f75ec517ff7f0",
-        "version": "dc81567d724e67f606a6b033c4472730205a7c7567b1e51d490f75ec517ff7f0"
+        "sha256": "ba4e82386116f4339b764f4a856618d28825884e367912b56cbbe62a0e3da63b",
+        "version": "ba4e82386116f4339b764f4a856618d28825884e367912b56cbbe62a0e3da63b"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -72,10 +72,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-12-09T16:18:48.568239+08:00",
+        "last_updated": "2026-12-10T00:16:04.879000+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "75f6122e7771ba69337177d46ecfc678bbbb22130080b41a8cfbdb0ae6dcb42a",
-        "version": "75f6122e7771ba69337177d46ecfc678bbbb22130080b41a8cfbdb0ae6dcb42a"
+        "sha256": "ec00f075f69b952fa969c3446b249b02ab40b182678d494e811842d0ec95fdf8",
+        "version": "ec00f075f69b952fa969c3446b249b02ab40b182678d494e811842d0ec95fdf8"
       },
       {
         "last_updated": "2026-12-09T16:18:48.568239+08:00",
@@ -258,10 +258,10 @@
         "version": "0e0ae838fdfb5ccfb7e52023e582ce5f40145d72364df6085d7b3bcff8726bcc"
       },
       {
-        "last_updated": "2026-11-23T14:28:27.690834+08:00",
+        "last_updated": "2026-12-10T00:16:04.879000+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "d96015c8514cd5f0f0b1aa3c4811cacb02a71329bba6c2cf613338f169291c11",
-        "version": "d96015c8514cd5f0f0b1aa3c4811cacb02a71329bba6c2cf613338f169291c11"
+        "sha256": "738b3f5347eb54468fc07cff89f1b22cfd05e89e11fc5558d7d44bca14b2b2b4",
+        "version": "738b3f5347eb54468fc07cff89f1b22cfd05e89e11fc5558d7d44bca14b2b2b4"
       }
     ],
     "announcements/合校停招系所聯合辦事處（教務處支援）": [
@@ -2974,10 +2974,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-08T00:13:33.187595+08:00",
+        "last_updated": "2026-12-10T00:16:04.879000+08:00",
         "name": "rss.json",
-        "sha256": "9170104428ab598cc2a65d7be332ec1ac1be3168a533d010005404b0bfe891bd",
-        "version": "9170104428ab598cc2a65d7be332ec1ac1be3168a533d010005404b0bfe891bd"
+        "sha256": "e5694de1673adef6b276176e86469755412b93d7d27de1e1fe9067d76a2796eb",
+        "version": "e5694de1673adef6b276176e86469755412b93d7d27de1e1fe9067d76a2796eb"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T18:14:35.292893+08:00"
+  "last_updated": "2026-12-10T00:16:04.879000+08:00"
 }
