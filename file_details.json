@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-09T16:18:48.568239+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "announcements.json",
-        "sha256": "1f814458710de2c6ac49eb3ee47273dec7d8f893e0a146426bd1031b140707de",
-        "version": "1f814458710de2c6ac49eb3ee47273dec7d8f893e0a146426bd1031b140707de"
+        "sha256": "dc81567d724e67f606a6b033c4472730205a7c7567b1e51d490f75ec517ff7f0",
+        "version": "dc81567d724e67f606a6b033c4472730205a7c7567b1e51d490f75ec517ff7f0"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-09T10:16:46.868355+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "dining.json",
-        "sha256": "84f25143004693a8ce2d82e6753ef1eb43fdf8aa38245db912cce83cf2460d67",
-        "version": "84f25143004693a8ce2d82e6753ef1eb43fdf8aa38245db912cce83cf2460d67"
+        "sha256": "ddeeed66e3c3e9957800e9f7e319a8bafe1427b0af36d8df0431081d43a6a61b",
+        "version": "ddeeed66e3c3e9957800e9f7e319a8bafe1427b0af36d8df0431081d43a6a61b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -546,16 +546,16 @@
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
       {
-        "last_updated": "2026-12-04T10:19:34.933799+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "中心公告_zh-tw.json",
-        "sha256": "3e54f85ff8cf15345fd2cd435527ed387d1c67e03ade328852d1782bf60c5a26",
-        "version": "3e54f85ff8cf15345fd2cd435527ed387d1c67e03ade328852d1782bf60c5a26"
+        "sha256": "5cb02d9ac693d33fe4ee5b8b4b70a5351ae6f0db94c4194918f8820205569fbb",
+        "version": "5cb02d9ac693d33fe4ee5b8b4b70a5351ae6f0db94c4194918f8820205569fbb"
       },
       {
-        "last_updated": "2026-12-08T12:13:54.575086+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "校園輔導活動-本學期_zh-tw.json",
-        "sha256": "b45783d6759ec4e9c9f62a9f3c75e00589d30eecb75dfe1acdaf74f1a8c76da6",
-        "version": "b45783d6759ec4e9c9f62a9f3c75e00589d30eecb75dfe1acdaf74f1a8c76da6"
+        "sha256": "3b485e720fa20c2b0af84a252dde6c723569a6123e31d47e8f4ae78d5447af34",
+        "version": "3b485e720fa20c2b0af84a252dde6c723569a6123e31d47e8f4ae78d5447af34"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -566,10 +566,10 @@
     ],
     "announcements/工學院": [
       {
-        "last_updated": "2026-12-04T18:12:19.840103+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "783d0c2684fc4ee63bad1d60cd459b9dd436722d1f0f8066db911169291f91b5",
-        "version": "783d0c2684fc4ee63bad1d60cd459b9dd436722d1f0f8066db911169291f91b5"
+        "sha256": "409cc2a325d949e34204da500a3bbe9036763aabc514795648f2188b859669e1",
+        "version": "409cc2a325d949e34204da500a3bbe9036763aabc514795648f2188b859669e1"
       },
       {
         "last_updated": "2026-12-02T00:17:57.279914+08:00",
@@ -628,10 +628,10 @@
         "version": "0b4a1efe8374cbe13b4ee2d9260311dd8e7e8d8259eac45b54fc365eb74cb01a"
       },
       {
-        "last_updated": "2026-12-07T10:18:08.378988+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "3125b07d73448318208824b9fa59cf45bd8579dfbab0f1b599bbcc957a1481ae",
-        "version": "3125b07d73448318208824b9fa59cf45bd8579dfbab0f1b599bbcc957a1481ae"
+        "sha256": "9664dbb786986f4d693acaf1d62b0cce0a0f5dac4ed43c64a8b15592ff31a61a",
+        "version": "9664dbb786986f4d693acaf1d62b0cce0a0f5dac4ed43c64a8b15592ff31a61a"
       }
     ],
     "announcements/工學院工學院學士班": [
@@ -778,10 +778,10 @@
     ],
     "announcements/師資培育中心": [
       {
-        "last_updated": "2026-12-04T10:19:34.933799+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "徵才_研習_zh-tw.json",
-        "sha256": "9a477193ca671ec46450a187a6239d89762b21f587f6cbc76e26e12530f724d9",
-        "version": "9a477193ca671ec46450a187a6239d89762b21f587f6cbc76e26e12530f724d9"
+        "sha256": "3b6a625f092672cfb522e129df86de29a04f2f325412c1ea06f180af713ba178",
+        "version": "3b6a625f092672cfb522e129df86de29a04f2f325412c1ea06f180af713ba178"
       },
       {
         "last_updated": "2026-12-08T10:16:39.048338+08:00",
@@ -2074,10 +2074,10 @@
         "version": "a88d2ef2dc674f47269354e16f1339b6b8c70d5caf658fa0b591363edd02c25d"
       },
       {
-        "last_updated": "2026-10-13T20:31:16.453406+08:00",
+        "last_updated": "2026-12-09T18:14:35.292893+08:00",
         "name": "轉知訊息_zh-tw.json",
-        "sha256": "04cf810659eba1bf3ea442af1fc4312978f3f11538e90e19a3382a05e972bea4",
-        "version": "04cf810659eba1bf3ea442af1fc4312978f3f11538e90e19a3382a05e972bea4"
+        "sha256": "dd140ff38747f049f0dd07e47a53f1ce50875c118498b4038a3e99310f50f51e",
+        "version": "dd140ff38747f049f0dd07e47a53f1ce50875c118498b4038a3e99310f50f51e"
       }
     ],
     "announcements/竹師教育學院數理教育研究所": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T16:18:48.568239+08:00"
+  "last_updated": "2026-12-09T18:14:35.292893+08:00"
 }
