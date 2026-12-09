@@ -2508,6 +2508,11 @@
         "department": "清華公佈欄",
         "articles": [
             {
+                "title": "【物理系】2027年物理年會誠徵會議工讀生(至12/15)",
+                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320517,r5075.php?Lang=zh-tw",
+                "date": "2026-12-09"
+            },
+            {
                 "title": "【誠徵】國立清華大學分子醫學研究所粒線體實驗室 誠徵碩士級研究助理",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320481,r5075.php?Lang=zh-tw",
                 "date": "2026-12-09"
@@ -2560,11 +2565,6 @@
             {
                 "title": "💡氣候風險正在改變投資規則！企業如何掌握永續金融新局？",
                 "link": "https://bulletin.site.nthu.edu.tw/p/450-1086-319733,c0.php?Lang=zh-tw",
-                "date": "2026-12-01"
-            },
-            {
-                "title": "【徵才】國立清華大學校園安全中心徵求行政組員（校安人員）1名",
-                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-319696,r5075.php?Lang=zh-tw",
                 "date": "2026-12-01"
             }
         ]
@@ -4119,6 +4119,16 @@
         "department": "清華學院通識教育中心",
         "articles": [
             {
+                "title": "[Recruitment] Professor Wen-Yuan Lin is seeking teaching assistants for two core general education courses in Spring 2027. Click here for details.",
+                "link": "https://cge.site.nthu.edu.tw/var/file/573/1573/img/4914/880027051.pdf",
+                "date": ""
+            },
+            {
+                "title": "[Course] 2027 General Education Travel and Learning Series: “Exploring Central Taiwan” – Applications Are Now Open!",
+                "link": "https://cge.site.nthu.edu.tw/p/406-1573-320415,r11.php?Lang=en",
+                "date": ""
+            },
+            {
                 "title": "[Courses] Important Notice: Student Leave Regulations During Final Examinations",
                 "link": "https://cge.site.nthu.edu.tw/p/406-1573-319875,r11.php?Lang=en",
                 "date": ""
@@ -4166,16 +4176,6 @@
             {
                 "title": "[Course] 2026 Summer College Courses Now Available – Students Are Welcome to Enroll. Please visit the website for details.",
                 "link": "https://scollege.org.tw/default/courses/index",
-                "date": ""
-            },
-            {
-                "title": "[TA Recruitment] Professor Hui-Hsuan Chao is seeking one TA for the Core GE course “Musical Classics: Classical Music of the World and Its Canonical Works” in Fall 115. Click for details.",
-                "link": "https://cge.site.nthu.edu.tw/var/file/573/1573/img/4914/371214158.pdf",
-                "date": ""
-            },
-            {
-                "title": "2026 NTHU EMI CertPT Workshop – Register Now!",
-                "link": "https://cge.site.nthu.edu.tw/p/406-1573-308871,r11.php?Lang=en",
                 "date": ""
             }
         ]
@@ -7202,6 +7202,11 @@
         "department": "竹師教育學院教育與學習科技學系",
         "articles": [
             {
+                "title": "【活動公告】教科系115學年 統計學&質性研究 工作坊",
+                "link": "https://delt.site.nthu.edu.tw/p/406-1129-320516,r1.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "115學年度(第2學期)教育學推廣教育碩士學分班 (線上授課)｜2026-12-08 公告&報名",
                 "link": "https://delt.site.nthu.edu.tw/p/450-1129-320438,c0.php?Lang=zh-tw",
                 "date": ""
@@ -7254,11 +7259,6 @@
             {
                 "title": "【招生公告】116學年度碩士班課程組考試入學(免筆試採書審+面試,115年11月24日-12月1日網路報名)",
                 "link": "https://delt.site.nthu.edu.tw/p/450-1129-317771,c0.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "【招生公告】116學年度碩士班行政組考試入學(免筆試採書審+面試,115年11月24日-12月1日網路報名)",
-                "link": "https://delt.site.nthu.edu.tw/p/450-1129-317772,c0.php?Lang=zh-tw",
                 "date": ""
             }
         ]
@@ -13420,6 +13420,11 @@
         "department": "工學院工業工程與工程管理學系",
         "articles": [
             {
+                "title": "腦機介面與其日常生活應用 演講者：王有德 博士(中研院資訊科技創新研究中心)",
+                "link": "https://ieem.site.nthu.edu.tw/p/406-1310-320524,r2715.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "Beyond AI: 1. Toward Adaptive Intelligence 2. Power Challenges for Data Centers 演講者: 陳俊宏 教授 (Department of Systems Engineering & Operations Research, George Mason University, USA)",
                 "link": "https://ieem.site.nthu.edu.tw/p/406-1310-320322,r2715.php?Lang=zh-tw",
                 "date": ""
@@ -13472,11 +13477,6 @@
             {
                 "title": "AI 時代的軟體開發方法論 演講者：林世鵬 部經理 (台積電)",
                 "link": "https://ieem.site.nthu.edu.tw/p/406-1310-315925,r2715.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "從智慧載具到智慧交控： 實體AI如何串起感知、決策與移動 演講者：黃志勝 博士(義隆電子股份有限公司)",
-                "link": "https://ieem.site.nthu.edu.tw/p/406-1310-315400,r2715.php?Lang=zh-tw",
                 "date": ""
             }
         ]
@@ -19835,6 +19835,26 @@
         "department": "清華學院體育室",
         "articles": [
             {
+                "title": "【115學年度寒假】教職員工有氧舞蹈班錄取名單(體育館)",
+                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-320522,r11.php",
+                "date": "2026-12-09"
+            },
+            {
+                "title": "【115學年度寒假】教職員工瑜珈班錄取名單(體育館)",
+                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-320523,r11.php",
+                "date": "2026-12-09"
+            },
+            {
+                "title": "【115學年度寒假】教職員工有氧舞蹈班錄取名單(校友館)",
+                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-320525,r11.php",
+                "date": "2026-12-09"
+            },
+            {
+                "title": "【115學年度寒假】教職員工瑜珈班錄取名單(校友館)",
+                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-320526,r11.php",
+                "date": "2026-12-09"
+            },
+            {
                 "title": "【寒假營隊招生】2027年國立清華大學運動營隊足球、羽球冬令營",
                 "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-318803,r11.php",
                 "date": "2026-11-21"
@@ -19873,26 +19893,6 @@
                 "title": "【體育室】校友體育館羽球場地預約規則注意事項",
                 "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-305464,r11.php",
                 "date": "2026-03-27"
-            },
-            {
-                "title": "【115學年度寒假】教職員工有氧舞蹈班簡章(體育館)",
-                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-318821,r11.php",
-                "date": "2026-11-23"
-            },
-            {
-                "title": "【115學年度寒假】教職員工瑜珈班簡章(體育館)",
-                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-318822,r11.php",
-                "date": "2026-11-23"
-            },
-            {
-                "title": "【115學年度寒假】教職員工瑜珈班簡章(校友館)",
-                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-318825,r11.php",
-                "date": "2026-11-23"
-            },
-            {
-                "title": "【115學年度寒假】教職員工有氧舞蹈班簡章(校友館)",
-                "link": "https://nthupeo.site.nthu.edu.tw/p/406-1265-318824,r11.php",
-                "date": "2026-11-23"
             }
         ]
     },
@@ -20301,6 +20301,11 @@
         "department": "人事室",
         "articles": [
             {
+                "title": "〔法規〕行政院人事行政總處彙編「純舊制工友合意結算退休金Q&A（115年12月）」及 「結存舊制工友退休金年資協議書」並修正「工友管理小百科（115年12月）」，電子檔，歡迎下載運用。",
+                "link": "https://person.site.nthu.edu.tw/p/406-1066-320527,r3174.php?Lang=zh-tw",
+                "date": "2026-12-09"
+            },
+            {
                 "title": "教育部函有關軍事學校具軍職身分教師轉任公立學校教師，其薪級應如何敘定一案。",
                 "link": "https://person.site.nthu.edu.tw/p/406-1066-319139,r3174.php?Lang=zh-tw",
                 "date": "2026-11-26"
@@ -20433,6 +20438,11 @@
         "language": "zh-tw",
         "department": "人事室",
         "articles": [
+            {
+                "title": "〔法規〕行政院人事行政總處彙編「純舊制工友合意結算退休金Q&A（115年12月）」及 「結存舊制工友退休金年資協議書」並修正「工友管理小百科（115年12月）」，電子檔，歡迎下載運用。",
+                "link": "https://person.site.nthu.edu.tw/p/406-1066-320527,r875.php?Lang=zh-tw",
+                "date": "2026-12-09"
+            },
             {
                 "title": "(轉知)國立中央大學總務處事務組(駐警隊)誠徵「契約駐衛警察人員」1名",
                 "link": "https://person.site.nthu.edu.tw/p/406-1066-320482,r875.php?Lang=zh-tw",
@@ -20577,11 +20587,6 @@
                 "title": "【轉知】考選部「原住民族特考懶人包」",
                 "link": "https://person.site.nthu.edu.tw/p/406-1066-307728,r875.php?Lang=zh-tw",
                 "date": "2026-04-30"
-            },
-            {
-                "title": "115年度校聘人員升級名單",
-                "link": "https://person.site.nthu.edu.tw/p/406-1066-307281,r875.php?Lang=zh-tw",
-                "date": "2026-04-24"
             }
         ]
     },
@@ -20635,6 +20640,11 @@
                 "date": ""
             },
             {
+                "title": "【物理系】2027年物理年會誠徵會議工讀生(至12/15)",
+                "link": "https://phys.site.nthu.edu.tw/p/406-1335-320518,r3567.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "【交換申請資訊】116學年度上學期(2027秋)赴陸港澳交換",
                 "link": "https://phys.site.nthu.edu.tw/p/406-1335-320454,r3567.php?Lang=zh-tw",
                 "date": ""
@@ -20642,11 +20652,6 @@
             {
                 "title": "生輔組公告：期末考請假規範",
                 "link": "https://phys.site.nthu.edu.tw/p/406-1335-320453,r3567.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "【招生公告】116學年度大學申請入學相關資訊公告",
-                "link": "https://phys.site.nthu.edu.tw/p/406-1335-320251,r3567.php?Lang=zh-tw",
                 "date": ""
             }
         ]
@@ -20711,6 +20716,11 @@
                 "date": ""
             },
             {
+                "title": "【物理系】2027年物理年會誠徵會議工讀生(至12/15)",
+                "link": "https://phys.site.nthu.edu.tw/p/406-1335-320518,r3568.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "【交換申請資訊】116學年度上學期(2027秋)赴陸港澳交換",
                 "link": "https://phys.site.nthu.edu.tw/p/406-1335-320454,r3568.php?Lang=zh-tw",
                 "date": ""
@@ -20758,11 +20768,6 @@
             {
                 "title": "【通知】115年物理學系五年學碩士學位申請公告",
                 "link": "https://phys.site.nthu.edu.tw/p/406-1335-303536,r3568.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "【招生公告】114學年度辦理第二次逕行修讀博士學位通知",
-                "link": "https://phys.site.nthu.edu.tw/p/406-1335-303368,r3568.php?Lang=zh-tw",
                 "date": ""
             }
         ]
