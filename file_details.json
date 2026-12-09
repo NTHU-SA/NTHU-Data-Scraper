@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-09T12:16:52.417664+08:00",
+        "last_updated": "2026-12-09T14:23:48.978899+08:00",
         "name": "announcements.json",
-        "sha256": "134e613cce647596bc428f4d3e6688185b10b98443763d337ffb893d5faa32fe",
-        "version": "134e613cce647596bc428f4d3e6688185b10b98443763d337ffb893d5faa32fe"
+        "sha256": "77622ba8093e5a139d86dad2381feb1f36f849c8a6eac3c7397d3b7cfeff099c",
+        "version": "77622ba8093e5a139d86dad2381feb1f36f849c8a6eac3c7397d3b7cfeff099c"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -714,10 +714,10 @@
         "version": "888690ac368ed46686c46213e4400149b6f6257d5f1c4d80b997760f6f101c2b"
       },
       {
-        "last_updated": "2026-12-07T14:28:49.499637+08:00",
+        "last_updated": "2026-12-09T14:23:48.978899+08:00",
         "name": "系上資訊_zh-tw.json",
-        "sha256": "55aec2178a5cf1481989d016e8785b8b8ccf147aeeb143dd41214bb1030de51b",
-        "version": "55aec2178a5cf1481989d016e8785b8b8ccf147aeeb143dd41214bb1030de51b"
+        "sha256": "a45ba3a33003514d27e6db31f58e7497fc028d454018d602f0dc74adf4a6b55f",
+        "version": "a45ba3a33003514d27e6db31f58e7497fc028d454018d602f0dc74adf4a6b55f"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -904,10 +904,10 @@
         "version": "2fc225940e9790895906aa30befb2dcb8755570e2c812d472ffd70c9f8721142"
       },
       {
-        "last_updated": "2026-12-08T20:17:59.454184+08:00",
+        "last_updated": "2026-12-09T14:23:48.978899+08:00",
         "name": "News_en.json",
-        "sha256": "2b43230b191248153d38ff2759566e6e26ffc634219d61c0d3b4b40860b66364",
-        "version": "2b43230b191248153d38ff2759566e6e26ffc634219d61c0d3b4b40860b66364"
+        "sha256": "c12c643ec185ca4a0d831c6c81dcea1665ad11f8f502dac1261b51fc6329a0bd",
+        "version": "c12c643ec185ca4a0d831c6c81dcea1665ad11f8f502dac1261b51fc6329a0bd"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -934,10 +934,10 @@
         "version": "c844815bf59599ca825c51fe475fc813989d217bc70cd101dd664ff31494e63e"
       },
       {
-        "last_updated": "2026-12-08T20:17:59.454184+08:00",
+        "last_updated": "2026-12-09T14:23:48.978899+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "8a33a4a7bfc9b8ae3fb43f618fbd43575e1523d23c85db92625df99cf346b75f",
-        "version": "8a33a4a7bfc9b8ae3fb43f618fbd43575e1523d23c85db92625df99cf346b75f"
+        "sha256": "cecf45588ed29beeb5e15b13eb8c38fb06b8a8fe7fe697e844b07e785332a96e",
+        "version": "cecf45588ed29beeb5e15b13eb8c38fb06b8a8fe7fe697e844b07e785332a96e"
       }
     ],
     "announcements/教務處智慧製造跨院高階主管碩士在職學位學程": [
@@ -2968,10 +2968,10 @@
     ],
     "libraries": [
       {
-        "last_updated": "2026-11-30T12:16:30.480756+08:00",
+        "last_updated": "2026-12-09T14:23:48.978899+08:00",
         "name": "calendars.json",
-        "sha256": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a",
-        "version": "6579d4cf43fa93da765f6720653f5a7f2ab06ffd236d9d192dd44b3a3010cd1a"
+        "sha256": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4",
+        "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
         "last_updated": "2026-12-08T00:13:33.187595+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T12:16:52.417664+08:00"
+  "last_updated": "2026-12-09T14:23:48.978899+08:00"
 }
