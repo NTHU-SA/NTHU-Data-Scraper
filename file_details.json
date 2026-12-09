@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-09T10:16:46.868355+08:00",
+        "last_updated": "2026-12-09T12:16:52.417664+08:00",
         "name": "announcements.json",
-        "sha256": "1b74c25bed9beca0873616e16bf9a031ead288aff9e315272da8d92f6115ca32",
-        "version": "1b74c25bed9beca0873616e16bf9a031ead288aff9e315272da8d92f6115ca32"
+        "sha256": "134e613cce647596bc428f4d3e6688185b10b98443763d337ffb893d5faa32fe",
+        "version": "134e613cce647596bc428f4d3e6688185b10b98443763d337ffb893d5faa32fe"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -214,10 +214,10 @@
         "version": "44bd6fd5ff331550a30289d1c55b28ebd3d47a3678a8664747c719c3397c974d"
       },
       {
-        "last_updated": "2026-11-20T12:14:38.518134+08:00",
+        "last_updated": "2026-12-09T12:16:52.417664+08:00",
         "name": "徵才實習公告_zh-tw.json",
-        "sha256": "71600b33e519f0c2d502fb1e049ffd2d565da9bdb71892713d4b1d3224e51aa3",
-        "version": "71600b33e519f0c2d502fb1e049ffd2d565da9bdb71892713d4b1d3224e51aa3"
+        "sha256": "c326545642d3d085689b477625ea0a166bc6c09c20e86a616c22ff9c497f6507",
+        "version": "c326545642d3d085689b477625ea0a166bc6c09c20e86a616c22ff9c497f6507"
       },
       {
         "last_updated": "2026-10-03T02:54:31.558374+08:00",
@@ -538,10 +538,10 @@
         "version": "6858ef0f9d171b986b4208f85dc3e3c2e39f49e1e51b1ad0ceb4200528dc45aa"
       },
       {
-        "last_updated": "2026-12-03T10:23:00.788641+08:00",
+        "last_updated": "2026-12-09T12:16:52.417664+08:00",
         "name": "課外組重要公告_zh-tw.json",
-        "sha256": "b883f88d8ad6232397879aabf69a69cd4f100beb0c04b1fd6fd3eb031d1c15d0",
-        "version": "b883f88d8ad6232397879aabf69a69cd4f100beb0c04b1fd6fd3eb031d1c15d0"
+        "sha256": "262c6023440fa70513c371416810002da0725f4e107f03baf31bbc6065a18a29",
+        "version": "262c6023440fa70513c371416810002da0725f4e107f03baf31bbc6065a18a29"
       }
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
@@ -1366,10 +1366,10 @@
         "version": "841a592e2addfc5c127d38fef80dfbe69ed2bb357ad15a9ed63495d98a225031"
       },
       {
-        "last_updated": "2026-12-09T10:16:46.868355+08:00",
+        "last_updated": "2026-12-09T12:16:52.417664+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "d81d41939b8fb311905c82303b616c92749bc0b788cda1de567ed526ff0f126e",
-        "version": "d81d41939b8fb311905c82303b616c92749bc0b788cda1de567ed526ff0f126e"
+        "sha256": "9c5cec289231ed8ec7755359308a4e48213932d86c0df6d530814f065e196b4b",
+        "version": "9c5cec289231ed8ec7755359308a4e48213932d86c0df6d530814f065e196b4b"
       },
       {
         "last_updated": "2026-11-27T10:16:50.719372+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-09T10:16:46.868355+08:00"
+  "last_updated": "2026-12-09T12:16:52.417664+08:00"
 }
