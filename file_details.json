@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-10T18:14:28.385126+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "announcements.json",
-        "sha256": "07e72a0fa227096d86763464f192755101277c94033f643f2e38045c7932e38b",
-        "version": "07e72a0fa227096d86763464f192755101277c94033f643f2e38045c7932e38b"
+        "sha256": "1bcfa10505d6d273c827d843f706a12b19c07e54b0dc8515afb213fcce678215",
+        "version": "1bcfa10505d6d273c827d843f706a12b19c07e54b0dc8515afb213fcce678215"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -442,16 +442,16 @@
     ],
     "announcements/學務處校園安全中心(水木生活中心2樓)": [
       {
-        "last_updated": "2026-10-03T02:54:31.558374+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "兵役_zh-tw.json",
-        "sha256": "3e78ca93f95c9b9279dd1ce277e45c9e81f1d59cccfbb24f8d0c948b54213ac3",
-        "version": "3e78ca93f95c9b9279dd1ce277e45c9e81f1d59cccfbb24f8d0c948b54213ac3"
+        "sha256": "9f255bdb5167a72ac171b23420a8ca8a7b82e20a7e0a27220367a1540d68f874",
+        "version": "9f255bdb5167a72ac171b23420a8ca8a7b82e20a7e0a27220367a1540d68f874"
       },
       {
-        "last_updated": "2026-11-13T00:13:36.430232+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "3e4346b2871cbd0634d082430956a3bbb5fbcd2b4a6fd58c9a30b63d7765253a",
-        "version": "3e4346b2871cbd0634d082430956a3bbb5fbcd2b4a6fd58c9a30b63d7765253a"
+        "sha256": "79b7e8f66d1f03e91f2b934cdc05472d997b7da4c892fd05c03e33432fa25acf",
+        "version": "79b7e8f66d1f03e91f2b934cdc05472d997b7da4c892fd05c03e33432fa25acf"
       }
     ],
     "announcements/學務處生活輔導組(水木生活中心2樓)": [
@@ -1216,16 +1216,16 @@
         "version": "de40bac90dbd59399728e77df23b81b59f4b6a91bd48e53c88c5a2af8def395b"
       },
       {
-        "last_updated": "2026-12-10T16:19:04.132799+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "3ac914d7ea6fa191f6cc0142c760d9732677d70c74f503bfcf232f363e547329",
-        "version": "3ac914d7ea6fa191f6cc0142c760d9732677d70c74f503bfcf232f363e547329"
+        "sha256": "627242ff524b091b712e14c299234cebe91d02121224a3c72e2cd3bed3535c58",
+        "version": "627242ff524b091b712e14c299234cebe91d02121224a3c72e2cd3bed3535c58"
       },
       {
-        "last_updated": "2026-12-10T16:19:04.132799+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "fe64b15075c8c52c3c88f15660658fd5477d04e3e13edd7a94aeff06607d7c99",
-        "version": "fe64b15075c8c52c3c88f15660658fd5477d04e3e13edd7a94aeff06607d7c99"
+        "sha256": "ab0acaa011f7a0478b65ebb6ee8eb0c1b7eaf95dee0760fa7eece0b1a59bfb76",
+        "version": "ab0acaa011f7a0478b65ebb6ee8eb0c1b7eaf95dee0760fa7eece0b1a59bfb76"
       },
       {
         "last_updated": "2026-12-01T16:21:47.827036+08:00",
@@ -1234,10 +1234,10 @@
         "version": "7c514a49de5789f0b6f4790e619ba7cd78f7637b65b81d38752be8fe90e9a897"
       },
       {
-        "last_updated": "2026-12-10T16:19:04.132799+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "78caf9088ef643736556f431e9044515e59bc61dccdd64981ccec82525678f47",
-        "version": "78caf9088ef643736556f431e9044515e59bc61dccdd64981ccec82525678f47"
+        "sha256": "252c6c0d7d3da4f3319ecf43d00cd23455cbe350c28e3f5a611770c97411b8fe",
+        "version": "252c6c0d7d3da4f3319ecf43d00cd23455cbe350c28e3f5a611770c97411b8fe"
       }
     ],
     "announcements/清華學院": [
@@ -1632,16 +1632,16 @@
         "version": "603759b2f19466bd9d0f33c7df3bb9b34e699784cc6ec5fc8620debbd92e6709"
       },
       {
-        "last_updated": "2026-12-07T12:16:04.825861+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "最新訊息_zh-tw.json",
-        "sha256": "944589bc8df7ce89412c385ef1ee14f7c2a8659859474768cea6101b0d635a3e",
-        "version": "944589bc8df7ce89412c385ef1ee14f7c2a8659859474768cea6101b0d635a3e"
+        "sha256": "47937e2a4f67eae49976b571a1bc1ca3bf6f872cfcec1d18a3e8f3f0bc875bdd",
+        "version": "47937e2a4f67eae49976b571a1bc1ca3bf6f872cfcec1d18a3e8f3f0bc875bdd"
       },
       {
-        "last_updated": "2026-11-11T16:16:25.686373+08:00",
+        "last_updated": "2026-12-10T20:21:35.766417+08:00",
         "name": "醫學系：新聞_zh-tw.json",
-        "sha256": "2a36a27ae6cd51a179061b47befc0f34d3c9ed92fd1c22182ec33ea73d6b7f45",
-        "version": "2a36a27ae6cd51a179061b47befc0f34d3c9ed92fd1c22182ec33ea73d6b7f45"
+        "sha256": "f047c9062e29d85e43a28aeab4b1aef06d766233d66146d1dc07bc3e53dbe7fe",
+        "version": "f047c9062e29d85e43a28aeab4b1aef06d766233d66146d1dc07bc3e53dbe7fe"
       }
     ],
     "announcements/生命科學暨醫學院精準醫療博士學位學程": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T18:14:28.385126+08:00"
+  "last_updated": "2026-12-10T20:21:35.766417+08:00"
 }
