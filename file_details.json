@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-10T16:19:04.132799+08:00",
+        "last_updated": "2026-12-10T18:14:28.385126+08:00",
         "name": "announcements.json",
-        "sha256": "8e1f781f2e7a3849ab72d3c38731db31fa249e85d4f7e182bba77a0880b86952",
-        "version": "8e1f781f2e7a3849ab72d3c38731db31fa249e85d4f7e182bba77a0880b86952"
+        "sha256": "07e72a0fa227096d86763464f192755101277c94033f643f2e38045c7932e38b",
+        "version": "07e72a0fa227096d86763464f192755101277c94033f643f2e38045c7932e38b"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2400,10 +2400,10 @@
         "version": "697dfebf896c2d9cbd8c19005cf0f8299236eefb2e2ed3c5b31c8df9095f89ef"
       },
       {
-        "last_updated": "2026-12-03T00:17:47.455863+08:00",
+        "last_updated": "2026-12-10T18:14:28.385126+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "66f72af4db33b585b5482d66dc00f3cf0559f69a73b59876bc5ce8c39bdf9acd",
-        "version": "66f72af4db33b585b5482d66dc00f3cf0559f69a73b59876bc5ce8c39bdf9acd"
+        "sha256": "e1be52170cc0d44adf5eaefecb8950c331d490fa8219a82b314cff91f4058df7",
+        "version": "e1be52170cc0d44adf5eaefecb8950c331d490fa8219a82b314cff91f4058df7"
       }
     ],
     "announcements/總務處經營管理組": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T16:19:04.132799+08:00"
+  "last_updated": "2026-12-10T18:14:28.385126+08:00"
 }
