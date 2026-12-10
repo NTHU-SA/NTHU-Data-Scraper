@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-10T22:15:23.639922+08:00",
+        "last_updated": "2026-12-11T00:14:05.894502+08:00",
         "name": "announcements.json",
-        "sha256": "ab28b93f33e061af49ed8af012ca07e40070b8341cfe8b840ba9e1bd96cc87e1",
-        "version": "ab28b93f33e061af49ed8af012ca07e40070b8341cfe8b840ba9e1bd96cc87e1"
+        "sha256": "f4f67eff709fb412a309b178f964879153ce8370eac432de8a6bbd39141a41a4",
+        "version": "f4f67eff709fb412a309b178f964879153ce8370eac432de8a6bbd39141a41a4"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -84,10 +84,10 @@
         "version": "add395248e49495beafe4ce8b83a842a323cf6f16f7a6fe5703ada89fe70c634"
       },
       {
-        "last_updated": "2026-12-08T00:13:33.187595+08:00",
+        "last_updated": "2026-12-11T00:14:05.894502+08:00",
         "name": "活動訊息_zh-tw.json",
-        "sha256": "a5d13bc078d124ba99c6f72fa0bac46727ec833783b75420d01e776f6a721ff3",
-        "version": "a5d13bc078d124ba99c6f72fa0bac46727ec833783b75420d01e776f6a721ff3"
+        "sha256": "8caf43b34fb5fde2201bea979de6c64f0ee4ca5fbd5e4f8967b5252a19fdb442",
+        "version": "8caf43b34fb5fde2201bea979de6c64f0ee4ca5fbd5e4f8967b5252a19fdb442"
       },
       {
         "last_updated": "2026-11-18T12:14:18.813846+08:00",
@@ -2262,10 +2262,10 @@
         "version": "3041f3f6c113ce167af91e4c1bc9af17eb89b1573b41ebfbc1b3410b8f8bd159"
       },
       {
-        "last_updated": "2026-12-01T00:14:18.806906+08:00",
+        "last_updated": "2026-12-11T00:14:05.894502+08:00",
         "name": "活動公告_zh-tw.json",
-        "sha256": "a71e2083afbb43444c7b2456678a5422ad5180a8e32545371d0bc4e38c6b85e3",
-        "version": "a71e2083afbb43444c7b2456678a5422ad5180a8e32545371d0bc4e38c6b85e3"
+        "sha256": "aec51887de8f0e4736be71df956794f078b5221d98bcd335afa57203ad90dd4c",
+        "version": "aec51887de8f0e4736be71df956794f078b5221d98bcd335afa57203ad90dd4c"
       },
       {
         "last_updated": "2026-11-20T12:14:38.518134+08:00",
@@ -2974,10 +2974,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-10T16:19:04.132799+08:00",
+        "last_updated": "2026-12-11T00:14:05.894502+08:00",
         "name": "rss.json",
-        "sha256": "ba0fbe5ed9f5561e5bd259a947764daf638b06081d1d1c43bfd6ffa03c0f81e7",
-        "version": "ba0fbe5ed9f5561e5bd259a947764daf638b06081d1d1c43bfd6ffa03c0f81e7"
+        "sha256": "da7384b28b0042051416752a8929a05649cc0ca9f3f884fd7d7ad19c4abeb17a",
+        "version": "da7384b28b0042051416752a8929a05649cc0ca9f3f884fd7d7ad19c4abeb17a"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-10T22:15:23.639922+08:00"
+  "last_updated": "2026-12-11T00:14:05.894502+08:00"
 }
