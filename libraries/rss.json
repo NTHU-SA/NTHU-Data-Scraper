@@ -1,6 +1,20 @@
 {
     "news": [
         {
+            "guid": "2098",
+            "category": "服務消息",
+            "title": "【服務公告】12/15(二)至12/22(二) 總圖書館輕學區部分區域暫停開放",
+            "link": null,
+            "pubDate": "Thu, 10 Dec 2026 16:08:28 +0800",
+            "description": "2026年12月15日(二)至12月22日(日)期間，總圖書館輕學區將舉辦服科所「服務設計」課程成果展。\n展覽期間，輕學區部分區域將暫停開放使用。\n造成不便，敬請見諒，歡迎全校師生前往參觀！",
+            "author": "ref@my.nthu.edu.tw (NTHU Library 服務推廣組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/2/services.jpg",
+                "title": "【服務公告】12/15(二)至12/22(二) 總圖書館輕學區部分區域暫停開放",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
+        {
             "guid": "2096",
             "category": "服務消息",
             "title": "【開放取用】Springer Nature OA 2026年優惠額度已全數使用完畢",
