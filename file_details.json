@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-11T12:16:49.200237+08:00",
+        "last_updated": "2026-12-11T14:23:46.010255+08:00",
         "name": "announcements.json",
-        "sha256": "a6a33d09b337cc557a00a93b812c50736cdef1f57763a8d96e9a455c74befdcd",
-        "version": "a6a33d09b337cc557a00a93b812c50736cdef1f57763a8d96e9a455c74befdcd"
+        "sha256": "0b3898f7fce91f9175ac93768091e4f8018587d43557a52269b2668ad0e48b10",
+        "version": "0b3898f7fce91f9175ac93768091e4f8018587d43557a52269b2668ad0e48b10"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -474,10 +474,10 @@
         "version": "e1e972e04c83819fff6ad646c317a2ad9b68ae36127a5f6249110e8cb22ac65f"
       },
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-11T14:23:46.010255+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "780cd28732af44d4b147adb21d1d5df428f52dbfb2d1d5a8cbadf938df6f4204",
-        "version": "780cd28732af44d4b147adb21d1d5df428f52dbfb2d1d5a8cbadf938df6f4204"
+        "sha256": "28797519beccb56a47863c0b39f46359142f5e39a59bff2c2ec51ea26cac9992",
+        "version": "28797519beccb56a47863c0b39f46359142f5e39a59bff2c2ec51ea26cac9992"
       },
       {
         "last_updated": "2026-12-03T12:18:20.778118+08:00",
@@ -784,10 +784,10 @@
         "version": "3b6a625f092672cfb522e129df86de29a04f2f325412c1ea06f180af713ba178"
       },
       {
-        "last_updated": "2026-12-11T12:16:49.200237+08:00",
+        "last_updated": "2026-12-11T14:23:46.010255+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "428cef5ada20e4bd400f20f2751e6ff01a60d5e72f702cd8714309486cadab34",
-        "version": "428cef5ada20e4bd400f20f2751e6ff01a60d5e72f702cd8714309486cadab34"
+        "sha256": "bbd6de63b8a4ddb1e6d2b9274ad394fdb7422fbcaf6ab208056665ea2c60878c",
+        "version": "bbd6de63b8a4ddb1e6d2b9274ad394fdb7422fbcaf6ab208056665ea2c60878c"
       }
     ],
     "announcements/師資培育中心特殊教育中心": [
@@ -2974,10 +2974,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-11T10:19:59.738171+08:00",
+        "last_updated": "2026-12-11T14:23:46.010255+08:00",
         "name": "rss.json",
-        "sha256": "8be862af62e5fef8cdb47017c7b2757efd9821b3e9f8f531c243729ca0dadf7e",
-        "version": "8be862af62e5fef8cdb47017c7b2757efd9821b3e9f8f531c243729ca0dadf7e"
+        "sha256": "b789047fb46ad8976adacabed76c7984951dfa9f12156ac48ec089c6c25dc769",
+        "version": "b789047fb46ad8976adacabed76c7984951dfa9f12156ac48ec089c6c25dc769"
       }
     ],
     "maps": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-11T12:16:49.200237+08:00"
+  "last_updated": "2026-12-11T14:23:46.010255+08:00"
 }
