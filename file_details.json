@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-12T12:15:39.075138+08:00",
+        "last_updated": "2026-12-12T22:12:49.705129+08:00",
         "name": "announcements.json",
-        "sha256": "5755c5f1ad8f5b7f2a8642857c676eb32964ba1636dfa32d69afbfbe413293dd",
-        "version": "5755c5f1ad8f5b7f2a8642857c676eb32964ba1636dfa32d69afbfbe413293dd"
+        "sha256": "bb78ca7cc80d0418af0847f8e0479a2305dabf95293554484c3b1d08cc8ee249",
+        "version": "bb78ca7cc80d0418af0847f8e0479a2305dabf95293554484c3b1d08cc8ee249"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1500,10 +1500,10 @@
     ],
     "announcements/生命科學暨醫學院": [
       {
-        "last_updated": "2026-12-05T00:14:32.182255+08:00",
+        "last_updated": "2026-12-12T22:12:49.705129+08:00",
         "name": "Latest News_en.json",
-        "sha256": "a831e6b9c4b4c53b223bda75a030e91cec47522896bf06291a58883e3b3f3173",
-        "version": "a831e6b9c4b4c53b223bda75a030e91cec47522896bf06291a58883e3b3f3173"
+        "sha256": "c0de3483bf2ca4196110ddce15a53582ff62bd439e7a500b35626bb9d311211d",
+        "version": "c0de3483bf2ca4196110ddce15a53582ff62bd439e7a500b35626bb9d311211d"
       },
       {
         "last_updated": "2026-12-10T14:24:01.287507+08:00",
@@ -1512,16 +1512,16 @@
         "version": "dc7f9a85a26b910207198079e7aad736e49d69cf3921eb82b6bc1bef2024d71b"
       },
       {
-        "last_updated": "2026-12-03T16:21:18.273763+08:00",
+        "last_updated": "2026-12-12T22:12:49.705129+08:00",
         "name": "banner_en.json",
-        "sha256": "566f469062b7190ad8260ada109755316ae3a25ebf3651f3b48355916374b8f7",
-        "version": "566f469062b7190ad8260ada109755316ae3a25ebf3651f3b48355916374b8f7"
+        "sha256": "ef497c9da8827368eb6f02172361ed0356055ffd27180cda596e02705b36bd12",
+        "version": "ef497c9da8827368eb6f02172361ed0356055ffd27180cda596e02705b36bd12"
       },
       {
-        "last_updated": "2026-12-03T16:21:18.273763+08:00",
+        "last_updated": "2026-12-12T22:12:49.705129+08:00",
         "name": "banner_zh-tw.json",
-        "sha256": "24634b9a790320d33abdd6524ddede3a633b7a17bcc6a0c79770045d284ceaae",
-        "version": "24634b9a790320d33abdd6524ddede3a633b7a17bcc6a0c79770045d284ceaae"
+        "sha256": "650864cbcda6264d5b577cb5c289c276f2b382b8f978cb1182c09466de2bac5d",
+        "version": "650864cbcda6264d5b577cb5c289c276f2b382b8f978cb1182c09466de2bac5d"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -1542,10 +1542,10 @@
         "version": "f4a29517e8ceac9f20c9ba10fc4a17130e5ad08461eeb2efd842a131a57bcf43"
       },
       {
-        "last_updated": "2026-12-05T00:14:32.182255+08:00",
+        "last_updated": "2026-12-12T22:12:49.705129+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "ba39dde3461462085b6ab8d336000aff74b318e350e66f5ba6e38e5aad92f3af",
-        "version": "ba39dde3461462085b6ab8d336000aff74b318e350e66f5ba6e38e5aad92f3af"
+        "sha256": "03d5a216d403caff93558c4416fc27ac17a1d10c83214643b734f6ff1d8ea25d",
+        "version": "03d5a216d403caff93558c4416fc27ac17a1d10c83214643b734f6ff1d8ea25d"
       }
     ],
     "announcements/生命科學暨醫學院分子與細胞生物研究所": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-12T12:15:39.075138+08:00"
+  "last_updated": "2026-12-12T22:12:49.705129+08:00"
 }
