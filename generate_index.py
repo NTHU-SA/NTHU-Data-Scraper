@@ -83,6 +83,7 @@ def render_folder(folder: Folder, path: PurePosixPath, repository_url: str) -> s
             f"{html.escape(file_name)}</a></span>"
             f"{timestamp_html}"
             f'<code class="version" title="{html.escape(version, quote=True)}">'
+            '<span class="visually-hidden">版本：</span>'
             f"{html.escape(version[:12]) if version else 'N/A'}</code></div>"
         )
     return "\n".join(rows)
