@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-12T22:12:49.705129+08:00",
+        "last_updated": "2026-12-13T22:12:33.690912+08:00",
         "name": "announcements.json",
-        "sha256": "bb78ca7cc80d0418af0847f8e0479a2305dabf95293554484c3b1d08cc8ee249",
-        "version": "bb78ca7cc80d0418af0847f8e0479a2305dabf95293554484c3b1d08cc8ee249"
+        "sha256": "45db2b93004a2af8d519b4697236e26fc8318486ee195f013a868dea5e8000a0",
+        "version": "45db2b93004a2af8d519b4697236e26fc8318486ee195f013a868dea5e8000a0"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1056,10 +1056,10 @@
     ],
     "announcements/教務處課務組": [
       {
-        "last_updated": "2026-11-27T14:21:14.750764+08:00",
+        "last_updated": "2026-12-13T22:12:33.690912+08:00",
         "name": "Latest News_en.json",
-        "sha256": "5ed4ee3bbbcdd126af6c0dac219e6b0c395daf612c14495c45986af819e15255",
-        "version": "5ed4ee3bbbcdd126af6c0dac219e6b0c395daf612c14495c45986af819e15255"
+        "sha256": "2e66552371b35c6ee56a39e9ec5e32234b7b4bb3368960b855ab12b683bc91a5",
+        "version": "2e66552371b35c6ee56a39e9ec5e32234b7b4bb3368960b855ab12b683bc91a5"
       },
       {
         "last_updated": "2026-11-05T10:17:23.833990+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-12T22:12:49.705129+08:00"
+  "last_updated": "2026-12-13T22:12:33.690912+08:00"
 }
