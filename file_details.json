@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-13T22:12:33.690912+08:00",
+        "last_updated": "2026-12-14T00:13:30.390696+08:00",
         "name": "announcements.json",
-        "sha256": "45db2b93004a2af8d519b4697236e26fc8318486ee195f013a868dea5e8000a0",
-        "version": "45db2b93004a2af8d519b4697236e26fc8318486ee195f013a868dea5e8000a0"
+        "sha256": "0e00b10edccff134444c2058e4bb400d4fd73fe3059c47aac428fad3176d670c",
+        "version": "0e00b10edccff134444c2058e4bb400d4fd73fe3059c47aac428fad3176d670c"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2012,10 +2012,10 @@
         "version": "a8a5e0db9201e41d5952a44f4399a9fcd3552fbf56747312cff8752df0ebe0f3"
       },
       {
-        "last_updated": "2026-12-12T00:15:42.909718+08:00",
+        "last_updated": "2026-12-14T00:13:30.390696+08:00",
         "name": "徵才訊息_zh-tw.json",
-        "sha256": "7c47f01c23aff7a77bca7c6291ad8a85366f97acce2e4b6bda3b7a2269d3cf90",
-        "version": "7c47f01c23aff7a77bca7c6291ad8a85366f97acce2e4b6bda3b7a2269d3cf90"
+        "sha256": "72730452eec19791fb2b588447b357e4c7178501df56cc4bd18dcaa150dc7312",
+        "version": "72730452eec19791fb2b588447b357e4c7178501df56cc4bd18dcaa150dc7312"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-13T22:12:33.690912+08:00"
+  "last_updated": "2026-12-14T00:13:30.390696+08:00"
 }
