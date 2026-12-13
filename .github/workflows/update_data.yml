@@ -30,15 +30,12 @@ jobs:
         with:
           fetch-depth: 0
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-
-      - name: Set up uv
+      - name: Set up Python and uv
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           enable-cache: true
+          cache-python: true
+          python-version: "3.15"
 
       - name: Install locked dependencies
         run: uv sync --frozen --no-build

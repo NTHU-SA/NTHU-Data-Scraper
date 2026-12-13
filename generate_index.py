@@ -16,14 +16,14 @@ def format_datetime(iso_string: str) -> str:
         return "N/A"
     try:
         timestamp = datetime.fromisoformat(iso_string.replace("Z", "+00:00"))
-    except (TypeError, ValueError):
+    except TypeError, ValueError:
         return str(iso_string)
     return timestamp.strftime("%Y-%m-%d %H:%M:%S %z")
 
 
 @dataclass
 class Folder:
-    children: dict[str, "Folder"] = field(default_factory=dict)
+    children: dict[str, Folder] = field(default_factory=dict)
     files: list[dict] = field(default_factory=list)
 
     @property
