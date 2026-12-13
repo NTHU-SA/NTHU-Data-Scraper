@@ -595,7 +595,7 @@ def number(
         return None
     try:
         parsed = float(value)
-    except (ValueError, TypeError):
+    except ValueError, TypeError:
         issues.append(f"Invalid {field}: {value!r}")
         return None
     if not math.isfinite(parsed) or parsed < 0 or (integer and not parsed.is_integer()):

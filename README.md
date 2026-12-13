@@ -24,7 +24,7 @@ are refreshed every two hours; other datasets retain their last published snapsh
 
 ## Development
 
-Requires Python 3.13 and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.15 and [uv](https://docs.astral.sh/uv/).
 
 ```bash
 uv sync

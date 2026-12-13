@@ -9,6 +9,7 @@ on:
       - "nthu_scraper/**"
       - "tests/**"
       - "*.py"
+      - ".python-version"
       - "pyproject.toml"
       - "uv.lock"
       - ".github/workflows/tests.yml"
@@ -24,21 +25,18 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7
 
-      - name: Set up Python
-        uses: actions/setup-python@v7
-        with:
-          python-version: "3.13"
-
-      - name: Set up uv
+      - name: Set up Python and uv
         uses: astral-sh/setup-uv@68559e99cc807c1eb7e9238fd43a15bba460eec2 # v10.3.3
         with:
           enable-cache: true
+          cache-python: true
+          python-version: "3.15"
 
       - name: Install locked dependencies
         run: uv sync --frozen --no-build
 
       - name: Run tests
-        run: uv run --frozen --no-build --no-sync pytest -q
+        run: uv run --frozen --no-build --no-sync pytest -q -n 2
 
       - name: Check lint
         run: uv run --frozen --no-build --no-sync ruff check .

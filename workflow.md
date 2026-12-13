@@ -168,9 +168,10 @@ uv run pytest -q
 uv run python -m scrapy crawl nthu_buses
 ```
 
-CI uses Python 3.13 and frozen lockfile installs. Both workflows use Node.js 24
-Actions: `actions/checkout@v5`, `actions/setup-python@v6`, and
-`astral-sh/setup-uv@v7` (pinned to a commit).
+CI uses Python 3.15 and frozen lockfile installs. `setup-uv` caches the uv,
+Python, and package downloads; tests run with two pytest workers on the standard
+GitHub-hosted runner. Both workflows use Node.js 24 Actions:
+`actions/checkout@v7` and `astral-sh/setup-uv@v10` (pinned to a commit).
 
 ## GitHub Pages deployment
 
