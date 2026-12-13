@@ -65,7 +65,7 @@
       "refersTo": "button-secondary",
       "description": "Neutral bordered action used for repository and supporting navigation.",
       "html": "<button class=\"ds-button-secondary\">GitHub</button>",
-      "css": ".ds-button-secondary{min-height:36px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #2d26502e;border-radius:6px;background:#fff;color:#4d4d4e;font:500 14px/1 Inter,'Noto Sans TC',system-ui,sans-serif;transition:background-color 100ms ease-in-out,color 100ms ease-in-out;border-color 100ms ease-in-out}.ds-button-secondary:hover{background:#f3f3f7;color:#303031}.ds-button-secondary:active{background:#dcdbe6}.ds-button-secondary:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
+      "css": ".ds-button-secondary{min-height:36px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #2d26502e;border-radius:6px;background:#fff;color:#4d4d4e;font:500 14px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif;transition:background-color 100ms ease-in-out,color 100ms ease-in-out;border-color 100ms ease-in-out}.ds-button-secondary:hover{background:#f3f3f7;color:#303031}.ds-button-secondary:active{background:#dcdbe6}.ds-button-secondary:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
     },
     {
       "name": "Quiet Action",
@@ -73,7 +73,7 @@
       "refersTo": "button-quiet",
       "description": "Low-emphasis list action for expand and collapse controls.",
       "html": "<button class=\"ds-button-quiet\">全部展開</button>",
-      "css": ".ds-button-quiet{min-height:36px;padding:0 10px;border:1px solid transparent;border-radius:6px;background:transparent;color:#4d4d4e;font:500 13px/1 Inter,'Noto Sans TC',system-ui,sans-serif;transition:background-color 100ms ease-in-out,color 100ms ease-in-out}.ds-button-quiet:hover{background:#f3f3f7;color:#303031}.ds-button-quiet:active{background:#dcdbe6}.ds-button-quiet:focus-visible{outline:2px solid #6e619c;outline-offset:2px}.ds-button-quiet:disabled{color:#8a8b8c;opacity:.62;cursor:not-allowed}"
+      "css": ".ds-button-quiet{min-height:36px;padding:0 10px;border:1px solid transparent;border-radius:6px;background:transparent;color:#4d4d4e;font:500 13px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif;transition:background-color 100ms ease-in-out,color 100ms ease-in-out}.ds-button-quiet:hover{background:#f3f3f7;color:#303031}.ds-button-quiet:active{background:#dcdbe6}.ds-button-quiet:focus-visible{outline:2px solid #6e619c;outline-offset:2px}.ds-button-quiet:disabled{color:#8a8b8c;opacity:.62;cursor:not-allowed}"
     },
     {
       "name": "Search Field",
@@ -81,7 +81,7 @@
       "refersTo": "input-search",
       "description": "Visible-label search field for finding filenames and paths.",
       "html": "<label class=\"ds-search\"><span>搜尋資料</span><input placeholder=\"輸入檔名或路徑\" type=\"search\"><small>支援中文、檔名、副檔名與完整路徑</small></label>",
-      "css": ".ds-search{display:grid;gap:6px;width:560px;color:#4d4d4e;font:500 14px/1.4 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-search input{height:36px;padding:0 12px;border:1px solid #2d26502e;border-radius:6px;background:#fff;color:#303031;font:400 15px/1 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-search input::placeholder{color:#6c6c6d;opacity:1}.ds-search input:focus{border-color:#6e619c;outline:2px solid #6e619c;outline-offset:2px}.ds-search small{color:#6c6c6d;font-size:12px;font-weight:400}"
+      "css": ".ds-search{display:grid;gap:6px;width:560px;color:#4d4d4e;font:500 14px/1.4 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif}.ds-search input{height:36px;padding:0 12px;border:1px solid #2d26502e;border-radius:6px;background:#fff;color:#303031;font:400 15px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif}.ds-search input::placeholder{color:#6c6c6d;opacity:1}.ds-search input:focus{border-color:#6e619c;outline:2px solid #6e619c;outline-offset:2px}.ds-search small{color:#6c6c6d;font-size:12px;font-weight:400}"
     },
     {
       "name": "Current Navigation",
@@ -89,7 +89,7 @@
       "refersTo": "nav-item-active",
       "description": "Current-page navigation with a two-pixel selection line.",
       "html": "<nav class=\"ds-nav\"><a href=\"#\">資料目錄</a></nav>",
-      "css": ".ds-nav{display:flex}.ds-nav a{min-height:36px;padding:0 14px;display:inline-flex;align-items:center;border-radius:6px;color:#303031;text-decoration:none;box-shadow:inset 0 -2px 0 #6e619c;font:500 14px/1 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-nav a:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
+      "css": ".ds-nav{display:flex}.ds-nav a{min-height:36px;padding:0 14px;display:inline-flex;align-items:center;border-radius:6px;color:#303031;text-decoration:none;box-shadow:inset 0 -2px 0 #6e619c;font:500 14px/1 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif}.ds-nav a:focus-visible{outline:2px solid #6e619c;outline-offset:2px}"
     },
     {
       "name": "Explorer Container",
@@ -97,14 +97,14 @@
       "refersTo": "card-explorer",
       "description": "Primary bordered work surface for a dense file inventory.",
       "html": "<section class=\"ds-explorer\"><header><strong>資料檔案</strong><p>依資料夾瀏覽，或直接搜尋檔名與路徑。</p></header><div>資料列</div></section>",
-      "css": ".ds-explorer{overflow:hidden;border:1px solid #2d26501f;border-radius:8px;background:#fff;color:#4d4d4e;font:400 15px/1.6 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-explorer header{padding:20px 24px;border-bottom:1px solid #2d26501f}.ds-explorer strong{color:#303031;font-size:18px;font-weight:600}.ds-explorer p{margin:3px 0 0;color:#6c6c6d;font-size:14px}.ds-explorer>div{padding:12px 24px}"
+      "css": ".ds-explorer{overflow:hidden;border:1px solid #2d26501f;border-radius:8px;background:#fff;color:#4d4d4e;font:400 15px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif}.ds-explorer header{padding:20px 24px;border-bottom:1px solid #2d26501f}.ds-explorer strong{color:#303031;font-size:18px;font-weight:600}.ds-explorer p{margin:3px 0 0;color:#6c6c6d;font-size:14px}.ds-explorer>div{padding:12px 24px}"
     },
     {
       "name": "Folder Disclosure",
       "kind": "custom",
       "description": "Native folder disclosure with a precise chevron and selected tonal row.",
       "html": "<details class=\"ds-folder\"><summary><span class=\"ds-chevron\"></span><strong>courses</strong><small>12 個檔案</small></summary><div>資料列</div></details>",
-      "css": ".ds-folder summary{min-height:48px;padding:0 24px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #2d26501f;color:#303031;cursor:pointer;list-style:none;font:500 14px/1.6 Inter,'Noto Sans TC',system-ui,sans-serif}.ds-folder summary::-webkit-details-marker{display:none}.ds-folder small{margin-left:auto;color:#6c6c6d;font-size:12px;font-weight:400}.ds-folder[open]>summary{background:#dcdbe6}.ds-chevron{width:6px;height:6px;border-right:1.5px solid #6c6c6d;border-bottom:1.5px solid #6c6c6d;transform:rotate(-45deg);transition:transform 100ms ease-in-out}.ds-folder[open] .ds-chevron{transform:rotate(45deg)}.ds-folder>div{margin-left:28px;padding:12px 24px;border-left:1px solid #2d26502e}"
+      "css": ".ds-folder summary{min-height:48px;padding:0 24px;display:flex;align-items:center;gap:10px;border-bottom:1px solid #2d26501f;color:#303031;cursor:pointer;list-style:none;font:500 14px/1.6 system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang TC','Microsoft JhengHei',sans-serif}.ds-folder summary::-webkit-details-marker{display:none}.ds-folder small{margin-left:auto;color:#6c6c6d;font-size:12px;font-weight:400}.ds-folder[open]>summary{background:#dcdbe6}.ds-chevron{width:6px;height:6px;border-right:1.5px solid #6c6c6d;border-bottom:1.5px solid #6c6c6d;transform:rotate(-45deg);transition:transform 100ms ease-in-out}.ds-folder[open] .ds-chevron{transform:rotate(45deg)}.ds-folder>div{margin-left:28px;padding:12px 24px;border-left:1px solid #2d26502e}"
     }
   ],
   "narrative": {
@@ -113,14 +113,14 @@
     "keyCharacteristics": [
       "Flat, border-defined surfaces with dense but readable rows",
       "One purple accent reserved for action, focus, selection, and identity",
-      "Inter and Noto Sans TC as one functional product UI family",
+      "A system-first sans-serif stack with Traditional Chinese fallbacks",
       "System-aware light and dark themes",
       "Responsive controls that keep the same behavior at desktop and mobile sizes"
     ],
     "rules": [
       {
         "name": "The One Accent Rule",
-        "body": "Purple is the only UI accent. Semantic green appears only as a small freshness indicator; status, categories, and quantity are not invented around the file list.",
+        "body": "Purple is the only UI accent. The update indicator is a neutral dot paired with the actual timestamp; status and quantity are not invented around the file list.",
         "section": "colors"
       },
       {

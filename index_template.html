@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
 THESIS: A neutral data tool that gets visitors to the right campus JSON file immediately, refusing a decorative landing-page shell.
-OWN-WORLD: White and purple-gray surfaces, fine translucent borders, restrained Inter typography, one purple action color, and precise rounded controls.
+OWN-WORLD: White and purple-gray surfaces, fine translucent borders, restrained system typography, one purple action color, and precise rounded controls.
 STORY: Visitors scan the inventory, search by file name or path, verify update time and version, then open the JSON or its publication history.
 FIRST VIEWPORT: The official student-association header sits above a concise purpose statement and a single bordered file explorer with search at its top.
 FORM: User-pinned Neutral Tool UI direction; no concept seed was used because the palette, type, components, and responsive system were explicitly supplied.
@@ -15,12 +15,10 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
     <meta name="theme-color" content="#141317" media="(prefers-color-scheme: dark)">
     <title>NTHU Data｜校園公開資料</title>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%236E619C'/%3E%3Cpath d='M18 18h28v28H18zM25 27h14M25 34h14M25 41h9' fill='none' stroke='white' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;600&amp;display=swap" rel="stylesheet">
     <style>
         :root {
             color-scheme: light;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", "Microsoft JhengHei", sans-serif;
             --primary: #6e619c;
             --primary-hover: #5d4f8b;
             --primary-active: #4d4076;
@@ -36,7 +34,6 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             --text-secondary: #4d4d4e;
             --text-tertiary: #6c6c6d;
             --text-muted: #8a8b8c;
-            --success: #5cc184;
             --footer: #303031;
             --footer-text: #d1d1d2;
             --footer-heading: #f1f3f5;
@@ -54,7 +51,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             min-height: 100vh;
             background: var(--background);
             color: var(--text-secondary);
-            font-family: Inter, "Noto Sans TC", system-ui, sans-serif;
+            font-family: var(--font-sans);
             font-size: 15px;
             line-height: 1.6;
         }
@@ -143,7 +140,6 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             font-size: 18px;
             font-weight: 600;
             line-height: 1.3;
-            font-feature-settings: "cv05", "cv06", "cv12", "cv13", "ss07";
         }
         .top-links {
             display: flex;
@@ -292,11 +288,11 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             font-size: 12px;
             font-variant-numeric: tabular-nums;
         }
-        .freshness-dot {
+        .update-dot {
             width: 8px;
             height: 8px;
             border-radius: 9999px;
-            background: var(--success);
+            background: var(--text-tertiary);
         }
         .toolbar {
             display: flex;
@@ -354,7 +350,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             border-radius: 4px;
             background: var(--surface-sunken);
             color: var(--text-tertiary);
-            font: 12px/1 Inter, sans-serif;
+            font: 12px/1 var(--font-sans);
             pointer-events: none;
         }
         .field-help {
@@ -433,7 +429,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             min-width: 0;
             overflow-wrap: anywhere;
             color: var(--text-primary);
-            font: 14px/1.6 Inter, "Noto Sans TC", ui-monospace, Consolas, sans-serif;
+            font: 14px/1.6 var(--font-sans);
         }
         a.name {
             display: inline-flex;
@@ -484,7 +480,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
         a.timestamp { min-height: 44px; display: inline-flex; align-items: center; }
         .version {
             overflow: hidden;
-            font-family: Inter, ui-monospace, Consolas, monospace;
+            font-family: var(--font-sans);
             text-overflow: ellipsis;
             white-space: nowrap;
         }
@@ -533,7 +529,6 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             font-size: 18px;
             font-weight: 600;
             line-height: 1.3;
-            font-feature-settings: "cv05", "cv06", "cv12", "cv13", "ss07";
         }
         .footer-copy {
             max-width: 440px;
@@ -649,7 +644,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
             .version::before {
                 margin-right: 8px;
                 color: var(--text-tertiary);
-                font-family: Inter, "Noto Sans TC", system-ui, sans-serif;
+                font-family: var(--font-sans);
                 content: "版本";
             }
             .folder-count { margin-left: auto; }
@@ -754,7 +749,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
                 <p class="inventory-meta">
                     <span>$folder_count 個資料夾</span>
                     <span>$file_count 個 JSON 檔案</span>
-                    <span>最近更新 $last_updated</span>
+                    <span>$freshness</span>
                 </p>
             </div>
             <div class="info-mark" aria-hidden="true">
@@ -769,7 +764,7 @@ FORM: User-pinned Neutral Tool UI direction; no concept seed was used because th
                     <h2 id="explorer-title">資料檔案</h2>
                     <p>依資料夾瀏覽，或直接搜尋檔名與路徑。</p>
                 </div>
-                <span class="freshness"><span class="freshness-dot" aria-hidden="true"></span>資料目錄已更新</span>
+                <span class="freshness"><span class="update-dot" aria-hidden="true"></span>$freshness</span>
             </header>
             <div class="toolbar">
                 <label class="search" hidden>

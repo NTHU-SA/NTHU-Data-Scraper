@@ -35,34 +35,33 @@ colors:
   shape-pale: "#DCDBE6"
 typography:
   headline:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "28px"
     fontWeight: 500
     lineHeight: 1.35
     letterSpacing: "-0.02em"
   title:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.4
   wordmark:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "18px"
     fontWeight: 600
     lineHeight: 1.3
-    fontFeature: '"cv05", "cv06", "cv12", "cv13", "ss07"'
   body:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "15px"
     fontWeight: 400
     lineHeight: 1.6
   label:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "14px"
     fontWeight: 500
     lineHeight: 1.4
   caption:
-    fontFamily: "Inter, Noto Sans TC, system-ui, sans-serif"
+    fontFamily: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang TC', 'Microsoft JhengHei', sans-serif"
     fontSize: "12px"
     fontWeight: 400
     lineHeight: 1.5
@@ -137,7 +136,7 @@ page without competing with the data.
 
 - Flat, border-defined surfaces with dense but readable rows
 - One purple accent reserved for action, focus, selection, and identity
-- Inter and Noto Sans TC as one functional product UI family
+- A system-first sans-serif stack with Traditional Chinese fallbacks
 - System-aware light and dark themes
 - Responsive controls that keep the same behavior at desktop and mobile sizes
 
@@ -166,27 +165,27 @@ the introductory identity composition; they do not represent data categories.
   text.
 - **Night Scale**: Dark-mode page, control, border, and text counterparts.
 
-**The One Accent Rule.** Purple is the only UI accent. Semantic green appears
-only as a small freshness indicator; status, categories, and quantity are not
+**The One Accent Rule.** Purple is the only UI accent. The update indicator is
+a neutral dot paired with the actual timestamp; status and quantity are not
 invented around the file list.
 
 ## Typography
 
-**Display Font:** Inter with Noto Sans TC  
-**Body Font:** Inter with Noto Sans TC  
-**Label/Data Font:** Inter; use tabular numerals for timestamps and counts
+- **Display Font:** Native system sans-serif with Traditional Chinese fallbacks
+- **Body Font:** Native system sans-serif with Traditional Chinese fallbacks
+- **Label/Data Font:** Native system sans-serif; use tabular numerals for
+  timestamps and counts
 
 The product uses a compact sans-serif ramp rather than a display/body pairing.
 Chinese phrases remain complete and legible, while filenames, timestamps,
-versions, and counts use Inter's data-friendly rhythm.
+versions, and counts keep the same predictable native-font hierarchy.
 
 ### Hierarchy
 
 - **Headline** (500, 28px, 1.35): The task heading; reduce to 24px on narrow
   screens.
 - **Title** (600, 18px, 1.4): Explorer and component headings.
-- **Wordmark** (600, 18px, 1.3): NTHU Data and footer product name, with the
-  established OpenType feature settings.
+- **Wordmark** (600, 18px, 1.3): NTHU Data and footer product name.
 - **Body** (400, 15px, 1.6): Explanatory copy; supporting lines use 14px
   where density matters.
 - **Label** (500, 14px, 1.4): Search labels, navigation, and action names.
@@ -259,7 +258,7 @@ the working list, links, charts, or data labels.
 
 - **Container:** White surface, 8px corners, and a 1px fine border.
 - **Header:** 20px vertical and 24px horizontal padding with a light title and
-  freshness line.
+  actual update-time metadata.
 - **Rows:** 48px minimum height, 1px separators, and aligned name, update, and
   version columns.
 - **Folders:** Native disclosure behavior; the chevron rotates 45 degrees when

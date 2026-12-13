@@ -67,11 +67,16 @@ def test_index_displays_content_version_and_file_history_link(tmp_path):
     ]
 
 
-def render_index(tmp_path, file_details):
-    metadata = tmp_path / "file_details.json"
+def render_index(tmp_path, file_details, **metadata):
+    metadata_path = tmp_path / "file_details.json"
     output = tmp_path / "index.html"
-    metadata.write_text(json.dumps({"file_details": file_details}), encoding="utf-8")
-    generate_html_report(str(metadata), "https://github.com/example/repo", str(output))
+    metadata_path.write_text(
+        json.dumps({"file_details": file_details, **metadata}),
+        encoding="utf-8",
+    )
+    generate_html_report(
+        str(metadata_path), "https://github.com/example/repo", str(output)
+    )
     return Selector(text=output.read_text(encoding="utf-8"))
 
 
@@ -141,6 +146,7 @@ def test_index_displays_version(tmp_path):
 
     assert page.css(".version::text").get() == version[:12]
     assert page.css(".version::attr(title)").get() == version
+    assert page.css(".version .visually-hidden::text").get() == "，版本"
     assert page.css(".timestamp::text").get() == "N/A"
     assert not page.css("a.timestamp")
 
@@ -154,7 +160,37 @@ def test_index_does_not_use_checksum_or_last_commit_as_version(tmp_path, field, 
 
     assert page.css(".version::text").get() == "N/A"
     assert page.css(".version::attr(title)").get() == ""
+    assert page.css(".version .visually-hidden::text").get() == "，版本"
     assert value not in page.get()
+
+
+@pytest.mark.parametrize(
+    ("last_updated", "expected"),
+    [
+        (None, "更新時間不明"),
+        ("N/A", "更新時間不明"),
+        ("2026-09-27T20:00:00+08:00", "最後更新 2026-09-27 20:00:00 +0800"),
+    ],
+)
+def test_index_reports_catalog_update_metadata_without_claiming_freshness(
+    tmp_path, last_updated, expected
+):
+    metadata = {} if last_updated is None else {"last_updated": last_updated}
+    page = render_index(tmp_path, {}, **metadata)
+
+    assert page.css(".freshness::text").get() == expected
+    assert page.css(".inventory-meta span:last-child::text").get() == expected
+    assert page.css(".update-dot").attrib["aria-hidden"] == "true"
+
+
+def test_index_has_no_external_font_dependency(tmp_path):
+    page = render_index(tmp_path, {"/": [{"name": "data.json"}]})
+    html = page.get()
+
+    assert "fonts.googleapis.com" not in html
+    assert "fonts.gstatic.com" not in html
+    assert 'rel="stylesheet"' not in html
+    assert "--font-sans:" in html
 
 
 def test_index_uses_version_independently_of_checksum_and_last_commit(tmp_path):

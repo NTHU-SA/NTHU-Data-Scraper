@@ -83,8 +83,8 @@ def render_folder(folder: Folder, path: PurePosixPath, repository_url: str) -> s
             f"{html.escape(file_name)}</a></span>"
             f"{timestamp_html}"
             f'<code class="version" title="{html.escape(version, quote=True)}">'
-            '<span class="visually-hidden">版本：</span>'
-            f"{html.escape(version[:12]) if version else 'N/A'}</code></div>"
+            f"{html.escape(version[:12]) if version else 'N/A'}"
+            '<span class="visually-hidden">，版本</span></code></div>'
         )
     return "\n".join(rows)
 
@@ -107,8 +107,11 @@ def generate_html_report(json_file_path: str, github_base_url: str, output_path:
                 folder = folder.children.setdefault(part, Folder())
         folder.files.extend(files)
 
+    last_updated = html.escape(format_datetime(data.get("last_updated", "N/A")))
+    freshness = "更新時間不明" if last_updated == "N/A" else f"最後更新 {last_updated}"
     html_content = Template(TEMPLATE_PATH.read_text(encoding="utf-8")).substitute(
-        last_updated=html.escape(format_datetime(data.get("last_updated", "N/A"))),
+        last_updated=last_updated,
+        freshness=freshness,
         repository_url=html.escape(github_base_url, quote=True),
         current_year=datetime.now().year,
         file_count=root.file_count,
