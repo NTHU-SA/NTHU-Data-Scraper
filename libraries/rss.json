@@ -1,6 +1,20 @@
 {
     "news": [
         {
+            "guid": "2100",
+            "category": "電子資源",
+            "title": "【試用資源】TAEBDC 116年電子書試用活動開始！",
+            "link": "https://www.lib.ntu.edu.tw/doc/CA/TAEBDC/2027/trial2027.html",
+            "pubDate": "Mon, 14 Dec 2026 14:16:36 +0800",
+            "description": "臺灣學術電子書暨資料庫聯盟(TAEBDC)116年電子書試用產品已經出爐！\n本次提供18種中西文電子書產品(14種西文及4種中文)，將近82,000筆試用電子書，歡迎多多利用！\n※試用活動網址：https://www.lib.ntu.edu.tw/doc/CA/TAEBDC/2027/trial2027.html\n※試用期間：即日起至116年1月31日止。\n※試用說明：\n1.校外使用請先登入NTHU-VPN後連線使用。\n2.僅供學術研究用途，不得轉為任何商業用途，亦嚴禁非法大量下載。\n3.歡迎填寫試用問卷調查：https://forms.gle/65YaF7R1z52VU9S19",
+            "author": "shchang@lib.nthu.edu.tw (NTHU Library 學研組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/19/20261214_LRS_TAEBDC.jpg",
+                "title": "【試用資源】TAEBDC 116年電子書試用活動開始！",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
+        {
             "guid": "2099",
             "category": "服務消息",
             "title": "【服務公告】國立清華大學圖書館讀者違規行為處理要點修訂公告",
@@ -604,6 +618,20 @@
         }
     ],
     "eresources": [
+        {
+            "guid": "2100",
+            "category": "電子資源",
+            "title": "【試用資源】TAEBDC 116年電子書試用活動開始！",
+            "link": "https://www.lib.ntu.edu.tw/doc/CA/TAEBDC/2027/trial2027.html",
+            "pubDate": "Mon, 14 Dec 2026 14:16:36 +0800",
+            "description": "臺灣學術電子書暨資料庫聯盟(TAEBDC)116年電子書試用產品已經出爐！\n本次提供18種中西文電子書產品(14種西文及4種中文)，將近82,000筆試用電子書，歡迎多多利用！\n※試用活動網址：https://www.lib.ntu.edu.tw/doc/CA/TAEBDC/2027/trial2027.html\n※試用期間：即日起至116年1月31日止。\n※試用說明：\n1.校外使用請先登入NTHU-VPN後連線使用。\n2.僅供學術研究用途，不得轉為任何商業用途，亦嚴禁非法大量下載。\n3.歡迎填寫試用問卷調查：https://forms.gle/65YaF7R1z52VU9S19",
+            "author": "shchang@lib.nthu.edu.tw (NTHU Library 學研組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/19/20261214_LRS_TAEBDC.jpg",
+                "title": "【試用資源】TAEBDC 116年電子書試用活動開始！",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
         {
             "guid": "2095",
             "category": "電子資源",
