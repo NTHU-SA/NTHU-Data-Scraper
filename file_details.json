@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-14T16:21:03.516104+08:00",
+        "last_updated": "2026-12-14T18:14:13.270225+08:00",
         "name": "announcements.json",
-        "sha256": "f2ee88911f9b8737e91271c24b289ab04c8664049512aadeec85548a40b6d093",
-        "version": "f2ee88911f9b8737e91271c24b289ab04c8664049512aadeec85548a40b6d093"
+        "sha256": "4d482d64bf0742f090166e69fe6c94266a1c51d4ac2ebbbf1f6fd8537070de60",
+        "version": "4d482d64bf0742f090166e69fe6c94266a1c51d4ac2ebbbf1f6fd8537070de60"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -72,10 +72,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-12-11T16:18:09.981233+08:00",
+        "last_updated": "2026-12-14T18:14:13.270225+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "3f8765ba1930eadbc2fc450c3c68d9613269fe3b28d9b16e8be61ef2b5ff471e",
-        "version": "3f8765ba1930eadbc2fc450c3c68d9613269fe3b28d9b16e8be61ef2b5ff471e"
+        "sha256": "e4b9db9775650ab74464d96496f458ee79440911e8ace1abe17301371cb1f001",
+        "version": "e4b9db9775650ab74464d96496f458ee79440911e8ace1abe17301371cb1f001"
       },
       {
         "last_updated": "2026-12-11T12:16:49.200237+08:00",
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-14T16:21:03.516104+08:00"
+  "last_updated": "2026-12-14T18:14:13.270225+08:00"
 }
