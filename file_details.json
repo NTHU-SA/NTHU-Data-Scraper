@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-14T18:14:13.270225+08:00",
+        "last_updated": "2026-12-14T20:21:06.314742+08:00",
         "name": "announcements.json",
-        "sha256": "4d482d64bf0742f090166e69fe6c94266a1c51d4ac2ebbbf1f6fd8537070de60",
-        "version": "4d482d64bf0742f090166e69fe6c94266a1c51d4ac2ebbbf1f6fd8537070de60"
+        "sha256": "a889804977299b689e0176c2c1662457e2fb53a7770ce988a124d73b73bafefa",
+        "version": "a889804977299b689e0176c2c1662457e2fb53a7770ce988a124d73b73bafefa"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1340,10 +1340,10 @@
         "version": "b84e75a966f0f41e5a5539373ce2f196066601f56673fc155bcd6305f79bb682"
       },
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-14T20:21:06.314742+08:00",
         "name": "推廣班課程最新消息_zh-tw.json",
-        "sha256": "e77ed77337ff4695b373abf73baf5c0b38a71465cf11ae714854d6cea1d9dfd0",
-        "version": "e77ed77337ff4695b373abf73baf5c0b38a71465cf11ae714854d6cea1d9dfd0"
+        "sha256": "b35ac11bb205252f8f08db2a8e0536f28b97130424d5eabdc276f5523cf443af",
+        "version": "b35ac11bb205252f8f08db2a8e0536f28b97130424d5eabdc276f5523cf443af"
       }
     ],
     "announcements/清華學院通識教育中心": [
@@ -3027,5 +3027,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-14T18:14:13.270225+08:00"
+  "last_updated": "2026-12-14T20:21:06.314742+08:00"
 }
