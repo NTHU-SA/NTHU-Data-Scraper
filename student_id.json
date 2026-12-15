@@ -71,13 +71,13 @@
     {
       "id": "nucl",
       "codes": ["01"],
-      "abbr": "0BNUCL",
+      "abbr": "NUCL",
       "name": { "zh-TW": "原子科學院", "en": "College of Nuclear Science" }
     },
     {
       "id": "sci",
       "codes": ["02"],
-      "abbr": "1BSCI",
+      "abbr": "SCI",
       "name": { "zh-TW": "理學院", "en": "College of Science" }
     },
     {
@@ -89,25 +89,25 @@
     {
       "id": "hchs",
       "codes": ["04", "14"],
-      "abbr": "3BCHS",
+      "abbr": "CHS",
       "name": { "zh-TW": "人文社會學院", "en": "College of Humanities and Social Sciences" }
     },
     {
       "id": "eeecs",
       "codes": ["06", "16"],
-      "abbr": "4BEECS",
+      "abbr": "EECS",
       "name": { "zh-TW": "電機資訊學院", "en": "College of Electrical Engineering and Computer Science" }
     },
     {
       "id": "cotm",
       "codes": ["07", "17"],
-      "abbr": "5BCOTM",
+      "abbr": "COTM",
       "name": { "zh-TW": "科技管理學院", "en": "College of Technology Management" }
     },
     {
       "id": "lsco",
       "codes": ["08"],
-      "abbr": "2BLSCO",
+      "abbr": "LSCO",
       "name": { "zh-TW": "生命科學院", "en": "College of Life Sciences" }
     },
     {
@@ -229,7 +229,7 @@
     { "id": "lsmc", "college_id": "lsco", "prefix_code": "080", "abbr": "LSMC", "name": { "zh-TW": "分子與細胞生物研究所", "en": null }, "former": [] },
     { "id": "lsmm", "college_id": "lsco", "prefix_code": "080", "abbr": "LSMM", "name": { "zh-TW": "分子醫學研究所", "en": null }, "former": [] },
     { "id": "lssn", "college_id": "lsco", "prefix_code": "080", "abbr": "LSSN", "name": { "zh-TW": "系統神經科學研究所", "en": null }, "former": [] },
-    { "id": "ls", "college_id": "lsco", "prefix_code": "081", "alternate_prefix_codes": ["080"], "abbr": "LS", "name": { "zh-TW": "生命科學系", "en": null }, "former": [] },
+    { "id": "ls", "college_id": "lsco", "prefix_code": "081", "abbr": "LS", "name": { "zh-TW": "生命科學系", "en": null }, "former": [] },
     { "id": "dms", "college_id": "lsco", "prefix_code": "082", "abbr": "DMS", "name": { "zh-TW": "醫學科學系", "en": null }, "former": [] },
     { "id": "lsin", "college_id": "lsco", "prefix_code": "083", "abbr": "LSIN", "name": { "zh-TW": "跨領域神經科學博士學位學程", "en": null }, "former": [] },
     { "id": "lsbi", "college_id": "lsco", "prefix_code": "084", "abbr": "LSBI", "name": { "zh-TW": "生技產業博士學位學程", "en": null }, "former": [] },
