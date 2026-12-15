@@ -21,7 +21,7 @@
       "1": { "degree": "bachelor", "label": "清班或組別" },
       "2": { "degree": "bachelor", "label": "華班或組別" },
       "3": { "degree": "bachelor", "label": "梅班或組別" },
-      "4": { "degree": "master", "admission_type": "overseas", "label": "碩班境外生（備用）" },
+      "4": { "degree": "other", "admission_type": "overseas", "label": "碩班/境外生（備用）" },
       "5": { "degree": "master", "admission_type": "regular", "label": "碩士一般學生" },
       "6": { "degree": "master", "admission_type": "regular", "label": "碩士一般學生" },
       "7": { "degree": "master", "admission_type": "early", "label": "碩士提前入學" },
