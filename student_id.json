@@ -87,13 +87,13 @@
       "name": { "zh-TW": "工學院", "en": "College of Engineering" }
     },
     {
-      "id": "hchs",
+      "id": "chs",
       "codes": ["04", "14"],
       "abbr": "CHS",
       "name": { "zh-TW": "人文社會學院", "en": "College of Humanities and Social Sciences" }
     },
     {
-      "id": "eeecs",
+      "id": "eecs",
       "codes": ["06", "16"],
       "abbr": "EECS",
       "name": { "zh-TW": "電機資訊學院", "en": "College of Electrical Engineering and Computer Science" }
