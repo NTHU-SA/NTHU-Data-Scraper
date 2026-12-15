@@ -139,6 +139,24 @@
             "id": "latest",
             "url": "https://www.ccxp.nthu.edu.tw/ccxp/INQUIRE/JH/OPENDATA/open_course_data.json",
             "path": "raw/latest.json",
+            "sha256": "c3fc541ac20f95fb34fc4ee1c20895309416c025e2664ea951059fdc73bf2f9b",
+            "format": "json",
+            "sheets": [],
+            "supplemental_sheets": [],
+            "records": 2944,
+            "semesters": [
+                "11520"
+            ],
+            "converted": {
+                "path": "raw/converted/latest.json",
+                "sha256": "c7426d2e00cb5cd2fb89cb1f7337c158343a70bf4e700d10511193851d4394cb",
+                "schema_version": 1
+            }
+        },
+        {
+            "id": "latest-11510",
+            "url": "https://www.ccxp.nthu.edu.tw/ccxp/INQUIRE/JH/OPENDATA/open_course_data.json",
+            "path": "raw/latest-11510.json",
             "sha256": "80607084a070d0fffa0b081c015b100faa402e8ea15e479548eb38278fca6904",
             "format": "json",
             "sheets": [],
@@ -148,8 +166,8 @@
                 "11510"
             ],
             "converted": {
-                "path": "raw/converted/latest.json",
-                "sha256": "c95806ce78ed0617612d688b916459ee52057f95eae2be931d285aee10600a17",
+                "path": "raw/converted/latest-11510.json",
+                "sha256": "1ed89c1c406a9df05f887468371822af1d4fb779d3184b057b586978ca7a4e8f",
                 "schema_version": 1
             }
         }
@@ -201,11 +219,12 @@
         "11320",
         "11410",
         "11420",
-        "11510"
+        "11510",
+        "11520"
     ],
     "missing_regular_semesters": [],
-    "normalized_records": 40743,
+    "normalized_records": 43687,
     "retained_records": 2896,
-    "published_records": 43639,
+    "published_records": 46583,
     "parsing_issue_records": 13
 }

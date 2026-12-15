@@ -2774,16 +2774,16 @@
     ],
     "courses": [
       {
-        "last_updated": "2026-12-08T06:11:52.397876+08:00",
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
         "name": "latest.json",
-        "sha256": "37c45872dd4fa034d49e15706be8c7d502bd7f11d87ddbb5b487319d38917604",
-        "version": "37c45872dd4fa034d49e15706be8c7d502bd7f11d87ddbb5b487319d38917604"
+        "sha256": "6f2401e1fa78acdebc0f3ebb044b687e9d5d7164b477c5a015757d7aa8161066",
+        "version": "6f2401e1fa78acdebc0f3ebb044b687e9d5d7164b477c5a015757d7aa8161066"
       },
       {
-        "last_updated": "2026-12-08T06:11:52.397876+08:00",
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
         "name": "sources.json",
-        "sha256": "9b80557debd10e51d088ee2cc5eec2e5c7eadc24dff6ae11a8a8d63e2884422b",
-        "version": "9b80557debd10e51d088ee2cc5eec2e5c7eadc24dff6ae11a8a8d63e2884422b"
+        "sha256": "93db815e57ec7b109ec996b22eb827f49ff521c88ea581024cf352637f0ef00a",
+        "version": "93db815e57ec7b109ec996b22eb827f49ff521c88ea581024cf352637f0ef00a"
       }
     ],
     "courses/raw": [
@@ -2824,10 +2824,16 @@
         "version": "f36bbc9bcd86ac1ee0f234695e7ea05ff9f711179fcd60baed2dff67ad181ee2"
       },
       {
-        "last_updated": "2026-12-08T06:11:52.397876+08:00",
-        "name": "latest.json",
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
+        "name": "latest-11510.json",
         "sha256": "80607084a070d0fffa0b081c015b100faa402e8ea15e479548eb38278fca6904",
         "version": "80607084a070d0fffa0b081c015b100faa402e8ea15e479548eb38278fca6904"
+      },
+      {
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
+        "name": "latest.json",
+        "sha256": "c3fc541ac20f95fb34fc4ee1c20895309416c025e2664ea951059fdc73bf2f9b",
+        "version": "c3fc541ac20f95fb34fc4ee1c20895309416c025e2664ea951059fdc73bf2f9b"
       },
       {
         "last_updated": "2026-10-15T11:58:17.083419+08:00",
@@ -2874,10 +2880,16 @@
         "version": "88945530127f9b238cab389166c4af5a01fae317b74927b8acd981bc6a8421f1"
       },
       {
-        "last_updated": "2026-12-08T06:11:52.397876+08:00",
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
+        "name": "latest-11510.json",
+        "sha256": "1ed89c1c406a9df05f887468371822af1d4fb779d3184b057b586978ca7a4e8f",
+        "version": "1ed89c1c406a9df05f887468371822af1d4fb779d3184b057b586978ca7a4e8f"
+      },
+      {
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
         "name": "latest.json",
-        "sha256": "c95806ce78ed0617612d688b916459ee52057f95eae2be931d285aee10600a17",
-        "version": "c95806ce78ed0617612d688b916459ee52057f95eae2be931d285aee10600a17"
+        "sha256": "c7426d2e00cb5cd2fb89cb1f7337c158343a70bf4e700d10511193851d4394cb",
+        "version": "c7426d2e00cb5cd2fb89cb1f7337c158343a70bf4e700d10511193851d4394cb"
       }
     ],
     "courses/semesters": [
@@ -2970,6 +2982,12 @@
         "name": "11510.json",
         "sha256": "af669d8778e7a8e38786b636b64d7ca6432e567f45891fe115d3a9f216154fd5",
         "version": "af669d8778e7a8e38786b636b64d7ca6432e567f45891fe115d3a9f216154fd5"
+      },
+      {
+        "last_updated": "2026-12-16T06:12:44.582662+08:00",
+        "name": "11520.json",
+        "sha256": "ff188859774b719d979819eaefaee3ff5f7b153968e664923b35f2f82536106a",
+        "version": "ff188859774b719d979819eaefaee3ff5f7b153968e664923b35f2f82536106a"
       }
     ],
     "libraries": [
@@ -3033,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T00:15:43.886650+08:00"
+  "last_updated": "2026-12-16T06:12:44.582662+08:00"
 }
