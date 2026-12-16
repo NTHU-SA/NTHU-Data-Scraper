@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-16T12:12:42.426099+08:00",
+        "last_updated": "2026-12-16T14:17:49.953836+08:00",
         "name": "announcements.json",
-        "sha256": "c35ffec0836fb327f74f01ad6955578c6c9e50857bf11d6d8222fdbe212046ba",
-        "version": "c35ffec0836fb327f74f01ad6955578c6c9e50857bf11d6d8222fdbe212046ba"
+        "sha256": "289b723e08ab8dfb0068c0b624bbe844c6f485bff21117d14fa4869c7b8742db",
+        "version": "289b723e08ab8dfb0068c0b624bbe844c6f485bff21117d14fa4869c7b8742db"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -846,10 +846,10 @@
         "version": "1074871037d8c2842abbe714c89a2b4f9a5682105242d6aabbe86759b587add6"
       },
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-16T14:17:49.953836+08:00",
         "name": "學士後最新公告_zh-tw.json",
-        "sha256": "f0bbf96409405d437195aad00b144e18b34d9a59ee029a2191e7b219d581abcc",
-        "version": "f0bbf96409405d437195aad00b144e18b34d9a59ee029a2191e7b219d581abcc"
+        "sha256": "63205a034156d70446fe72f3d5025d890fdd4f90af90f05a2f33022fe9a6ffda",
+        "version": "63205a034156d70446fe72f3d5025d890fdd4f90af90f05a2f33022fe9a6ffda"
       },
       {
         "last_updated": "2026-12-11T10:19:59.738171+08:00",
@@ -960,10 +960,10 @@
         "version": "12479a0b3d5b984b671842cf66f41dd22468ae1028c7a316a9f358fc41a876a4"
       },
       {
-        "last_updated": "2026-12-08T00:13:33.187595+08:00",
+        "last_updated": "2026-12-16T14:17:49.953836+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "c4bc8fcc18d86db8f90c46f90e1db300e38e9814e5f80d3f9314cb792ff9f519",
-        "version": "c4bc8fcc18d86db8f90c46f90e1db300e38e9814e5f80d3f9314cb792ff9f519"
+        "sha256": "15b78c52311a6291355a02bbdd65b5fd3d0d30f1b05c653c64a05e8d9152a28c",
+        "version": "15b78c52311a6291355a02bbdd65b5fd3d0d30f1b05c653c64a05e8d9152a28c"
       }
     ],
     "announcements/教務處清華大學出版社": [
@@ -2140,10 +2140,10 @@
         "version": "e7514532ac08fc3efed2444312ef4979b085fc1c2832880482a861abb0a9cea8"
       },
       {
-        "last_updated": "2026-12-09T10:16:46.868355+08:00",
+        "last_updated": "2026-12-16T14:17:49.953836+08:00",
         "name": "本班公告_zh-tw.json",
-        "sha256": "4704a9f41a3823295495c59ff277b2838c412e7be6403529254e713badcd4cf9",
-        "version": "4704a9f41a3823295495c59ff277b2838c412e7be6403529254e713badcd4cf9"
+        "sha256": "c194bec9a5f3dcfde242e33204cdded4d28ad79cd89032230d10c3878b26c06e",
+        "version": "c194bec9a5f3dcfde242e33204cdded4d28ad79cd89032230d10c3878b26c06e"
       }
     ],
     "announcements/竹師教育學院臺灣語言研究與教學研究所": [
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-16T00:15:43.886650+08:00",
+        "last_updated": "2026-12-16T14:17:49.953836+08:00",
         "name": "rss.json",
-        "sha256": "cd99fbeea41266926a68203012343e7bc2eea9ddafb821ccc81ae217c7bf0a6e",
-        "version": "cd99fbeea41266926a68203012343e7bc2eea9ddafb821ccc81ae217c7bf0a6e"
+        "sha256": "f14d0437a7bef3db0e9339791fda1ee0c7138e800c0465fda9b1e839e903e70b",
+        "version": "f14d0437a7bef3db0e9339791fda1ee0c7138e800c0465fda9b1e839e903e70b"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T12:12:42.426099+08:00"
+  "last_updated": "2026-12-16T14:17:49.953836+08:00"
 }
