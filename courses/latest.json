@@ -14577,7 +14577,7 @@
     "id": "11520CL  111003",
     "chinese_title": "基礎寫作",
     "english_title": "Basic Writing",
-    "note": "111起必修課程。教師：潘芊樺",
+    "note": "111起必修課程",
     "limit_note": "限中文系大學部1年級",
     "object": "",
     "ge_type": "",
@@ -14602,8 +14602,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "潘芊樺",
+        "name_en": "PAN, CHIEN-HUA"
       }
     ],
     "meetings": [
@@ -16478,7 +16478,7 @@
     "id": "11520CL  513300",
     "chinese_title": "朱子思想研究",
     "english_title": "Studies on The Thoughts of Zhu Xi",
-    "note": "教師：鍋島亞朱華",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -16503,8 +16503,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍋島亞朱華",
+        "name_en": "NABESHIMA,ASUKA"
       }
     ],
     "meetings": [
@@ -20437,7 +20437,7 @@
     "id": "11520CS  110200",
     "chinese_title": "多元探索：資訊工程系",
     "english_title": "Exploring Possibilities in Computer Science",
-    "note": "資工系大一優先選課。",
+    "note": "",
     "limit_note": "限資工系大學部1年級",
     "object": "",
     "ge_type": "",
@@ -26800,7 +26800,9 @@
       }
     ],
     "expertises": [],
-    "programs": [],
+    "programs": [
+      "(跨領域)性別研究學分學程"
+    ],
     "curriculum_requirements": [
       {
         "target": "醫科系114B",
@@ -35035,6 +35037,78 @@
     "parsing_issues": []
   },
   {
+    "id": "11520EE  410000",
+    "chinese_title": "量子資訊導論",
+    "english_title": "Introduction to Quantum Information",
+    "note": "建議具備線性代數基礎，授課教師:李昀晏",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "EE",
+    "course_number": "410000",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": 40,
+    "capacity_unlimited": false,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "聘任中",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "DELTA台達208",
+        "time": "M3M4W2",
+        "time_codes": [
+          "M3",
+          "M4",
+          "W2"
+        ]
+      }
+    ],
+    "expertises": [
+      {
+        "name": "電機工程",
+        "type": "第二專長"
+      }
+    ],
+    "programs": [],
+    "curriculum_requirements": [
+      {
+        "target": "電機系112BA",
+        "requirement": "選修"
+      },
+      {
+        "target": "電機系112BB",
+        "requirement": "選修"
+      },
+      {
+        "target": "電機系113BA",
+        "requirement": "選修"
+      },
+      {
+        "target": "電機系113BB",
+        "requirement": "選修"
+      }
+    ],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
     "id": "11520EE  415000",
     "chinese_title": "光電實驗",
     "english_title": "Optics and Photonics Laboratory",
@@ -35659,7 +35733,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "《不接受加簽 No extra selection》",
+    "no_extra_selection": "",
     "semester_code": "11520",
     "department_code": "EE",
     "course_number": "525400",
@@ -36804,7 +36878,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "《不接受加簽 No extra selection》",
+    "no_extra_selection": "",
     "semester_code": "11520",
     "department_code": "EE",
     "course_number": "662000",
@@ -44460,7 +44534,7 @@
     "id": "11520FL  102810",
     "chinese_title": "進階英文：聽講",
     "english_title": "Advanced English: Listening and Speaking",
-    "note": "教師:劉加裕老師",
+    "note": "",
     "limit_note": "限進階生",
     "object": "",
     "ge_type": "",
@@ -44485,8 +44559,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉加裕",
+        "name_en": "CHIA-YU LIU"
       }
     ],
     "meetings": [
@@ -46102,7 +46176,7 @@
     "id": "11520FL  201602",
     "chinese_title": "初級法語二",
     "english_title": "Beginning French II",
-    "note": "教師:戴小涵老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -46127,8 +46201,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "戴小涵",
+        "name_en": "HSIAO-HAN TAI"
       }
     ],
     "meetings": [
@@ -47252,8 +47326,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "戴小涵",
+        "name_en": "HSIAO-HAN TAI"
       }
     ],
     "meetings": [
@@ -54556,7 +54630,9 @@
       }
     ],
     "expertises": [],
-    "programs": [],
+    "programs": [
+      "(跨領域)資訊傳媒學分學程"
+    ],
     "curriculum_requirements": [],
     "prerequisite_text": "",
     "parsing_issues": []
@@ -54858,7 +54934,9 @@
       }
     ],
     "expertises": [],
-    "programs": [],
+    "programs": [
+      "(跨領域)資訊傳媒學分學程"
+    ],
     "curriculum_requirements": [],
     "prerequisite_text": "",
     "parsing_issues": []
@@ -86302,7 +86380,7 @@
     "id": "11520KEC 604700",
     "chinese_title": "進階環境心理學",
     "english_title": "Advanced Environmental Psychology",
-    "note": "採密集上課,教學進度規劃請詳見課程大綱",
+    "note": "採密集上課,教學進度規劃請詳見課程大綱,合授教師:Ricardo Garcia Mira",
     "limit_note": "環文系碩士班專班,環文系在職專班碩士班專班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -86329,6 +86407,10 @@
       {
         "name_zh": "曾慈慧",
         "name_en": "TSENG, TZU-HUI"
+      },
+      {
+        "name_zh": "榮譽教授",
+        "name_en": null
       }
     ],
     "meetings": [
@@ -95666,6 +95748,7 @@
     ],
     "expertises": [],
     "programs": [
+      "(跨領域)資訊傳媒學分學程",
       "(跨領域)創新設計學分學程"
     ],
     "curriculum_requirements": [
@@ -95891,7 +95974,9 @@
       }
     ],
     "expertises": [],
-    "programs": [],
+    "programs": [
+      "(跨領域)資訊傳媒學分學程"
+    ],
     "curriculum_requirements": [
       {
         "target": "學科所115M",
@@ -95947,6 +96032,7 @@
     ],
     "expertises": [],
     "programs": [
+      "(跨領域)資訊傳媒學分學程",
       "(跨領域)創新創業學分學程",
       "(跨領域)創新設計學分學程"
     ],
@@ -167764,7 +167850,9 @@
       }
     ],
     "expertises": [],
-    "programs": [],
+    "programs": [
+      "(跨領域)性別研究學分學程"
+    ],
     "curriculum_requirements": [
       {
         "target": "東亞世界學程115D",
