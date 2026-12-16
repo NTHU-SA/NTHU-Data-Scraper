@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-16T00:15:43.886650+08:00",
+        "last_updated": "2026-12-16T08:30:01.067574+08:00",
         "name": "announcements.json",
-        "sha256": "ca94d2d94141e62c9aadc474c8746fb8141048019b7f0d5fdc3e22bbcc927757",
-        "version": "ca94d2d94141e62c9aadc474c8746fb8141048019b7f0d5fdc3e22bbcc927757"
+        "sha256": "3d8da5c30311b4e77a6c16ed73cf6d4e22c3cd4b75284fe88bee46e61da87bbc",
+        "version": "3d8da5c30311b4e77a6c16ed73cf6d4e22c3cd4b75284fe88bee46e61da87bbc"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-15T16:19:12.652446+08:00",
+        "last_updated": "2026-12-16T08:30:01.067574+08:00",
         "name": "dining.json",
-        "sha256": "98ed373460bc048916c415069e0acca35ba875586581302dd25d3920c52798db",
-        "version": "98ed373460bc048916c415069e0acca35ba875586581302dd25d3920c52798db"
+        "sha256": "d853c17341dd543b4665243b926c154bff0c5f0af8d196cf03b7b101baf81c6a",
+        "version": "d853c17341dd543b4665243b926c154bff0c5f0af8d196cf03b7b101baf81c6a"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -1406,10 +1406,10 @@
     ],
     "announcements/理學院物理學系": [
       {
-        "last_updated": "2026-12-15T00:15:23.697049+08:00",
+        "last_updated": "2026-12-16T08:30:01.067574+08:00",
         "name": "All seminar_en.json",
-        "sha256": "be5c033553b610715a13428e4f88b8b5b8494804bed539cb5f30b318b23d17f0",
-        "version": "be5c033553b610715a13428e4f88b8b5b8494804bed539cb5f30b318b23d17f0"
+        "sha256": "19adfc1340fd02a525a2caf138013e7ef618984eac9ef70f79ed8fd3a006c8e3",
+        "version": "19adfc1340fd02a525a2caf138013e7ef618984eac9ef70f79ed8fd3a006c8e3"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1430,10 +1430,10 @@
         "version": "b2543a915259995a541c62af7bee61163e05bd0baeb94edd1b8aabe23100c58a"
       },
       {
-        "last_updated": "2026-12-15T00:15:23.697049+08:00",
+        "last_updated": "2026-12-16T08:30:01.067574+08:00",
         "name": "所有演講_zh-tw.json",
-        "sha256": "3a69233e85d697222dfdf4deb7c3559c61494f199564b7cb3f2a94b51071e558",
-        "version": "3a69233e85d697222dfdf4deb7c3559c61494f199564b7cb3f2a94b51071e558"
+        "sha256": "0b22fce2d15b075f9bbb90c27626af692ce2d47747a584212429d28a62216132",
+        "version": "0b22fce2d15b075f9bbb90c27626af692ce2d47747a584212429d28a62216132"
       },
       {
         "last_updated": "2026-12-05T16:14:09.054341+08:00",
@@ -2532,10 +2532,10 @@
         "version": "1d481df4a9ac8ff4ce64ed1820533f621251eeb4edca4453fbca27bc08f4bdb5"
       },
       {
-        "last_updated": "2026-11-17T10:17:24.079869+08:00",
+        "last_updated": "2026-12-16T08:30:01.067574+08:00",
         "name": "演講公告_zh-tw.json",
-        "sha256": "e1384017a04dc2af7844e21ffe8e0f74910dc11637cc6b01ffdfb02b636b709c",
-        "version": "e1384017a04dc2af7844e21ffe8e0f74910dc11637cc6b01ffdfb02b636b709c"
+        "sha256": "f6d2371f4ed06e17aee4df92b888cc76995a66fd8b3acae573453fca10102798",
+        "version": "f6d2371f4ed06e17aee4df92b888cc76995a66fd8b3acae573453fca10102798"
       },
       {
         "last_updated": "2026-10-01T14:34:46.588600+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-16T06:12:44.582662+08:00"
+  "last_updated": "2026-12-16T08:30:01.067574+08:00"
 }
