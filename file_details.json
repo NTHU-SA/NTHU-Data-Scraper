@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-17T18:10:38.605344+08:00",
+        "last_updated": "2026-12-17T20:13:59.275646+08:00",
         "name": "announcements.json",
-        "sha256": "e94f2211e762835ff428bfabc24fc17264207ce9f4c1564f3412da52170184ad",
-        "version": "e94f2211e762835ff428bfabc24fc17264207ce9f4c1564f3412da52170184ad"
+        "sha256": "d11e7bb842a80be17b5a258cc5b85322ed2d11884f375709b5daafb8d49b553a",
+        "version": "d11e7bb842a80be17b5a258cc5b85322ed2d11884f375709b5daafb8d49b553a"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2036,10 +2036,10 @@
         "version": "1643d03f8967501186a1fcce75f1448b2280b416d7e15f9aef3a9d2ca7348a96"
       },
       {
-        "last_updated": "2026-12-15T18:14:45.377064+08:00",
+        "last_updated": "2026-12-17T20:13:59.275646+08:00",
         "name": "系務公告_zh-tw.json",
-        "sha256": "0b40d5c1edef506171799e44ebc0ac215b54383496047ae85c33193dac571707",
-        "version": "0b40d5c1edef506171799e44ebc0ac215b54383496047ae85c33193dac571707"
+        "sha256": "ee8f7fb4ffd03de785cb4b2d6ae7b4768e0b24e35c46086b527bf7f6f3968d7f",
+        "version": "ee8f7fb4ffd03de785cb4b2d6ae7b4768e0b24e35c46086b527bf7f6f3968d7f"
       },
       {
         "last_updated": "2026-11-27T12:14:26.693516+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T18:10:38.605344+08:00"
+  "last_updated": "2026-12-17T20:13:59.275646+08:00"
 }
