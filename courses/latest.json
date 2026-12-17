@@ -67809,7 +67809,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 40,
+    "capacity": 70,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -67825,7 +67825,7 @@
     ],
     "meetings": [
       {
-        "classroom": "ENG I工一701",
+        "classroom": "ENG I工一104",
         "time": "W2W3W4",
         "time_codes": [
           "W2",
@@ -74551,10 +74551,10 @@
     "meetings": [
       {
         "classroom": "TSMC台積321",
-        "time": "W6W7",
+        "time": "W3W4",
         "time_codes": [
-          "W6",
-          "W7"
+          "W3",
+          "W4"
         ]
       }
     ],
@@ -74621,10 +74621,10 @@
     "meetings": [
       {
         "classroom": "TSMC台積321",
-        "time": "W3W4",
+        "time": "W6W7",
         "time_codes": [
-          "W3",
-          "W4"
+          "W6",
+          "W7"
         ]
       }
     ],
@@ -81179,7 +81179,7 @@
     "chinese_title": "科技文化研究概論",
     "english_title": "Introduction to Techno-culture Studies",
     "note": "原課名: 科技文化研究",
-    "limit_note": "藝術學院學士班2年級優先，第3次選課起開放全校修習",
+    "limit_note": "藝術學院學士班大學部2年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -84139,6 +84139,57 @@
     "parsing_issues": []
   },
   {
+    "id": "11520JMU 303300",
+    "chinese_title": "音樂美學",
+    "english_title": "Seminar of Music Aesthetics",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "JMU",
+    "course_number": "303300",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 2,
+    "capacity": 30,
+    "capacity_unlimited": false,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "莊效文",
+        "name_en": "CHUANG, SHIAW-WEN"
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "NANDA南6A103",
+        "time": null,
+        "time_codes": []
+      }
+    ],
+    "expertises": [
+      {
+        "name": "音樂",
+        "type": "第二專長"
+      }
+    ],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
     "id": "11520JMU 304300",
     "chinese_title": "主修六",
     "english_title": "Major Music Instruction Ⅵ",
@@ -86525,12 +86576,12 @@
     ],
     "meetings": [
       {
-        "classroom": "COE教院832",
-        "time": "WaWbWc",
+        "classroom": "COE教院833",
+        "time": "TbTcTd",
         "time_codes": [
-          "Wa",
-          "Wb",
-          "Wc"
+          "Tb",
+          "Tc",
+          "Td"
         ]
       }
     ],
@@ -143865,7 +143916,7 @@
     "id": "11520PHIL591500",
     "chinese_title": "自由的哲學：德國觀念論中的主體與世界",
     "english_title": "Philosophy of Freedom: Subject and World in German Idealism",
-    "note": "授課教師:黃正春",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -143890,8 +143941,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃正春",
+        "name_en": "WONG CHING CHUN"
       }
     ],
     "meetings": [
@@ -167620,6 +167671,385 @@
       }
     ],
     "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP740201",
+    "chinese_title": "奈米科技進階A",
+    "english_title": "Advanced Nanotechnology (A)",
+    "note": "Location:Taipei,Academia Sinica,物理所P101會議室",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "740201",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "W2W3W4",
+        "time_codes": [
+          "W2",
+          "W3",
+          "W4"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP740900",
+    "chinese_title": "微奈米製程技術實作",
+    "english_title": "Hands-on Microfabrication and Nanofabrication Techniques",
+    "note": "Location:Room C101, IRBST, Academia Sinica (3/17&3/31-Room 4B05 , 4F, IRBST, Academia Sinica)",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "740900",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "W2W3W4",
+        "time_codes": [
+          "W2",
+          "W3",
+          "W4"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP744300",
+    "chinese_title": "固態物理專題：進階與應用",
+    "english_title": "Special Topics on Solid State Physics: Advances and Applications",
+    "note": "Location: 台大物理618室 (R618, Dept. of Physic, NTU)",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "744300",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP747500",
+    "chinese_title": "高等材料化學",
+    "english_title": "Advanced Chemistry of Material",
+    "note": "Location: 中研院化學所 B105 (B105, IoC, AS)",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "747500",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "T5T6T7",
+        "time_codes": [
+          "T5",
+          "T6",
+          "T7"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP748300",
+    "chinese_title": "計算材料學",
+    "english_title": "Computational Materials Science",
+    "note": "Location: 中研院原分所R311室 (Room R311, 3F, IAMS)",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "748300",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "R2R3R4",
+        "time_codes": [
+          "R2",
+          "R3",
+          "R4"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP748600",
+    "chinese_title": "尖端材料之基礎與應用",
+    "english_title": "Advanced Materials: Fundamentals and Applications",
+    "note": "Location: 台大凝態中心 212 室(R212, CCMS, NTU)",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "748600",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP749200",
+    "chinese_title": "書報討論",
+    "english_title": "Seminar",
+    "note": "中研院跨領域大樓 C101會議室 Room C101, IRBST, Academia Sinica",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "749200",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 1,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "W6W7",
+        "time_codes": [
+          "W6",
+          "W7"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520TIGP749400",
+    "chinese_title": "專題演講",
+    "english_title": "Colloquium",
+    "note": "",
+    "limit_note": "限碩士班博士班",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "TIGP",
+    "course_number": "749400",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 0,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "NST Program",
+        "name_en": null
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "SINICA中  研院",
+        "time": "FaFbFc",
+        "time_codes": [
+          "Fa",
+          "Fb",
+          "Fc"
+        ]
+      }
+    ],
     "expertises": [],
     "programs": [],
     "curriculum_requirements": [],
