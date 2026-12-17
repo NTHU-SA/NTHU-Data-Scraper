@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-17T10:15:27.343066+08:00",
+        "last_updated": "2026-12-17T12:12:59.316511+08:00",
         "name": "announcements.json",
-        "sha256": "90b0e0ac3e207d36664f394d568b83d7966aba0792e5dab068f72ead88beb55d",
-        "version": "90b0e0ac3e207d36664f394d568b83d7966aba0792e5dab068f72ead88beb55d"
+        "sha256": "4b898bbeea75dca94510355766607c09d008ca06a523be2f754e0a6acbc138dc",
+        "version": "4b898bbeea75dca94510355766607c09d008ca06a523be2f754e0a6acbc138dc"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -532,10 +532,10 @@
         "version": "ce0fb1be90105c20d3d74ceb608562d513840ed45d123b76764d5376edbb17c3"
       },
       {
-        "last_updated": "2026-12-16T12:12:42.426099+08:00",
+        "last_updated": "2026-12-17T12:12:59.316511+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "388b35bf3dbae21466026cd2df72b78ca245317def12882043e42203ad7bf491",
-        "version": "388b35bf3dbae21466026cd2df72b78ca245317def12882043e42203ad7bf491"
+        "sha256": "5d77a17b027e54d1236f4677c4887445dfaa2e6a5d2e2fb2b625eddf9218cf25",
+        "version": "5d77a17b027e54d1236f4677c4887445dfaa2e6a5d2e2fb2b625eddf9218cf25"
       },
       {
         "last_updated": "2026-11-30T12:16:30.480756+08:00",
@@ -1228,10 +1228,10 @@
         "version": "1fc6d9e477c99cc39328623ce0c3c0710e2ba5345bfe1025b759dd9322d06641"
       },
       {
-        "last_updated": "2026-12-16T20:15:06.255467+08:00",
+        "last_updated": "2026-12-17T12:12:59.316511+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "2f407cdc9edb36702dc09b163021aeccd5c4d371f4be550889a8509fc1aa01d6",
-        "version": "2f407cdc9edb36702dc09b163021aeccd5c4d371f4be550889a8509fc1aa01d6"
+        "sha256": "4acf6ec3be4801d6e49a753f6b16d5317684c506bc950416b21b78997d5851ca",
+        "version": "4acf6ec3be4801d6e49a753f6b16d5317684c506bc950416b21b78997d5851ca"
       },
       {
         "last_updated": "2026-12-01T16:21:47.827036+08:00",
@@ -1340,10 +1340,10 @@
     ],
     "announcements/清華學院語文中心": [
       {
-        "last_updated": "2026-12-03T12:18:20.778118+08:00",
+        "last_updated": "2026-12-17T12:12:59.316511+08:00",
         "name": "中心最新消息_zh-tw.json",
-        "sha256": "b84e75a966f0f41e5a5539373ce2f196066601f56673fc155bcd6305f79bb682",
-        "version": "b84e75a966f0f41e5a5539373ce2f196066601f56673fc155bcd6305f79bb682"
+        "sha256": "880ad36037ff82bacb56f1364a36a525e0ae04bd55109deb229d6b2e5f232cd4",
+        "version": "880ad36037ff82bacb56f1364a36a525e0ae04bd55109deb229d6b2e5f232cd4"
       },
       {
         "last_updated": "2026-12-14T20:21:06.314742+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T10:15:27.343066+08:00"
+  "last_updated": "2026-12-17T12:12:59.316511+08:00"
 }
