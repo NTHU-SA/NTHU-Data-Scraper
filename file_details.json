@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-17T14:18:29.499350+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "announcements.json",
-        "sha256": "090a592828a6091429b367b268966159afcf2d99a7326e014bf01df9b4a30518",
-        "version": "090a592828a6091429b367b268966159afcf2d99a7326e014bf01df9b4a30518"
+        "sha256": "43a8bb7ed08539f5383fbdac9a805707dff9f30ebdb8a4b9fd8c253e07e0f8d3",
+        "version": "43a8bb7ed08539f5383fbdac9a805707dff9f30ebdb8a4b9fd8c253e07e0f8d3"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -26,10 +26,10 @@
         "version": "41885434ffa787a791072b5d33cedf838c62858cec340ef186d8a7c265e4c5e8"
       },
       {
-        "last_updated": "2026-11-04T14:20:29.077398+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "buses.json",
-        "sha256": "0b947342fad08081d74fcd9306024d6f583d2b0606b4e463b64c928a881c9462",
-        "version": "0b947342fad08081d74fcd9306024d6f583d2b0606b4e463b64c928a881c9462"
+        "sha256": "318fc7822c92c8334fbcb6baec22f382b3ca0932bba4230a9eb6369745d07928",
+        "version": "318fc7822c92c8334fbcb6baec22f382b3ca0932bba4230a9eb6369745d07928"
       },
       {
         "last_updated": "2026-11-25T12:15:09.918685+08:00",
@@ -1398,10 +1398,10 @@
     ],
     "announcements/清華學院體育室": [
       {
-        "last_updated": "2026-12-16T18:11:42.943083+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "最新消息 NEWS_zh-tw.json",
-        "sha256": "85335fb6037868679c44a686671ecb045dc65b0ae8ad16f1ebbe95431dd4b6a7",
-        "version": "85335fb6037868679c44a686671ecb045dc65b0ae8ad16f1ebbe95431dd4b6a7"
+        "sha256": "195419a3c4cdc1463132f307091bd0bcc42f81873dbbc4bf3028367ee46b2df3",
+        "version": "195419a3c4cdc1463132f307091bd0bcc42f81873dbbc4bf3028367ee46b2df3"
       }
     ],
     "announcements/理學院物理學系": [
@@ -1972,10 +1972,10 @@
         "version": "4e2b237d2c815a5823dee7e1b8ff688d4f167f622e6c20f37c1e4e9d939933ef"
       },
       {
-        "last_updated": "2026-12-04T10:19:34.933799+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "d07ae1d06391092d5a30cb09dddac737e1f9fdca9ecd7dc5eb741f866f340db5",
-        "version": "d07ae1d06391092d5a30cb09dddac737e1f9fdca9ecd7dc5eb741f866f340db5"
+        "sha256": "491cc163f7571853c870bba9a09dd12e4c250d1d27fc7f75387d4c603eb476c1",
+        "version": "491cc163f7571853c870bba9a09dd12e4c250d1d27fc7f75387d4c603eb476c1"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1984,10 +1984,10 @@
         "version": "8856583e0f54567a024f84e213ec5f27e42bf4e4e36d4cfe1461860cf0c60cf7"
       },
       {
-        "last_updated": "2026-12-15T10:19:42.339378+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "校內外活動_zh-tw.json",
-        "sha256": "102f65a85d60726fb828c6d00ff948ae0cf9b2c28892bf23c33f09f34b4cbcee",
-        "version": "102f65a85d60726fb828c6d00ff948ae0cf9b2c28892bf23c33f09f34b4cbcee"
+        "sha256": "0ba1c0561527e8d73680e013c1096a4ea1d18f9ee5da6f8b403b6034a95d8467",
+        "version": "0ba1c0561527e8d73680e013c1096a4ea1d18f9ee5da6f8b403b6034a95d8467"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -2302,28 +2302,28 @@
     ],
     "announcements/總務處事務組": [
       {
-        "last_updated": "2026-11-09T16:56:48.679686+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "News_en.json",
-        "sha256": "75ef7944e91fff1a523de5f9880ec41c704c906696e795a4ec36fb2f523a080f",
-        "version": "75ef7944e91fff1a523de5f9880ec41c704c906696e795a4ec36fb2f523a080f"
+        "sha256": "63aaee410887ba50253a3e780658664f2a470001b4e7fceb4cfd917661caa159",
+        "version": "63aaee410887ba50253a3e780658664f2a470001b4e7fceb4cfd917661caa159"
       },
       {
-        "last_updated": "2026-12-14T14:33:26.069286+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "6dcbe0beb4c835d4deb0b4a00b749ebb7db0a2155408f028336c66b2669fe44e",
-        "version": "6dcbe0beb4c835d4deb0b4a00b749ebb7db0a2155408f028336c66b2669fe44e"
+        "sha256": "e9a0990993425cc8c67ab59bb0a8a42e4959196b99c8a448aaca42150dc90181",
+        "version": "e9a0990993425cc8c67ab59bb0a8a42e4959196b99c8a448aaca42150dc90181"
       },
       {
-        "last_updated": "2026-11-09T16:56:48.679686+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "校園公車暨巡迴公車公告_en.json",
-        "sha256": "9f9766e775f89220b94bddd283affc112634cf8eb6d3ee2174a2487a795beb2f",
-        "version": "9f9766e775f89220b94bddd283affc112634cf8eb6d3ee2174a2487a795beb2f"
+        "sha256": "e130f4729421a7448abe51db1b23206b03df514c2e20dc31caa22a777c1aae88",
+        "version": "e130f4729421a7448abe51db1b23206b03df514c2e20dc31caa22a777c1aae88"
       },
       {
-        "last_updated": "2026-11-09T16:56:48.679686+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "校園公車暨巡迴公車公告_zh-tw.json",
-        "sha256": "7ae421b4c4bb3cb167dde70f4be713c6e7cebced49b69ceb9082cb3da7ab930e",
-        "version": "7ae421b4c4bb3cb167dde70f4be713c6e7cebced49b69ceb9082cb3da7ab930e"
+        "sha256": "a4cf5a22028fc6f02a03ea3368f327e0da978169bb2b35589a972a47ca6d62b0",
+        "version": "a4cf5a22028fc6f02a03ea3368f327e0da978169bb2b35589a972a47ca6d62b0"
       }
     ],
     "announcements/總務處保管組": [
@@ -2578,16 +2578,16 @@
     ],
     "buses": [
       {
-        "last_updated": "2026-11-04T12:13:53.950257+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "main_schedule_images.json",
-        "sha256": "e3dbf549e506a300fd84b46d19a132fab5d1aebeabae350d71b5b915da6a01c0",
-        "version": "e3dbf549e506a300fd84b46d19a132fab5d1aebeabae350d71b5b915da6a01c0"
+        "sha256": "f47e74d84da6d566ad5b1791442d42105eae20e2a636cabcc51120b39af62567",
+        "version": "f47e74d84da6d566ad5b1791442d42105eae20e2a636cabcc51120b39af62567"
       },
       {
-        "last_updated": "2026-11-04T14:20:29.077398+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "nanda_schedule_images.json",
-        "sha256": "fc9bf109359f489adc065b4d3a289d8b7ebf0300f9f03213eb8fab292d9204f1",
-        "version": "fc9bf109359f489adc065b4d3a289d8b7ebf0300f9f03213eb8fab292d9204f1"
+        "sha256": "b3fd7258ae15a17d005158040d78d56fbb6114ace1950920f4526aa1e1ad0308",
+        "version": "b3fd7258ae15a17d005158040d78d56fbb6114ace1950920f4526aa1e1ad0308"
       },
       {
         "last_updated": "2026-11-04T10:16:02.939150+08:00",
@@ -2664,10 +2664,10 @@
     ],
     "buses/images": [
       {
-        "last_updated": "2026-11-04T12:13:53.950257+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "main_0.jpg",
-        "sha256": "528c0a79d355cd293bbd46d300c55a73239a3e21c359d1e45516ec7a2314d00c",
-        "version": "528c0a79d355cd293bbd46d300c55a73239a3e21c359d1e45516ec7a2314d00c"
+        "sha256": "11863f153a8edc158ecafe20713974c2e2a4d8b7dd64627bf6bd076f064740a0",
+        "version": "11863f153a8edc158ecafe20713974c2e2a4d8b7dd64627bf6bd076f064740a0"
       },
       {
         "last_updated": "2026-11-04T12:13:53.950257+08:00",
@@ -2676,10 +2676,10 @@
         "version": "43361c8a67454614d93cd37738b79adb122f70dd990511d2f839f3b5bc3ecfbb"
       },
       {
-        "last_updated": "2026-11-04T14:20:29.077398+08:00",
+        "last_updated": "2026-12-17T16:15:01.587612+08:00",
         "name": "nanda_0.jpg",
-        "sha256": "275770c20055c338ea602b69ae75584fae280a9f250b205055493f19151e79e9",
-        "version": "275770c20055c338ea602b69ae75584fae280a9f250b205055493f19151e79e9"
+        "sha256": "e78f813a36dcbb3b2721c393f5d85d6decc933270376da33fd50933b94a5e504",
+        "version": "e78f813a36dcbb3b2721c393f5d85d6decc933270376da33fd50933b94a5e504"
       },
       {
         "last_updated": "2026-11-04T14:20:29.077398+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T14:18:29.499350+08:00"
+  "last_updated": "2026-12-17T16:15:01.587612+08:00"
 }
