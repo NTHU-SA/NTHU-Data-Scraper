@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-17T12:12:59.316511+08:00",
+        "last_updated": "2026-12-17T14:18:29.499350+08:00",
         "name": "announcements.json",
-        "sha256": "4b898bbeea75dca94510355766607c09d008ca06a523be2f754e0a6acbc138dc",
-        "version": "4b898bbeea75dca94510355766607c09d008ca06a523be2f754e0a6acbc138dc"
+        "sha256": "090a592828a6091429b367b268966159afcf2d99a7326e014bf01df9b4a30518",
+        "version": "090a592828a6091429b367b268966159afcf2d99a7326e014bf01df9b4a30518"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -84,10 +84,10 @@
         "version": "183ec3ea872019b034cca76f87553a2d5b620b790512bcdac9d786dccd77e544"
       },
       {
-        "last_updated": "2026-12-11T12:16:49.200237+08:00",
+        "last_updated": "2026-12-17T14:18:29.499350+08:00",
         "name": "法規宣導_zh-tw.json",
-        "sha256": "b896ef0fb890eef5034922f64fc829851f9d7f8ebac43099d5a2abc3c71fb3fc",
-        "version": "b896ef0fb890eef5034922f64fc829851f9d7f8ebac43099d5a2abc3c71fb3fc"
+        "sha256": "139bdefa2035a6c87e0e007f02a13a909861173b07f8b796dcf824d3934c14e1",
+        "version": "139bdefa2035a6c87e0e007f02a13a909861173b07f8b796dcf824d3934c14e1"
       },
       {
         "last_updated": "2026-12-16T00:15:43.886650+08:00",
@@ -764,10 +764,10 @@
         "version": "1d247a95785987d34aab6c2c16460db00fe8cc869c34846f4be35f664ad1a261"
       },
       {
-        "last_updated": "2026-12-17T10:15:27.343066+08:00",
+        "last_updated": "2026-12-17T14:18:29.499350+08:00",
         "name": "工工榮譽榜_zh-tw.json",
-        "sha256": "b501b676bdf7b68933f8a3704e79d8fcc2e872bdb0409dbc9072b7ca35f0f507",
-        "version": "b501b676bdf7b68933f8a3704e79d8fcc2e872bdb0409dbc9072b7ca35f0f507"
+        "sha256": "692ade9a7fffbe5c503f59649ebdec8226bf8f4d64c62950f321bd496cbac131",
+        "version": "692ade9a7fffbe5c503f59649ebdec8226bf8f4d64c62950f321bd496cbac131"
       },
       {
         "last_updated": "2026-12-09T16:18:48.568239+08:00",
@@ -1158,10 +1158,10 @@
         "version": "0b3bd770e7db71a4ab4d5a8b9e00e4b379c93b77f4fe5af213e17f57cfeaf952"
       },
       {
-        "last_updated": "2026-12-07T18:12:35.571555+08:00",
+        "last_updated": "2026-12-17T14:18:29.499350+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "6566b9e29afb1f6b663f976c3c8fe690d64f22c0a085e7974b7e1de5fcb091f6",
-        "version": "6566b9e29afb1f6b663f976c3c8fe690d64f22c0a085e7974b7e1de5fcb091f6"
+        "sha256": "48b72107648a69472cc1b4952f0668911634d2aead610a0f8a2ef3197372d006",
+        "version": "48b72107648a69472cc1b4952f0668911634d2aead610a0f8a2ef3197372d006"
       },
       {
         "last_updated": "2026-12-02T16:20:32.323401+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T12:12:59.316511+08:00"
+  "last_updated": "2026-12-17T14:18:29.499350+08:00"
 }
