@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-17T06:10:00.766710+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "announcements.json",
-        "sha256": "c9213726c310e7b2dbc479aa6b394006754fae11f99d063fdcc4bdfc7c3bde69",
-        "version": "c9213726c310e7b2dbc479aa6b394006754fae11f99d063fdcc4bdfc7c3bde69"
+        "sha256": "90b0e0ac3e207d36664f394d568b83d7966aba0792e5dab068f72ead88beb55d",
+        "version": "90b0e0ac3e207d36664f394d568b83d7966aba0792e5dab068f72ead88beb55d"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-16T12:12:42.426099+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "dining.json",
-        "sha256": "ce6c5d2c07f0397c117f50f7e20bd2823b252348ca01335b369301daf65c18c0",
-        "version": "ce6c5d2c07f0397c117f50f7e20bd2823b252348ca01335b369301daf65c18c0"
+        "sha256": "6034c3f5e7fc646b2d83c9d6c536d0761160a007054cf799c9259fe9a41bdc57",
+        "version": "6034c3f5e7fc646b2d83c9d6c536d0761160a007054cf799c9259fe9a41bdc57"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -220,10 +220,10 @@
         "version": "44bd6fd5ff331550a30289d1c55b28ebd3d47a3678a8664747c719c3397c974d"
       },
       {
-        "last_updated": "2026-12-09T12:16:52.417664+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "徵才實習公告_zh-tw.json",
-        "sha256": "c326545642d3d085689b477625ea0a166bc6c09c20e86a616c22ff9c497f6507",
-        "version": "c326545642d3d085689b477625ea0a166bc6c09c20e86a616c22ff9c497f6507"
+        "sha256": "d600a0a555fb714c0cecd01f310a22e8004f865e250f675d8c2efcdcf6358872",
+        "version": "d600a0a555fb714c0cecd01f310a22e8004f865e250f675d8c2efcdcf6358872"
       },
       {
         "last_updated": "2026-12-11T10:19:59.738171+08:00",
@@ -454,10 +454,10 @@
         "version": "9e8418681a1cf329ef6b81e742718d9a705823e0b21fbd8f8975663b93278156"
       },
       {
-        "last_updated": "2026-12-15T16:19:12.652446+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "a0b2dc6786f0248a2ebd055ee168ccb65b6245f772381167f3fe735b54ee8e97",
-        "version": "a0b2dc6786f0248a2ebd055ee168ccb65b6245f772381167f3fe735b54ee8e97"
+        "sha256": "98c9134982a6b77ecacee7ee3d1b494d337000d78981d0c51d229a0b875c0185",
+        "version": "98c9134982a6b77ecacee7ee3d1b494d337000d78981d0c51d229a0b875c0185"
       }
     ],
     "announcements/學務處生活輔導組(水木生活中心2樓)": [
@@ -764,10 +764,10 @@
         "version": "1d247a95785987d34aab6c2c16460db00fe8cc869c34846f4be35f664ad1a261"
       },
       {
-        "last_updated": "2026-12-09T10:16:46.868355+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "工工榮譽榜_zh-tw.json",
-        "sha256": "b445e0762173434eb2797964c1591bcc13c6568699eb8e6c1c5951e995f82379",
-        "version": "b445e0762173434eb2797964c1591bcc13c6568699eb8e6c1c5951e995f82379"
+        "sha256": "b501b676bdf7b68933f8a3704e79d8fcc2e872bdb0409dbc9072b7ca35f0f507",
+        "version": "b501b676bdf7b68933f8a3704e79d8fcc2e872bdb0409dbc9072b7ca35f0f507"
       },
       {
         "last_updated": "2026-12-09T16:18:48.568239+08:00",
@@ -1274,10 +1274,10 @@
         "version": "f2a1a3724d832cb3b96430d7c8fa7e3ae551cda642b1b2b2f2cf30cd5579e934"
       },
       {
-        "last_updated": "2026-12-08T12:13:54.575086+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "3ea4107fbb3e7fe2516337f3a56512a0f24765a1997b7e42b51a4405b98d6b11",
-        "version": "3ea4107fbb3e7fe2516337f3a56512a0f24765a1997b7e42b51a4405b98d6b11"
+        "sha256": "6ab1c6cd6acdfdd54d507a99f059ac3a0566a0fc34e02a7b7cbf4458870eb147",
+        "version": "6ab1c6cd6acdfdd54d507a99f059ac3a0566a0fc34e02a7b7cbf4458870eb147"
       },
       {
         "last_updated": "2026-11-17T12:14:12.132623+08:00",
@@ -2188,10 +2188,10 @@
         "version": "0fecea9a86fa0756b9792a4a886e5d8ad26e0633152ee53e757368132d4b941f"
       },
       {
-        "last_updated": "2026-10-03T03:34:39.239957+08:00",
+        "last_updated": "2026-12-17T10:15:27.343066+08:00",
         "name": "最新消息NEWS_zh-tw.json",
-        "sha256": "40e440e019776a7cf37dabeedc4669bfd30dde4279a2373624851bd59e69b2aa",
-        "version": "40e440e019776a7cf37dabeedc4669bfd30dde4279a2373624851bd59e69b2aa"
+        "sha256": "d5868997af9e77357f6705e2909a7de5eb7217cddd77690706f7cac3a94af539",
+        "version": "d5868997af9e77357f6705e2909a7de5eb7217cddd77690706f7cac3a94af539"
       }
     ],
     "announcements/竹師教育學院運動科學系": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-17T06:10:00.766710+08:00"
+  "last_updated": "2026-12-17T10:15:27.343066+08:00"
 }
