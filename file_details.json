@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-18T12:12:46.622079+08:00",
+        "last_updated": "2026-12-18T14:17:51.754713+08:00",
         "name": "announcements.json",
-        "sha256": "fed452d1369c4ce8d981f8e3599b6f4542b98c6136aee14427038a9ea17a634a",
-        "version": "fed452d1369c4ce8d981f8e3599b6f4542b98c6136aee14427038a9ea17a634a"
+        "sha256": "60a323a8ba077959d96c555d9aceaadd8bcd3a828e532466c460abb8cb87a1df",
+        "version": "60a323a8ba077959d96c555d9aceaadd8bcd3a828e532466c460abb8cb87a1df"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -552,10 +552,10 @@
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
       {
-        "last_updated": "2026-12-18T10:14:39.204881+08:00",
+        "last_updated": "2026-12-18T14:17:51.754713+08:00",
         "name": "中心公告_zh-tw.json",
-        "sha256": "51adaf8fe0c21e5ba88c50d9607129ec92ccf1c8a3f1508a120acde159792ca8",
-        "version": "51adaf8fe0c21e5ba88c50d9607129ec92ccf1c8a3f1508a120acde159792ca8"
+        "sha256": "b71de214fb463decef47c75c4c5353820f81bb177f716e29cf6d3bc6fdd7dcfd",
+        "version": "b71de214fb463decef47c75c4c5353820f81bb177f716e29cf6d3bc6fdd7dcfd"
       },
       {
         "last_updated": "2026-12-09T18:14:35.292893+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-18T12:12:46.622079+08:00"
+  "last_updated": "2026-12-18T14:17:51.754713+08:00"
 }
