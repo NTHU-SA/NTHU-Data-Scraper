@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-16T14:17:49.953836+08:00",
+        "last_updated": "2026-12-19T00:12:13.657128+08:00",
         "name": "rss.json",
-        "sha256": "f14d0437a7bef3db0e9339791fda1ee0c7138e800c0465fda9b1e839e903e70b",
-        "version": "f14d0437a7bef3db0e9339791fda1ee0c7138e800c0465fda9b1e839e903e70b"
+        "sha256": "2b66aa1f031b97877d345ed4041ae39b8ea2af0b6cff3368a749e466df09134d",
+        "version": "2b66aa1f031b97877d345ed4041ae39b8ea2af0b6cff3368a749e466df09134d"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-18T18:10:54.577349+08:00"
+  "last_updated": "2026-12-19T00:12:13.657128+08:00"
 }
