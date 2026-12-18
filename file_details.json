@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-18T16:14:24.040872+08:00",
+        "last_updated": "2026-12-18T18:10:54.577349+08:00",
         "name": "announcements.json",
-        "sha256": "3a6287d57f62c68270be893bbfa0b92b3297d9f6fadf603bbbf978d0092f66ca",
-        "version": "3a6287d57f62c68270be893bbfa0b92b3297d9f6fadf603bbbf978d0092f66ca"
+        "sha256": "61b08c5624b1b45223207c6e19f49a4c1815ffa760717c9fdd2c0979dc1e1162",
+        "version": "61b08c5624b1b45223207c6e19f49a4c1815ffa760717c9fdd2c0979dc1e1162"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1026,10 +1026,10 @@
         "version": "060c540f75cbb681e125ebb0c357456c135eea0149dbf57d4e9184e9e99f6e84"
       },
       {
-        "last_updated": "2026-12-11T16:18:09.981233+08:00",
+        "last_updated": "2026-12-18T18:10:54.577349+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "164621f005630aa0996b771d1ecdd99855805f32a4df3387a1e4d7f970ed33fc",
-        "version": "164621f005630aa0996b771d1ecdd99855805f32a4df3387a1e4d7f970ed33fc"
+        "sha256": "5e8912bbe5eeaa346deba213ba131b089deae6f14ef14c31e7301315705720fb",
+        "version": "5e8912bbe5eeaa346deba213ba131b089deae6f14ef14c31e7301315705720fb"
       }
     ],
     "announcements/教務處藥品與醫材法規科學碩士在職學位學程": [
@@ -1928,10 +1928,10 @@
         "version": "35a760272aab62aecc333c2cc81ebc6161365782aeeb6fc52714c5302b17deb6"
       },
       {
-        "last_updated": "2026-10-03T03:34:39.239957+08:00",
+        "last_updated": "2026-12-18T18:10:54.577349+08:00",
         "name": "師生榮譽_zh-tw.json",
-        "sha256": "f272986418193877a843b416ab2addbfb17bdf12eb8491d09fc119dc5eada29a",
-        "version": "f272986418193877a843b416ab2addbfb17bdf12eb8491d09fc119dc5eada29a"
+        "sha256": "50baa5f703930674f010bf40292ac219ab580edfb70d05bf52027d1d23ae1658",
+        "version": "50baa5f703930674f010bf40292ac219ab580edfb70d05bf52027d1d23ae1658"
       },
       {
         "last_updated": "2026-11-17T10:17:24.079869+08:00",
@@ -1940,10 +1940,10 @@
         "version": "4a20897f6ccb15acf7a3100afbb1477f4f38549d8392f839981e08b552c99b88"
       },
       {
-        "last_updated": "2026-11-23T20:18:40.873907+08:00",
+        "last_updated": "2026-12-18T18:10:54.577349+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "0903e5afad17ef21ec7cb5114a9fcaa536a4c96c81dfb003788bc62a7a5abd7a",
-        "version": "0903e5afad17ef21ec7cb5114a9fcaa536a4c96c81dfb003788bc62a7a5abd7a"
+        "sha256": "b537a84d0fbb52c6ad681e93a3a22bb53101b1c42f761bf7bf9955c7810f1af5",
+        "version": "b537a84d0fbb52c6ad681e93a3a22bb53101b1c42f761bf7bf9955c7810f1af5"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-18T16:14:24.040872+08:00"
+  "last_updated": "2026-12-18T18:10:54.577349+08:00"
 }
