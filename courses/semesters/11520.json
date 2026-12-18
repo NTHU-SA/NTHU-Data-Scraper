@@ -30062,7 +30062,7 @@
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
-        "language_code": "zh",
+        "language_code": "en",
         "lecturers": [
             {
                 "name_zh": "黃賀寶",
@@ -32986,7 +32986,7 @@
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
-        "language_code": "en",
+        "language_code": "zh",
         "lecturers": [
             {
                 "name_zh": "陳新",
@@ -33943,7 +33943,7 @@
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
-        "language_code": "zh",
+        "language_code": "en",
         "lecturers": [
             {
                 "name_zh": "李依珊",
@@ -133307,12 +133307,12 @@
         ],
         "meetings": [
             {
-                "classroom": "DELTA台達B07",
-                "time": "T2T3T4",
+                "classroom": "DELTA台達B02",
+                "time": "W2W3W4",
                 "time_codes": [
-                    "T2",
-                    "T3",
-                    "T4"
+                    "W2",
+                    "W3",
+                    "W4"
                 ]
             }
         ],
