@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-19T08:26:10.376808+08:00",
+        "last_updated": "2026-12-19T16:12:48.279386+08:00",
         "name": "announcements.json",
-        "sha256": "90b7adca999cf152815c52cd2fc48287553c54c5cffd5636246704cd4a974aab",
-        "version": "90b7adca999cf152815c52cd2fc48287553c54c5cffd5636246704cd4a974aab"
+        "sha256": "55d3a4e5ffc065f2a0ae4fc836b42ea08a04d2a997cd77b4e9fa29a9bbc58e03",
+        "version": "55d3a4e5ffc065f2a0ae4fc836b42ea08a04d2a997cd77b4e9fa29a9bbc58e03"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -572,10 +572,10 @@
     ],
     "announcements/工學院": [
       {
-        "last_updated": "2026-12-16T12:12:42.426099+08:00",
+        "last_updated": "2026-12-19T16:12:48.279386+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "b9693d4e6398778cf41609f88d1a4bdc05b23f05d3fb33131eb3a6b681af5236",
-        "version": "b9693d4e6398778cf41609f88d1a4bdc05b23f05d3fb33131eb3a6b681af5236"
+        "sha256": "879f31a4d4afffe120055336b84ddc33e03a88145e0e23c20d1d3d7d87b24de2",
+        "version": "879f31a4d4afffe120055336b84ddc33e03a88145e0e23c20d1d3d7d87b24de2"
       },
       {
         "last_updated": "2026-12-02T00:17:57.279914+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T08:26:10.376808+08:00"
+  "last_updated": "2026-12-19T16:12:48.279386+08:00"
 }
