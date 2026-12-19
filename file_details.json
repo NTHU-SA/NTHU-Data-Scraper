@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-20T00:10:50.847910+08:00",
+        "last_updated": "2026-12-20T02:11:27.811146+08:00",
         "name": "announcements.json",
-        "sha256": "b765ddb417ad88ee0095d7da3b10ee6f5a8fead168f236df0c8e2d1597f8c601",
-        "version": "b765ddb417ad88ee0095d7da3b10ee6f5a8fead168f236df0c8e2d1597f8c601"
+        "sha256": "78de4df95c0eca26003bd0c70f6b2a68ebf5ecddaaf1dc4aa46379683afc5d51",
+        "version": "78de4df95c0eca26003bd0c70f6b2a68ebf5ecddaaf1dc4aa46379683afc5d51"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1332,10 +1332,10 @@
         "version": "e4669553c48fc7abf3c43e634288d24b6d0ffff2e5578f021f29a2b8d23d8aec"
       },
       {
-        "last_updated": "2026-12-18T16:14:24.040872+08:00",
+        "last_updated": "2026-12-20T02:11:27.811146+08:00",
         "name": "訊息公告_zh-tw.json",
-        "sha256": "c29e84a8494d11e5b5e31cf1d337ae7873556db98c03c551334dd2e83a740eea",
-        "version": "c29e84a8494d11e5b5e31cf1d337ae7873556db98c03c551334dd2e83a740eea"
+        "sha256": "8f1cbfbc8a0c7ab16dff0a1b90c609c9a50d42c9a8ccca7d702717a10171553e",
+        "version": "8f1cbfbc8a0c7ab16dff0a1b90c609c9a50d42c9a8ccca7d702717a10171553e"
       }
     ],
     "announcements/清華學院語文中心": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T00:10:50.847910+08:00"
+  "last_updated": "2026-12-20T02:11:27.811146+08:00"
 }
