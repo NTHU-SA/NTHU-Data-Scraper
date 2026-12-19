@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-19T16:12:48.279386+08:00",
+        "last_updated": "2026-12-20T00:10:50.847910+08:00",
         "name": "announcements.json",
-        "sha256": "55d3a4e5ffc065f2a0ae4fc836b42ea08a04d2a997cd77b4e9fa29a9bbc58e03",
-        "version": "55d3a4e5ffc065f2a0ae4fc836b42ea08a04d2a997cd77b4e9fa29a9bbc58e03"
+        "sha256": "b765ddb417ad88ee0095d7da3b10ee6f5a8fead168f236df0c8e2d1597f8c601",
+        "version": "b765ddb417ad88ee0095d7da3b10ee6f5a8fead168f236df0c8e2d1597f8c601"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -78,10 +78,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-12-16T18:11:42.943083+08:00",
+        "last_updated": "2026-12-20T00:10:50.847910+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "183ec3ea872019b034cca76f87553a2d5b620b790512bcdac9d786dccd77e544",
-        "version": "183ec3ea872019b034cca76f87553a2d5b620b790512bcdac9d786dccd77e544"
+        "sha256": "ad454679f9317df3dba8634ebd573b9ea9c93af86f2f374274f244b032805eb6",
+        "version": "ad454679f9317df3dba8634ebd573b9ea9c93af86f2f374274f244b032805eb6"
       },
       {
         "last_updated": "2026-12-17T14:18:29.499350+08:00",
@@ -2448,10 +2448,10 @@
         "version": "8ed9a3339b16eb8da759f85381f7277c2b40478692e2dc548e4a058afaaced5f"
       },
       {
-        "last_updated": "2026-11-23T12:16:14.616883+08:00",
+        "last_updated": "2026-12-20T00:10:50.847910+08:00",
         "name": "轉知公告_zh-tw.json",
-        "sha256": "789abd7d2f4b71f041261103f9126b88732d411eba695944f8fcae9806bc912f",
-        "version": "789abd7d2f4b71f041261103f9126b88732d411eba695944f8fcae9806bc912f"
+        "sha256": "43eca5f4eef73fb4dcec40cac5afec74a20e94f07499695301aea07f3b1ecebb",
+        "version": "43eca5f4eef73fb4dcec40cac5afec74a20e94f07499695301aea07f3b1ecebb"
       }
     ],
     "announcements/藝文總中心文物館": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T16:12:48.279386+08:00"
+  "last_updated": "2026-12-20T00:10:50.847910+08:00"
 }
