@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-18T18:10:54.577349+08:00",
+        "last_updated": "2026-12-19T08:26:10.376808+08:00",
         "name": "announcements.json",
-        "sha256": "61b08c5624b1b45223207c6e19f49a4c1815ffa760717c9fdd2c0979dc1e1162",
-        "version": "61b08c5624b1b45223207c6e19f49a4c1815ffa760717c9fdd2c0979dc1e1162"
+        "sha256": "90b7adca999cf152815c52cd2fc48287553c54c5cffd5636246704cd4a974aab",
+        "version": "90b7adca999cf152815c52cd2fc48287553c54c5cffd5636246704cd4a974aab"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2468,10 +2468,10 @@
         "version": "bd9ed3e715db0c1364a92ad9fbdb90e097c0de73bd3826ddc8e52a9e4b3d1310"
       },
       {
-        "last_updated": "2026-12-14T10:20:49.614068+08:00",
+        "last_updated": "2026-12-19T08:26:10.376808+08:00",
         "name": "最新訊息_zh-tw.json",
-        "sha256": "236bd2fd2b713db0746a717fa4773660ed9e1787c24fbd8b21c22508a3a130fb",
-        "version": "236bd2fd2b713db0746a717fa4773660ed9e1787c24fbd8b21c22508a3a130fb"
+        "sha256": "b38552c56f8eb616f215bdd4512698b79a12d717f3249300fa0a4a4530e49ac6",
+        "version": "b38552c56f8eb616f215bdd4512698b79a12d717f3249300fa0a4a4530e49ac6"
       }
     ],
     "announcements/計算機與通訊中心校務資訊組": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-19T06:09:00.533175+08:00"
+  "last_updated": "2026-12-19T08:26:10.376808+08:00"
 }
