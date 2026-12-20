@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-20T02:11:27.811146+08:00",
+        "last_updated": "2026-12-20T22:15:37.360309+08:00",
         "name": "announcements.json",
-        "sha256": "78de4df95c0eca26003bd0c70f6b2a68ebf5ecddaaf1dc4aa46379683afc5d51",
-        "version": "78de4df95c0eca26003bd0c70f6b2a68ebf5ecddaaf1dc4aa46379683afc5d51"
+        "sha256": "2a2e91ff3ad8c26d11f1627150ec4318688a35f61f4ff663d9b172d3a3d2c876",
+        "version": "2a2e91ff3ad8c26d11f1627150ec4318688a35f61f4ff663d9b172d3a3d2c876"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -258,10 +258,10 @@
         "version": "f75bfafb4a5faa85ee9b5b969c3dcae4de83eec2dc75210fe39e923cf0e555ba"
       },
       {
-        "last_updated": "2026-10-03T02:10:13.241185+08:00",
+        "last_updated": "2026-12-20T22:15:37.360309+08:00",
         "name": "NEWs_zh-tw.json",
-        "sha256": "0e0ae838fdfb5ccfb7e52023e582ce5f40145d72364df6085d7b3bcff8726bcc",
-        "version": "0e0ae838fdfb5ccfb7e52023e582ce5f40145d72364df6085d7b3bcff8726bcc"
+        "sha256": "c0eea7701ca545a2ff6779cd36b3e61a5f38572a800f534298860dbdf6aec345",
+        "version": "c0eea7701ca545a2ff6779cd36b3e61a5f38572a800f534298860dbdf6aec345"
       },
       {
         "last_updated": "2026-12-17T18:10:38.605344+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T02:11:27.811146+08:00"
+  "last_updated": "2026-12-20T22:15:37.360309+08:00"
 }
