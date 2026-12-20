@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-20T22:15:37.360309+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "announcements.json",
-        "sha256": "2a2e91ff3ad8c26d11f1627150ec4318688a35f61f4ff663d9b172d3a3d2c876",
-        "version": "2a2e91ff3ad8c26d11f1627150ec4318688a35f61f4ff663d9b172d3a3d2c876"
+        "sha256": "fdf7be659894f61c5b8f15e5762b0e5a61b7d3d805f66c42d8b73f54c0168c80",
+        "version": "fdf7be659894f61c5b8f15e5762b0e5a61b7d3d805f66c42d8b73f54c0168c80"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -78,10 +78,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-12-20T00:10:50.847910+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "ad454679f9317df3dba8634ebd573b9ea9c93af86f2f374274f244b032805eb6",
-        "version": "ad454679f9317df3dba8634ebd573b9ea9c93af86f2f374274f244b032805eb6"
+        "sha256": "11448b9baf0fdb599521549d273661d169f396339bdaaa46c295eb7ad142ddfb",
+        "version": "11448b9baf0fdb599521549d273661d169f396339bdaaa46c295eb7ad142ddfb"
       },
       {
         "last_updated": "2026-12-17T14:18:29.499350+08:00",
@@ -1398,10 +1398,10 @@
     ],
     "announcements/清華學院體育室": [
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "最新消息 NEWS_zh-tw.json",
-        "sha256": "195419a3c4cdc1463132f307091bd0bcc42f81873dbbc4bf3028367ee46b2df3",
-        "version": "195419a3c4cdc1463132f307091bd0bcc42f81873dbbc4bf3028367ee46b2df3"
+        "sha256": "7a5370e66b9e795b0540b77f81463523c34852cf1bc294082202b4671d6b94a4",
+        "version": "7a5370e66b9e795b0540b77f81463523c34852cf1bc294082202b4671d6b94a4"
       }
     ],
     "announcements/理學院物理學系": [
@@ -2036,10 +2036,10 @@
         "version": "1643d03f8967501186a1fcce75f1448b2280b416d7e15f9aef3a9d2ca7348a96"
       },
       {
-        "last_updated": "2026-12-17T20:13:59.275646+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "系務公告_zh-tw.json",
-        "sha256": "ee8f7fb4ffd03de785cb4b2d6ae7b4768e0b24e35c46086b527bf7f6f3968d7f",
-        "version": "ee8f7fb4ffd03de785cb4b2d6ae7b4768e0b24e35c46086b527bf7f6f3968d7f"
+        "sha256": "753be22023eddc6cc8aedaa65d8ca3d2cc6351fe3a598c270fda2bb2febf5b1a",
+        "version": "753be22023eddc6cc8aedaa65d8ca3d2cc6351fe3a598c270fda2bb2febf5b1a"
       },
       {
         "last_updated": "2026-11-27T12:14:26.693516+08:00",
@@ -2336,10 +2336,10 @@
     ],
     "announcements/總務處出納組": [
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "News_en.json",
-        "sha256": "327731c8428ac1ad143b2a5c235884316f874079e8c72f7dc8c2d13add3fa2ab",
-        "version": "327731c8428ac1ad143b2a5c235884316f874079e8c72f7dc8c2d13add3fa2ab"
+        "sha256": "6d6f75ac7ccde2184fbde61ebde29f54310f38f901f89027446b8606b75a8ac1",
+        "version": "6d6f75ac7ccde2184fbde61ebde29f54310f38f901f89027446b8606b75a8ac1"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -2348,10 +2348,10 @@
         "version": "fbf2c80f8e769c904bdac26071ef484a2c999a3d5230fa670771e3f89aff93a8"
       },
       {
-        "last_updated": "2026-11-25T16:16:56.049062+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "b7d681255820caa8f0b27eaebfe34cbd0aa846c1900e676327757577c0d57cbd",
-        "version": "b7d681255820caa8f0b27eaebfe34cbd0aa846c1900e676327757577c0d57cbd"
+        "sha256": "7d9dd9875db387690a2d90a263181c5a82b5690e60031b0cf0eef9ba156d47ba",
+        "version": "7d9dd9875db387690a2d90a263181c5a82b5690e60031b0cf0eef9ba156d47ba"
       }
     ],
     "announcements/總務處南大校區 總務行政組": [
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-19T00:12:13.657128+08:00",
+        "last_updated": "2026-12-21T00:16:45.962883+08:00",
         "name": "rss.json",
-        "sha256": "2b66aa1f031b97877d345ed4041ae39b8ea2af0b6cff3368a749e466df09134d",
-        "version": "2b66aa1f031b97877d345ed4041ae39b8ea2af0b6cff3368a749e466df09134d"
+        "sha256": "83c2926e0107d5121c6c94c0eb1a85aabfdf24958c6a3262d5152ae8eec61777",
+        "version": "83c2926e0107d5121c6c94c0eb1a85aabfdf24958c6a3262d5152ae8eec61777"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-20T22:15:37.360309+08:00"
+  "last_updated": "2026-12-21T00:16:45.962883+08:00"
 }
