@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-21T12:14:11.115891+08:00",
+        "last_updated": "2026-12-21T14:25:36.927702+08:00",
         "name": "announcements.json",
-        "sha256": "6e29d0ba641daf8f6a62eec2a6a27660a8679adced2d7726a24bf8e3f8e8c194",
-        "version": "6e29d0ba641daf8f6a62eec2a6a27660a8679adced2d7726a24bf8e3f8e8c194"
+        "sha256": "984e13573d075374e7c20b4c36c4818dbb105201d6a2b808cab099f222933d4e",
+        "version": "984e13573d075374e7c20b4c36c4818dbb105201d6a2b808cab099f222933d4e"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-21T12:14:11.115891+08:00",
+        "last_updated": "2026-12-21T14:25:36.927702+08:00",
         "name": "dining.json",
-        "sha256": "4e0de707529e4ec59fd2db4f505341f65f6abcb64741bf9e900ceb7ae167b57c",
-        "version": "4e0de707529e4ec59fd2db4f505341f65f6abcb64741bf9e900ceb7ae167b57c"
+        "sha256": "48414fdf47c217ddcfec7108694a669d81d7a30bcae95bd2c1a776f22f8a5e62",
+        "version": "48414fdf47c217ddcfec7108694a669d81d7a30bcae95bd2c1a776f22f8a5e62"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -1708,10 +1708,10 @@
         "version": "35e9c04917111bf304fdb27ebec416f620022932e985ca4e1bee34abdb2d94d5"
       },
       {
-        "last_updated": "2026-12-11T10:19:59.738171+08:00",
+        "last_updated": "2026-12-21T14:25:36.927702+08:00",
         "name": "通訊即時報導_zh-tw.json",
-        "sha256": "83c3d8643258866f4e50eb6e609045b6db3571905aef9e47670a6768b5f828eb",
-        "version": "83c3d8643258866f4e50eb6e609045b6db3571905aef9e47670a6768b5f828eb"
+        "sha256": "803481e16a13e74b0c3b9d83326109626c6f90b693e20dbd935d493bb8ed882b",
+        "version": "803481e16a13e74b0c3b9d83326109626c6f90b693e20dbd935d493bb8ed882b"
       }
     ],
     "announcements/研究發展處研究倫理辦公室": [
@@ -2288,10 +2288,10 @@
         "version": "de8d8b7243e33a1cf1185848c0f95a6f655f9a4ffb3eea8859637e03bcdbabfc"
       },
       {
-        "last_updated": "2026-12-10T10:20:46.052265+08:00",
+        "last_updated": "2026-12-21T14:25:36.927702+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "7cfc9b18179d5fad1fda86d91785bfe888bae41aa6d75c110d400bc7b3b29496",
-        "version": "7cfc9b18179d5fad1fda86d91785bfe888bae41aa6d75c110d400bc7b3b29496"
+        "sha256": "0b6d7405e398b9ea60c3178327bccbc4420d693a2d059e6bdb9dda35cef75b7a",
+        "version": "0b6d7405e398b9ea60c3178327bccbc4420d693a2d059e6bdb9dda35cef75b7a"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T12:14:11.115891+08:00"
+  "last_updated": "2026-12-21T14:25:36.927702+08:00"
 }
