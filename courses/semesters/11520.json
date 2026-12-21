@@ -27787,7 +27787,7 @@
         "id": "11520E   500100",
         "chinese_title": "書報討論",
         "english_title": "Seminar",
-        "note": "/Offered in English Int’l grads of CHE/PME/MSE/IEEM(M)/NEMS/BME/SPE only. Extra selection required.",
+        "note": "Int’l grads of CHE/PME/MSE/IEEM(M)/NEMS/BME/SPE only. Extra selection required.",
         "limit_note": "醫工所碩士班博士班,化工系碩士班博士班,工工系碩士班博士班,太空所碩士班博士班,材料系碩士班博士班,奈微所碩士班博士班,動機系碩士班博士班,外籍生優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
@@ -41616,7 +41616,7 @@
         ],
         "meetings": [
             {
-                "classroom": "ESS工科 503",
+                "classroom": "ESS工科 501",
                 "time": "T7T8T9",
                 "time_codes": [
                     "T7",
@@ -43296,7 +43296,7 @@
         ],
         "meetings": [
             {
-                "classroom": "ESS工科 501",
+                "classroom": "ESS工科 503",
                 "time": "T5T6T7",
                 "time_codes": [
                     "T5",
@@ -73673,7 +73673,7 @@
         "id": "11520ISS 200100",
         "chinese_title": "數位轉型與資料分析基礎(磨課師)",
         "english_title": "Fundamentals of Digital Transformation and Data Analytics",
-        "note": "Future Learn 線上自學；須於學期內取得平台完課證明(通過/不通過制)",
+        "note": "選課及修課注意事項請詳閱https://reurl.cc/5Vra96",
         "limit_note": "",
         "object": "",
         "ge_type": "",
@@ -73721,7 +73721,7 @@
         "id": "11520ISS 200200",
         "chinese_title": "商業分析資料科學：計算入門(磨課師)",
         "english_title": "Data Science for Business Analytics: Introduction to Computing",
-        "note": "Future Learn 線上自學；須於學期內取得平台完課證明(通過/不通過制)",
+        "note": "選課及修課注意事項請詳閱https://reurl.cc/5Vra96",
         "limit_note": "",
         "object": "",
         "ge_type": "",
@@ -84173,9 +84173,12 @@
         ],
         "meetings": [
             {
-                "classroom": "NANDA南6A103",
-                "time": null,
-                "time_codes": []
+                "classroom": "NANDA南6A202",
+                "time": "F3F4",
+                "time_codes": [
+                    "F3",
+                    "F4"
+                ]
             }
         ],
         "expertises": [
@@ -109933,12 +109936,7 @@
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
         "language_code": "en",
-        "lecturers": [
-            {
-                "name_zh": "王遠洋",
-                "name_en": "WANG, YUAN-YANG"
-            }
-        ],
+        "lecturers": [],
         "meetings": [
             {
                 "classroom": "GEN II綜二204",
@@ -154988,11 +154986,11 @@
         "meetings": [
             {
                 "classroom": "TSMC台積429",
-                "time": "R6R7R8",
+                "time": "R5R6R7",
                 "time_codes": [
+                    "R5",
                     "R6",
-                    "R7",
-                    "R8"
+                    "R7"
                 ]
             }
         ],
@@ -161135,7 +161133,7 @@
         "id": "11520TEE 302000",
         "chinese_title": "全球公民素養下的師資培育",
         "english_title": "Teacher Education under Global Citizenship",
-        "note": "密集授課。April 24–25 and May 1–2 , 1:00–5:00 p.m. daily. 非雙語教學次專長課程。授課教師聘任中",
+        "note": "修習小教115學年度起課程版本者適用,密集授課,時間詳課綱。非雙語教學次專長課程。授課教師聘任中",
         "limit_note": "限國小教育學程生",
         "object": "",
         "ge_type": "",
@@ -170665,6 +170663,10 @@
             {
                 "name_zh": "黃心苑",
                 "name_en": "HUANG, SHIN-YUAN"
+            },
+            {
+                "name_zh": "周穎政",
+                "name_en": "CHOU, YIING-JENQ"
             }
         ],
         "meetings": [
