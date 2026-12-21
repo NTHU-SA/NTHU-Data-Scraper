@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-21T20:16:01.652088+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "announcements.json",
-        "sha256": "c54bf523a665c528beb73114cdb67d693a4dbf169c0d28d3f18245b458ef5928",
-        "version": "c54bf523a665c528beb73114cdb67d693a4dbf169c0d28d3f18245b458ef5928"
+        "sha256": "e37d083842d0e4ab7340aa096283f60972d11950799ba57b6ded3ab6a6840cbd",
+        "version": "e37d083842d0e4ab7340aa096283f60972d11950799ba57b6ded3ab6a6840cbd"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -78,10 +78,10 @@
     ],
     "announcements/人事室": [
       {
-        "last_updated": "2026-12-21T00:16:45.962883+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "11448b9baf0fdb599521549d273661d169f396339bdaaa46c295eb7ad142ddfb",
-        "version": "11448b9baf0fdb599521549d273661d169f396339bdaaa46c295eb7ad142ddfb"
+        "sha256": "0c0da22db6d59049f138f1f81f34f4f6ec297cf957928088733a0c584261103a",
+        "version": "0c0da22db6d59049f138f1f81f34f4f6ec297cf957928088733a0c584261103a"
       },
       {
         "last_updated": "2026-12-21T20:16:01.652088+08:00",
@@ -96,10 +96,10 @@
         "version": "43fba44eeabde1bb35be6b1bf53c7851e27265170bc54f938fd0cf234b319251"
       },
       {
-        "last_updated": "2026-11-18T12:14:18.813846+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "重大消息_zh-tw.json",
-        "sha256": "19b3c8155d6bc1922ccb25d18f156663a2f35d41da63d9976c3b1d9e7533583f",
-        "version": "19b3c8155d6bc1922ccb25d18f156663a2f35d41da63d9976c3b1d9e7533583f"
+        "sha256": "ece6f5d36a2cf3792af1704ca616d4cbc240dcea2938a0875c2d4a26da817bee",
+        "version": "ece6f5d36a2cf3792af1704ca616d4cbc240dcea2938a0875c2d4a26da817bee"
       }
     ],
     "announcements/人文社會學院世界南島暨原住民族中心": [
@@ -1406,10 +1406,10 @@
     ],
     "announcements/理學院物理學系": [
       {
-        "last_updated": "2026-12-16T08:30:01.067574+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "All seminar_en.json",
-        "sha256": "19adfc1340fd02a525a2caf138013e7ef618984eac9ef70f79ed8fd3a006c8e3",
-        "version": "19adfc1340fd02a525a2caf138013e7ef618984eac9ef70f79ed8fd3a006c8e3"
+        "sha256": "0ebe118e5d8fb8ee6eeb7a7ebef41f63e5de48620a156b58e3d0cd98cd22d0aa",
+        "version": "0ebe118e5d8fb8ee6eeb7a7ebef41f63e5de48620a156b58e3d0cd98cd22d0aa"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -1430,10 +1430,10 @@
         "version": "b2543a915259995a541c62af7bee61163e05bd0baeb94edd1b8aabe23100c58a"
       },
       {
-        "last_updated": "2026-12-16T08:30:01.067574+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "所有演講_zh-tw.json",
-        "sha256": "0b22fce2d15b075f9bbb90c27626af692ce2d47747a584212429d28a62216132",
-        "version": "0b22fce2d15b075f9bbb90c27626af692ce2d47747a584212429d28a62216132"
+        "sha256": "36e5ddddf2ce4dd2ad9f37afb1258af14a17263ff1fa85aabdd465d3c8792605",
+        "version": "36e5ddddf2ce4dd2ad9f37afb1258af14a17263ff1fa85aabdd465d3c8792605"
       },
       {
         "last_updated": "2026-12-05T16:14:09.054341+08:00",
@@ -2018,10 +2018,10 @@
         "version": "a8a5e0db9201e41d5952a44f4399a9fcd3552fbf56747312cff8752df0ebe0f3"
       },
       {
-        "last_updated": "2026-12-14T00:13:30.390696+08:00",
+        "last_updated": "2026-12-22T00:11:58.284977+08:00",
         "name": "徵才訊息_zh-tw.json",
-        "sha256": "72730452eec19791fb2b588447b357e4c7178501df56cc4bd18dcaa150dc7312",
-        "version": "72730452eec19791fb2b588447b357e4c7178501df56cc4bd18dcaa150dc7312"
+        "sha256": "86c7ab9bbc1577d23b0d92877d50fb87874ed9088841fd2e5da0a9f9be06474c",
+        "version": "86c7ab9bbc1577d23b0d92877d50fb87874ed9088841fd2e5da0a9f9be06474c"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T20:16:01.652088+08:00"
+  "last_updated": "2026-12-22T00:11:58.284977+08:00"
 }
