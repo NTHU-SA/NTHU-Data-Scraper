@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-21T18:11:05.471497+08:00",
+        "last_updated": "2026-12-21T20:16:01.652088+08:00",
         "name": "announcements.json",
-        "sha256": "cae4c646daf0793e606b669e2ffb1d2c1711b68aaaa60562fcc89e590c6cebe9",
-        "version": "cae4c646daf0793e606b669e2ffb1d2c1711b68aaaa60562fcc89e590c6cebe9"
+        "sha256": "c54bf523a665c528beb73114cdb67d693a4dbf169c0d28d3f18245b458ef5928",
+        "version": "c54bf523a665c528beb73114cdb67d693a4dbf169c0d28d3f18245b458ef5928"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -84,10 +84,10 @@
         "version": "11448b9baf0fdb599521549d273661d169f396339bdaaa46c295eb7ad142ddfb"
       },
       {
-        "last_updated": "2026-12-17T14:18:29.499350+08:00",
+        "last_updated": "2026-12-21T20:16:01.652088+08:00",
         "name": "法規宣導_zh-tw.json",
-        "sha256": "139bdefa2035a6c87e0e007f02a13a909861173b07f8b796dcf824d3934c14e1",
-        "version": "139bdefa2035a6c87e0e007f02a13a909861173b07f8b796dcf824d3934c14e1"
+        "sha256": "850c0bceba1f82733fbd4949c4b74502d9b579a3cbdeb2a6a6706bfd402347c6",
+        "version": "850c0bceba1f82733fbd4949c4b74502d9b579a3cbdeb2a6a6706bfd402347c6"
       },
       {
         "last_updated": "2026-12-18T08:27:23.016661+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T18:11:05.471497+08:00"
+  "last_updated": "2026-12-21T20:16:01.652088+08:00"
 }
