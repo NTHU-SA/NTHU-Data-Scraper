@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-21T00:16:45.962883+08:00",
+        "last_updated": "2026-12-21T08:33:42.253561+08:00",
         "name": "announcements.json",
-        "sha256": "fdf7be659894f61c5b8f15e5762b0e5a61b7d3d805f66c42d8b73f54c0168c80",
-        "version": "fdf7be659894f61c5b8f15e5762b0e5a61b7d3d805f66c42d8b73f54c0168c80"
+        "sha256": "7b82fde76d98ac92c435f30efa4adf3494fd92a3ac186ea9e0ac62e5764c4b25",
+        "version": "7b82fde76d98ac92c435f30efa4adf3494fd92a3ac186ea9e0ac62e5764c4b25"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-18T12:12:46.622079+08:00",
+        "last_updated": "2026-12-21T08:33:42.253561+08:00",
         "name": "dining.json",
-        "sha256": "62816d77bab993ac535b6ebb6c1db27d648c31055eb1692056fcba14c03e158c",
-        "version": "62816d77bab993ac535b6ebb6c1db27d648c31055eb1692056fcba14c03e158c"
+        "sha256": "dcfe00cf979f14ad722354fd0dde81d33aeccd56b865f119adb5c97d34fc2573",
+        "version": "dcfe00cf979f14ad722354fd0dde81d33aeccd56b865f119adb5c97d34fc2573"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -1340,10 +1340,10 @@
     ],
     "announcements/清華學院語文中心": [
       {
-        "last_updated": "2026-12-18T12:12:46.622079+08:00",
+        "last_updated": "2026-12-21T08:33:42.253561+08:00",
         "name": "中心最新消息_zh-tw.json",
-        "sha256": "8f031e6a1417402bbbe1ece9cd20a40cec9d0165e31f16662099544e15279097",
-        "version": "8f031e6a1417402bbbe1ece9cd20a40cec9d0165e31f16662099544e15279097"
+        "sha256": "41d71b15f04c6499e40ae6ec18d2e35aac07c329ae46f78a0c5f469bc81a766d",
+        "version": "41d71b15f04c6499e40ae6ec18d2e35aac07c329ae46f78a0c5f469bc81a766d"
       },
       {
         "last_updated": "2026-12-14T20:21:06.314742+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T00:16:45.962883+08:00"
+  "last_updated": "2026-12-21T08:33:42.253561+08:00"
 }
