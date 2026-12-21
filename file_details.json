@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-21T14:25:36.927702+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "announcements.json",
-        "sha256": "984e13573d075374e7c20b4c36c4818dbb105201d6a2b808cab099f222933d4e",
-        "version": "984e13573d075374e7c20b4c36c4818dbb105201d6a2b808cab099f222933d4e"
+        "sha256": "c7dea5626a5e951c9ece7e40d68b0dbbb37c3e030452309c5fcd96f52b777dd7",
+        "version": "c7dea5626a5e951c9ece7e40d68b0dbbb37c3e030452309c5fcd96f52b777dd7"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-21T14:25:36.927702+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "dining.json",
-        "sha256": "48414fdf47c217ddcfec7108694a669d81d7a30bcae95bd2c1a776f22f8a5e62",
-        "version": "48414fdf47c217ddcfec7108694a669d81d7a30bcae95bd2c1a776f22f8a5e62"
+        "sha256": "9a1cf1283d7c1e8391fd5672083d087cc1d96e558d975311ece153ef4b759c2b",
+        "version": "9a1cf1283d7c1e8391fd5672083d087cc1d96e558d975311ece153ef4b759c2b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -348,16 +348,16 @@
     ],
     "announcements/國際產學營運總中心NVIDIA-國立清華大學聯合創新中心": [
       {
-        "last_updated": "2026-10-03T02:10:13.241185+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "News_en.json",
-        "sha256": "3a879c376da446df39b6d4302c1a0bc7f16c7f40c94e0122e3c0bd8f82da583a",
-        "version": "3a879c376da446df39b6d4302c1a0bc7f16c7f40c94e0122e3c0bd8f82da583a"
+        "sha256": "2d3b0cacd4f454f8f2890152a4546ab5ac70da6d4be08bca73216dcca4ebdb59",
+        "version": "2d3b0cacd4f454f8f2890152a4546ab5ac70da6d4be08bca73216dcca4ebdb59"
       },
       {
-        "last_updated": "2026-09-29T10:24:37.263286+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "8d9e72bcad37feda1ffd3e44818efa947c6edb595cbc09eabd2d390ddad42032",
-        "version": "8d9e72bcad37feda1ffd3e44818efa947c6edb595cbc09eabd2d390ddad42032"
+        "sha256": "b44142451924d45848b7544019dcdfcd707751d8b62eef576908585396f4bf37",
+        "version": "b44142451924d45848b7544019dcdfcd707751d8b62eef576908585396f4bf37"
       }
     ],
     "announcements/國際產學營運總中心台積電-國立清華大學聯合研發中心": [
@@ -1186,22 +1186,22 @@
     ],
     "announcements/清華公佈欄": [
       {
-        "last_updated": "2026-10-03T02:10:13.241185+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "Announcements_en.json",
-        "sha256": "591d8924619f1558009ac2aa8860975b55538def159cd4ed7552b83286d0a298",
-        "version": "591d8924619f1558009ac2aa8860975b55538def159cd4ed7552b83286d0a298"
+        "sha256": "6802bb7a7c797cf67bad49df4fe14b2ad8564375d8ade8e5b699f9224e044e22",
+        "version": "6802bb7a7c797cf67bad49df4fe14b2ad8564375d8ade8e5b699f9224e044e22"
       },
       {
-        "last_updated": "2026-10-03T02:10:13.241185+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "Events_en.json",
-        "sha256": "d88910d7dcf6aa1af4333c51b99fe6062a66e5a6f6d6fc37656d57a962d16875",
-        "version": "d88910d7dcf6aa1af4333c51b99fe6062a66e5a6f6d6fc37656d57a962d16875"
+        "sha256": "e06ba6cdeaf633f2847cc44a42f08d550b02cbbb2ba78e21e5079b8c4fd66530",
+        "version": "e06ba6cdeaf633f2847cc44a42f08d550b02cbbb2ba78e21e5079b8c4fd66530"
       },
       {
-        "last_updated": "2026-12-18T12:12:46.622079+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "其他公告_zh-tw.json",
-        "sha256": "4c554c3c8f4657b7676ee4d4f9798911694434f38e9c870c5a1d1cc8c5f5b68d",
-        "version": "4c554c3c8f4657b7676ee4d4f9798911694434f38e9c870c5a1d1cc8c5f5b68d"
+        "sha256": "9240fe12f1c0ae8913ce27cb2887e51483009220d9c0479d010377098a832791",
+        "version": "9240fe12f1c0ae8913ce27cb2887e51483009220d9c0479d010377098a832791"
       },
       {
         "last_updated": "2026-12-18T12:12:46.622079+08:00",
@@ -1210,10 +1210,10 @@
         "version": "3573389ab6cc64e669f511774e43b5ef7cc43d613bc592fd2308a135dd79a447"
       },
       {
-        "last_updated": "2026-12-16T10:14:31.950294+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "513341ec67be4c674b3090572869de65d5f7d9ed27d894c25fba267e0dbe8012",
-        "version": "513341ec67be4c674b3090572869de65d5f7d9ed27d894c25fba267e0dbe8012"
+        "sha256": "7b864b4ad23e80dbefaea74300e28019063153b1aa94c0beef7a2ba48d317b32",
+        "version": "7b864b4ad23e80dbefaea74300e28019063153b1aa94c0beef7a2ba48d317b32"
       },
       {
         "last_updated": "2026-11-25T08:31:03.956536+08:00",
@@ -1222,10 +1222,10 @@
         "version": "de40bac90dbd59399728e77df23b81b59f4b6a91bd48e53c88c5a2af8def395b"
       },
       {
-        "last_updated": "2026-12-21T10:16:02.922419+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "fe4248ff912ac46e7da89fd7562358e2415fd05240c4d31554ccdf64eb71b279",
-        "version": "fe4248ff912ac46e7da89fd7562358e2415fd05240c4d31554ccdf64eb71b279"
+        "sha256": "d78358244d5109d864270d0bc8022dc061fbff8f7e880f59f67f56f34c6cdd77",
+        "version": "d78358244d5109d864270d0bc8022dc061fbff8f7e880f59f67f56f34c6cdd77"
       },
       {
         "last_updated": "2026-12-18T16:14:24.040872+08:00",
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-21T00:16:45.962883+08:00",
+        "last_updated": "2026-12-21T16:17:10.384105+08:00",
         "name": "rss.json",
-        "sha256": "83c2926e0107d5121c6c94c0eb1a85aabfdf24958c6a3262d5152ae8eec61777",
-        "version": "83c2926e0107d5121c6c94c0eb1a85aabfdf24958c6a3262d5152ae8eec61777"
+        "sha256": "432008e7ba7f661dbb987c2352c9236d61b859cd92f2d92623c63957a39378d1",
+        "version": "432008e7ba7f661dbb987c2352c9236d61b859cd92f2d92623c63957a39378d1"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-21T14:25:36.927702+08:00"
+  "last_updated": "2026-12-21T16:17:10.384105+08:00"
 }
