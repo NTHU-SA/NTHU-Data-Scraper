@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-22T20:14:51.080544+08:00",
+        "last_updated": "2026-12-23T00:12:10.626080+08:00",
         "name": "announcements.json",
-        "sha256": "93f63fd9be58569d187312ea2ce665d21eee5c94486a9b7b2a5d6efb12f3564d",
-        "version": "93f63fd9be58569d187312ea2ce665d21eee5c94486a9b7b2a5d6efb12f3564d"
+        "sha256": "43470b50c0a8c6b1447bc5cdbdaf3cb90a1aa2eb6f7102d35d195596c3c8b53f",
+        "version": "43470b50c0a8c6b1447bc5cdbdaf3cb90a1aa2eb6f7102d35d195596c3c8b53f"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -232,10 +232,10 @@
         "version": "8f4b80431d99fb4eb9bc46da0ca393ac216b17e173ac52adf641ed481c94ec4a"
       },
       {
-        "last_updated": "2026-12-21T18:11:05.471497+08:00",
+        "last_updated": "2026-12-23T00:12:10.626080+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "85fc133354535ee6a2b02fb73df4cde4e6780b5503440053f4e2c78646577cd3",
-        "version": "85fc133354535ee6a2b02fb73df4cde4e6780b5503440053f4e2c78646577cd3"
+        "sha256": "c32996394d15605bfa8f40c34e60e3f25e16229b5dcf0f965a1832efc418d120",
+        "version": "c32996394d15605bfa8f40c34e60e3f25e16229b5dcf0f965a1832efc418d120"
       },
       {
         "last_updated": "2026-11-09T16:56:48.679686+08:00",
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-21T16:17:10.384105+08:00",
+        "last_updated": "2026-12-23T00:12:10.626080+08:00",
         "name": "rss.json",
-        "sha256": "432008e7ba7f661dbb987c2352c9236d61b859cd92f2d92623c63957a39378d1",
-        "version": "432008e7ba7f661dbb987c2352c9236d61b859cd92f2d92623c63957a39378d1"
+        "sha256": "e4ccc62c7de7e11d106301324c55b4e8f9b5a62572e717025e1fa16e7463d8ba",
+        "version": "e4ccc62c7de7e11d106301324c55b4e8f9b5a62572e717025e1fa16e7463d8ba"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-22T20:14:51.080544+08:00"
+  "last_updated": "2026-12-23T00:12:10.626080+08:00"
 }
