@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-22T16:14:40.669691+08:00",
+        "last_updated": "2026-12-22T18:11:28.547068+08:00",
         "name": "announcements.json",
-        "sha256": "76d21bfaf5b594e2648019830fad31da5a469b08c519f2cb977babf8379226e8",
-        "version": "76d21bfaf5b594e2648019830fad31da5a469b08c519f2cb977babf8379226e8"
+        "sha256": "b070d311a09a771b925dee4f546f6ab6c25c6e4f3a7cc2bca5f238778f8b4e50",
+        "version": "b070d311a09a771b925dee4f546f6ab6c25c6e4f3a7cc2bca5f238778f8b4e50"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2140,10 +2140,10 @@
         "version": "e7514532ac08fc3efed2444312ef4979b085fc1c2832880482a861abb0a9cea8"
       },
       {
-        "last_updated": "2026-12-16T14:17:49.953836+08:00",
+        "last_updated": "2026-12-22T18:11:28.547068+08:00",
         "name": "本班公告_zh-tw.json",
-        "sha256": "c194bec9a5f3dcfde242e33204cdded4d28ad79cd89032230d10c3878b26c06e",
-        "version": "c194bec9a5f3dcfde242e33204cdded4d28ad79cd89032230d10c3878b26c06e"
+        "sha256": "4db237362751e47da3da673473c9c17427fe08c4922850b3877c9b7ffa9b05ab",
+        "version": "4db237362751e47da3da673473c9c17427fe08c4922850b3877c9b7ffa9b05ab"
       }
     ],
     "announcements/竹師教育學院臺灣語言研究與教學研究所": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-22T16:14:40.669691+08:00"
+  "last_updated": "2026-12-22T18:11:28.547068+08:00"
 }
