@@ -362,7 +362,7 @@
     "id": "11520AES 530100",
     "chinese_title": "空氣品質量測",
     "english_title": "Air quality characterization",
-    "note": "聘任中(林采吟助理教授)",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -387,8 +387,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林采吟",
+        "name_en": "LIN, TSAI-YIN"
       }
     ],
     "meetings": [
@@ -15215,7 +15215,7 @@
     "id": "11520CL  252300",
     "chinese_title": "進階寫作：劇本創作",
     "english_title": "Advanced Writing: Play Writing",
-    "note": "自由選修課程。 教師：許正平",
+    "note": "自由選修課程",
     "limit_note": "中文系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -15240,8 +15240,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "許正平",
+        "name_en": "HSU, CHENG-PING"
       }
     ],
     "meetings": [
@@ -15953,7 +15953,7 @@
     "id": "11520CL  430700",
     "chinese_title": "易經",
     "english_title": "I-Ching",
-    "note": "專書。學術思想類選修課程。教師：黃忠天",
+    "note": "專書。學術思想類選修課程",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -15978,8 +15978,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃忠天",
+        "name_en": "HUANG, CHUNG-TIEN"
       }
     ],
     "meetings": [
@@ -16226,7 +16226,7 @@
     "id": "11520CL  504100",
     "chinese_title": "對外華語教學實作",
     "english_title": "Practical Teaching of Mandarin as a Foreign Language",
-    "note": "密集課程，上課時間請見課程大綱。碩士班華語文教學組選修課程。教師：梁新欣",
+    "note": "密集課程，上課時間請見課程大綱。碩士班華語文教學組選修課程。",
     "limit_note": "限中文系,華語文碩士學位學程",
     "object": "",
     "ge_type": "",
@@ -16251,8 +16251,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "梁新欣",
+        "name_en": "LIANG, HSIN-HSIN"
       }
     ],
     "meetings": [
@@ -23959,7 +23959,7 @@
     "id": "11520CS  560400",
     "chinese_title": "人工智慧與藝術導論",
     "english_title": "Introduction to Artificial Intelligence and Arts",
-    "note": "教師：吳中浩",
+    "note": "",
     "limit_note": "限碩士班博士班",
     "object": "",
     "ge_type": "",
@@ -23984,8 +23984,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "吳中浩",
+        "name_en": "WU, CHUNG-HAO"
       }
     ],
     "meetings": [
@@ -26371,7 +26371,7 @@
     "id": "11520CTM 500100",
     "chinese_title": "半導體企業經營與全球競爭",
     "english_title": "Semiconductor Business and Global Competition",
-    "note": "限大三、四與碩士生經「申請通過後加簽選修」，詳課綱內申請連結。不接受期中停修。另1位合授教師:王仲文",
+    "note": "限大三、四與碩士生經「申請通過後加簽選修」，詳課綱內申請連結。不接受期中停修。",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -26400,16 +26400,16 @@
         "name_en": "WONG CHAN YUAN"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
-      },
-      {
         "name_zh": "王俊程",
         "name_en": "WANG, JYUN-CHENG"
       },
       {
         "name_zh": "彭心儀",
         "name_en": "PENG, SHIN-YI"
+      },
+      {
+        "name_zh": "王仲文",
+        "name_en": "WANG, CHUNG WEN"
       }
     ],
     "meetings": [
@@ -27049,7 +27049,7 @@
     "id": "11520DMS 370400",
     "chinese_title": "醫學統計與流行病學",
     "english_title": "Medical Statistics and Epidemiology",
-    "note": "教師:蔡慧如",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -27074,8 +27074,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡慧如",
+        "name_en": "TSAI, HUI-JU"
       }
     ],
     "meetings": [
@@ -27247,7 +27247,7 @@
     "id": "11520DMS 374400",
     "chinese_title": "基因體資料科學",
     "english_title": "Genomic Data Science",
-    "note": "密集授課(隔週上課,每次2小時),詳課綱,教師:蘇明威,林建維",
+    "note": "密集授課(隔週上課,每次2小時),詳課綱",
     "limit_note": "醫科系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -27272,8 +27272,12 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蘇明威",
+        "name_en": "SU, MING-WEI"
+      },
+      {
+        "name_zh": "林建維",
+        "name_en": "LIN, CHIEN-WEI"
       }
     ],
     "meetings": [
@@ -27738,7 +27742,7 @@
     "id": "11520E   400400",
     "chinese_title": "專業實踐倫理",
     "english_title": "Professional Practice Ethics",
-    "note": "授課教師聘任中(蔡宗國老師)",
+    "note": "",
     "limit_note": "工學院優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -27763,8 +27767,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡宗國",
+        "name_en": "TSAI, CHON-KWO"
       }
     ],
     "meetings": [
@@ -29030,7 +29034,7 @@
     "id": "11520ECON127300",
     "chinese_title": "企業概論",
     "english_title": "Introduction to Business",
-    "note": "授課老師為梁淑芸老師",
+    "note": "",
     "limit_note": "經濟系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -29055,8 +29059,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "梁淑芸",
+        "name_en": "LIANG, SHU-YUN"
       }
     ],
     "meetings": [
@@ -33249,7 +33253,7 @@
     "id": "11520EE  231002",
     "chinese_title": "計算機程式設計",
     "english_title": "Introduction to Programming",
-    "note": "本學期增開班次，非常態開設。每週上課4小時。兼任教師張欽智老師授課。",
+    "note": "本學期增開班次，非常態開設。每週上課4小時。",
     "limit_note": "電機系大學部,電資院學士班大學部優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -33274,8 +33278,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "張欽智",
+        "name_en": "CHANG, CHIN-CHIH"
       }
     ],
     "meetings": [
@@ -33567,7 +33571,7 @@
     "id": "11520EE  270000",
     "chinese_title": "生成式人工智慧實務應用",
     "english_title": "Generative AI in the Real World",
-    "note": "非常態開設課程，大二選修，8週密集課程，使用Python授課，兼任教師陳佩君老師授課。",
+    "note": "非常態開設課程，大二選修，8週密集課程，使用Python授課",
     "limit_note": "限電資院,大學部",
     "object": "",
     "ge_type": "",
@@ -33592,8 +33596,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳佩君",
+        "name_en": "CHEN, TRISTA PEI-CHUN"
       }
     ],
     "meetings": [
@@ -35804,7 +35808,7 @@
     "id": "11520EE  525500",
     "chinese_title": "晶片安全設計",
     "english_title": "Design of Chip Security",
-    "note": "兼任教師吳孟益老師授課",
+    "note": "",
     "limit_note": "電機系碩士班博士班,電子所碩士班博士班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -35829,8 +35833,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "吳孟益",
+        "name_en": "WU, MENG-YI"
       }
     ],
     "meetings": [
@@ -38806,7 +38810,7 @@
     "id": "11520EMBA510500",
     "chinese_title": "策略性人力資源管理",
     "english_title": "Strategic Human Resource Management",
-    "note": "密集授課，本課程請假流程請依在職專班請假單辦理。授課老師X04039許朱勝",
+    "note": "密集授課，本課程請假流程請依在職專班請假單辦理。",
     "limit_note": "限EMBA專班專班2年級3年級4年級",
     "object": "",
     "ge_type": "",
@@ -38831,8 +38835,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "許朱勝",
+        "name_en": "HSU, CHU-SHENG"
       },
       {
         "name_zh": "劉玉雯",
@@ -39036,7 +39040,7 @@
     "id": "11520EMBA511700",
     "chinese_title": "企業經營與智財實務",
     "english_title": "Business management and intellectual property practice",
-    "note": "密集授課，本課程請假流程請依在職專班請假單辦理。授課老師X04837邱銘乾",
+    "note": "密集授課，本課程請假流程請依在職專班請假單辦理。",
     "limit_note": "限EMBA專班,EMBA雙聯,健康經管專班,MBA專班,財金專班,公共政策與管理碩士專班",
     "object": "",
     "ge_type": "",
@@ -39061,8 +39065,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "邱銘乾",
+        "name_en": "CHIU, MING-CHIEN"
       }
     ],
     "meetings": [
@@ -43144,7 +43148,7 @@
     "id": "11520ESS 512500",
     "chinese_title": "反應器物理特論",
     "english_title": "Special Topics on Reactor Physics",
-    "note": "任課教師：林宗逸",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -43169,8 +43173,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林宗逸",
+        "name_en": "LIN, TZUNG-YI"
       }
     ],
     "meetings": [
@@ -43181,6 +43185,65 @@
           "R5",
           "R6",
           "R7"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [
+      {
+        "target": "工科系115D",
+        "requirement": "選修"
+      },
+      {
+        "target": "工科系115M",
+        "requirement": "選修"
+      }
+    ],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520ESS 521000",
+    "chinese_title": "先進積體電路元件及技術",
+    "english_title": "Advanced Integrated Circuit Devices and Technologies",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "ESS",
+    "course_number": "521000",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": 30,
+    "capacity_unlimited": false,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "吳永俊",
+        "name_en": "WU, YUNG-CHUN"
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "ESS工科 504",
+        "time": "F5F6F7",
+        "time_codes": [
+          "F5",
+          "F6",
+          "F7"
         ]
       }
     ],
@@ -43265,7 +43328,7 @@
     "id": "11520ESS 537500",
     "chinese_title": "先進半導體特論",
     "english_title": "Special Topics in Advanced Semiconductor",
-    "note": "授課教師：段孝勤 / 台積電學程,詳細內容詳課綱",
+    "note": "台積電學程,詳細內容詳課綱",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -43290,8 +43353,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "段孝勤",
+        "name_en": "TUAN, HSIAO-CHIN"
       }
     ],
     "meetings": [
@@ -53295,7 +53358,7 @@
     "id": "11520GE  138300",
     "chinese_title": "歐洲聯盟概論",
     "english_title": "Introduction to the European Union",
-    "note": "授課教師：鍾志明老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -53320,8 +53383,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍾志明",
+        "name_en": "CHUNG, CHIH-MING"
       }
     ],
     "meetings": [
@@ -53494,7 +53557,7 @@
     "id": "11520GE  140100",
     "chinese_title": "台灣水生與濕地植物之探索實踐與應用",
     "english_title": "Exploration and practice for aquatic and wetland plants in Taiwan",
-    "note": "授課教師：李翠玲老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -53519,8 +53582,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李翠玲",
+        "name_en": "LEE, TSUEY-LING"
       }
     ],
     "meetings": [
@@ -53641,7 +53704,7 @@
     "id": "11520GE  143500",
     "chinese_title": "新媒體企劃與素養",
     "english_title": "New Media Planning & Literacy",
-    "note": "授課教師：黃聿清老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -53666,8 +53729,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃聿清",
+        "name_en": "HUANG, YU-CHING"
       }
     ],
     "meetings": [
@@ -54233,7 +54296,7 @@
     "id": "11520GE  153600",
     "chinese_title": "人工智慧在音樂上的應用",
     "english_title": "Applications on Music AI",
-    "note": "請學生自備平板或攜帶式電腦及耳機以順應課堂操作, 授課教師：林怡君老師",
+    "note": "請學生自備平板或攜帶式電腦及耳機以順應課堂操作",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -54258,8 +54321,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林怡君",
+        "name_en": "LIN, I-CHUN"
       }
     ],
     "meetings": [
@@ -54739,7 +54802,7 @@
     "id": "11520GE  162600",
     "chinese_title": "互動微電子創意應用",
     "english_title": "Creative Applications of Interactive Microelectronic Technology",
-    "note": "授課教師：劉士達老師",
+    "note": "",
     "limit_note": "排除藝術學院學士班",
     "object": "",
     "ge_type": "*1",
@@ -54764,8 +54827,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉士達",
+        "name_en": "LIU, SHIH-TA"
       }
     ],
     "meetings": [
@@ -54893,7 +54956,7 @@
     "id": "11520GE  166200",
     "chinese_title": "穿戴裝置創意應用",
     "english_title": "Creative Application of Wearable Devices",
-    "note": "授課教師：劉士達老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -54918,8 +54981,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉士達",
+        "name_en": "LIU, SHIH-TA"
       }
     ],
     "meetings": [
@@ -56296,7 +56359,7 @@
     "id": "11520GE  199600",
     "chinese_title": "音樂創作",
     "english_title": "Write Some Notes for Music",
-    "note": "授課教師：林怡君老師",
+    "note": "",
     "limit_note": "排除音樂系",
     "object": "",
     "ge_type": "*1",
@@ -56321,8 +56384,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林怡君",
+        "name_en": "LIN, I-CHUN"
       }
     ],
     "meetings": [
@@ -56598,7 +56661,7 @@
     "id": "11520GEC 111300",
     "chinese_title": "思想經典：《周易》選讀",
     "english_title": "Selected Readings of Changes",
-    "note": "授課教師：黃忠天老師",
+    "note": "",
     "limit_note": "排除中文系",
     "object": "",
     "ge_type": "*1",
@@ -56623,8 +56686,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃忠天",
+        "name_en": "HUANG, CHUNG-TIEN"
       }
     ],
     "meetings": [
@@ -57609,7 +57672,7 @@
     "id": "11520GEC 131200",
     "chinese_title": "藝術經典：科技藝術賞析",
     "english_title": "Art Classics: Appreciation and Analysis of Technology Art",
-    "note": "授課教師：許素朱老師，不接受停修",
+    "note": "不接受停修",
     "limit_note": "",
     "object": "",
     "ge_type": "*1",
@@ -57634,8 +57697,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "許素朱",
+        "name_en": "HSU, SU-CHU"
       }
     ],
     "meetings": [
@@ -59465,8 +59528,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡佩含",
+        "name_en": "TSAI, PEI-HAN"
       }
     ],
     "meetings": [
@@ -64474,7 +64537,7 @@
     "id": "11520IBP 102100",
     "chinese_title": "身體跨域展演",
     "english_title": "Body, Performance and Performing Art",
-    "note": "授課教師: 李明潔",
+    "note": "",
     "limit_note": "限國際學士班",
     "object": "",
     "ge_type": "",
@@ -64499,8 +64562,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李明潔",
+        "name_en": "LEE, MING-CHIEH"
       }
     ],
     "meetings": [
@@ -67534,7 +67597,7 @@
     "id": "11520IEEM536000",
     "chinese_title": "半導體智慧製造",
     "english_title": "Semiconductor Intelligent Manufacturing",
-    "note": "教師:林建憲",
+    "note": "",
     "limit_note": "限工工系碩士班博士班",
     "object": "",
     "ge_type": "",
@@ -67559,8 +67622,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林建憲",
+        "name_en": "LIN, JIAN-SHIAN"
       }
     ],
     "meetings": [
@@ -67729,7 +67792,7 @@
     "id": "11520IEEM536800",
     "chinese_title": "半導體生產管理",
     "english_title": "Semiconductor Production Management",
-    "note": "教師:吳國俊",
+    "note": "",
     "limit_note": "工工系碩士班博士班專班,工工在職班碩士班博士班專班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -67754,8 +67817,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "吳國俊",
+        "name_en": "WU, KUO-CHUN"
       }
     ],
     "meetings": [
@@ -67794,7 +67857,7 @@
     "id": "11520IEEM537000",
     "chinese_title": "半導體製造關鍵技術原理與產業應用",
     "english_title": "Fundamentals and Industry Applications of Semiconductor Manufacturing Technologies",
-    "note": "此為密集授課課程，按課程大綱說明之日期上課。教師:郭偉毅",
+    "note": "此為密集授課課程，按課程大綱說明之日期上課",
     "limit_note": "工學院,碩士班博士班專班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -67819,8 +67882,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "郭偉毅",
+        "name_en": "KUO, WEI-YI"
       }
     ],
     "meetings": [
@@ -68048,7 +68111,7 @@
     "id": "11520IEEM552200",
     "chinese_title": "系統工程與管理",
     "english_title": "Systems Engineering and Management",
-    "note": "教師:杲中興",
+    "note": "",
     "limit_note": "工工系碩士班博士班專班,工工在職班碩士班博士班專班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -68073,8 +68136,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "杲中興",
+        "name_en": "GAO CHUNG HSING"
       }
     ],
     "meetings": [
@@ -68869,7 +68932,7 @@
     "id": "11520IIS 501200",
     "chinese_title": "系統設計軟體韌性",
     "english_title": "Software Design for Resilient Computer Systems",
-    "note": "授課教師：陳殿河",
+    "note": "",
     "limit_note": "電資院優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -68894,8 +68957,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳殿河",
+        "name_en": "TIEN-HE CHEN"
       }
     ],
     "meetings": [
@@ -69034,7 +69097,7 @@
     "id": "11520IMBA400700",
     "chinese_title": "金融市場工具的實際運用",
     "english_title": "How to Monetize Capital Market Instruments",
-    "note": "陳柏全老師/ Prior Corporate Finance and Investments are suggested.",
+    "note": "Prior Corporate Finance and Investments are suggested.",
     "limit_note": "IMBA碩士班優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -69059,8 +69122,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳柏全",
+        "name_en": "CHEN, PO-CHUAN"
       }
     ],
     "meetings": [
@@ -69341,11 +69404,11 @@
     "meetings": [
       {
         "classroom": "TSMC台積428",
-        "time": "T7T8T9",
+        "time": "R6R7R8",
         "time_codes": [
-          "T7",
-          "T8",
-          "T9"
+          "R6",
+          "R7",
+          "R8"
         ]
       }
     ],
@@ -70221,7 +70284,7 @@
     "id": "11520IPHD500200",
     "chinese_title": "音樂與人工智慧應用：理論與產業實務",
     "english_title": "Music AI: Theory and Industry Applications",
-    "note": "合授老師王可柔博士聘任中。同步直播4/18、4/25、5/9、5/16，皆13:00–17:00",
+    "note": "同步直播4/18、4/25、5/9、5/16，皆13:00–17:00",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -70250,8 +70313,8 @@
         "name_en": "SU, YU-HUEI"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "王可柔",
+        "name_en": "WANG, KE-ROU"
       }
     ],
     "meetings": [
@@ -74879,7 +74942,7 @@
     "id": "11520JAC 100800",
     "chinese_title": "舞台藝術與時尚整體造型設計",
     "english_title": "Integrated design of fashion styling and stage art",
-    "note": "授課教師:吳珮韓老師",
+    "note": "",
     "limit_note": "限藝設系大學部1年級,藝術學院學士班大學部1年級,音樂系大學部1年級",
     "object": "",
     "ge_type": "",
@@ -74904,8 +74967,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "吳珮韓",
+        "name_en": "WU, PEI-HAN"
       }
     ],
     "meetings": [
@@ -75637,7 +75700,7 @@
     "id": "11520JAD 170301",
     "chinese_title": "媒材與造型三",
     "english_title": "Material and Forming III",
-    "note": "設計組必修，雙號學生(授課教師:范珈甄)",
+    "note": "設計組必修，雙號學生 (教師:范珈甄)",
     "limit_note": "藝設系大學部1年級,雙號優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -76010,7 +76073,7 @@
     "id": "11520JAD 210400",
     "chinese_title": "數位立體動畫",
     "english_title": "Digital 3-D Animation",
-    "note": "創作組選修，授課教師楊仁賢，南大校區電腦教室",
+    "note": "創作組選修，南大校區電腦教室",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -76035,8 +76098,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "楊仁賢",
+        "name_en": "YANG, JEN-HSIEN"
       }
     ],
     "meetings": [],
@@ -76662,7 +76725,7 @@
     "id": "11520JAD 270400",
     "chinese_title": "人因工程",
     "english_title": "Human Factor",
-    "note": "設計組必修(授課教師:趙龍傑老師)",
+    "note": "設計組必修",
     "limit_note": "藝設系大學部2年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -76687,8 +76750,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "趙龍傑",
+        "name_en": "CHAO, LUNG-CHIEH"
       }
     ],
     "meetings": [
@@ -76893,7 +76956,7 @@
     "id": "11520JAD 271100",
     "chinese_title": "數位製造",
     "english_title": "Digital Manufacturing",
-    "note": "設計組選修，授課教師:陳嘉恩老師，上課地點:南大計通電腦教室",
+    "note": "設計組選修，上課地點:南大計通電腦教室",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -76918,8 +76981,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳嘉恩",
+        "name_en": "CHEN, CHIA-EN"
       }
     ],
     "meetings": [],
@@ -76947,7 +77010,7 @@
     "id": "11520JAD 271200",
     "chinese_title": "纖維藝術",
     "english_title": "Fiber Art",
-    "note": "設計組選修(授課教師:陳芯瑤老師)",
+    "note": "設計組選修",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -76972,8 +77035,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳芯瑤",
+        "name_en": "CHEN, HSIN-YAO"
       }
     ],
     "meetings": [
@@ -77207,7 +77270,7 @@
     "id": "11520JAD 271700",
     "chinese_title": "創意程式設計",
     "english_title": "Creative Coding in Design",
-    "note": "設計組選修，授課教師:劉士達老師，上課地點:南大計通中心電腦教室",
+    "note": "設計組選修，上課地點:南大計通中心電腦教室",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -77232,8 +77295,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉士達",
+        "name_en": "LIU, SHIH-TA"
       }
     ],
     "meetings": [],
@@ -77325,7 +77388,7 @@
     "id": "11520JAD 272600",
     "chinese_title": "色彩材質設計",
     "english_title": "CMF Design",
-    "note": "設計組選修(授課教師:李志丰老師)",
+    "note": "設計組選修",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -77350,8 +77413,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李志丰",
+        "name_en": "LI, CHIH-FENG"
       }
     ],
     "meetings": [
@@ -77799,7 +77862,7 @@
     "id": "11520JAD 345600",
     "chinese_title": "專題工作坊 F",
     "english_title": "Workshop of Special Topic F",
-    "note": "設計組專題工作坊，授課教師:呂浴珊老師",
+    "note": "設計組專題工作坊",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -77824,8 +77887,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "呂浴珊",
+        "name_en": "LU,YU-SHAN"
       }
     ],
     "meetings": [
@@ -77976,7 +78039,7 @@
     "id": "11520JAD 370400",
     "chinese_title": "使用者經驗設計",
     "english_title": "User Experience Design",
-    "note": "設計組必修(授課教師:李志丰老師)",
+    "note": "設計組必修",
     "limit_note": "藝設系大學部3年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -78001,8 +78064,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李志丰",
+        "name_en": "LI, CHIH-FENG"
       }
     ],
     "meetings": [
@@ -78041,7 +78104,7 @@
     "id": "11520JAD 370500",
     "chinese_title": "人工智能輔助設計二",
     "english_title": "AI-Aided Design II",
-    "note": "設計組必修，授課教師:李建佑老師，上課地點:南大計通電腦教室",
+    "note": "設計組必修，上課地點:南大計通電腦教室",
     "limit_note": "【上學期原修人工智能輔助設計一JAD 370200(莊雅量老師)同學選課優先,第3次選課起開放】",
     "object": "",
     "ge_type": "",
@@ -78066,8 +78129,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李建佑",
+        "name_en": "JIAN,YOU-LI"
       }
     ],
     "meetings": [],
@@ -78437,7 +78500,7 @@
     "id": "11520JAD 426000",
     "chinese_title": "藝術行政專題",
     "english_title": "Study of Arts Administration",
-    "note": "創作組選修，授課教師:張馨之",
+    "note": "創作組選修",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -78462,8 +78525,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "張馨之",
+        "name_en": "CHANG, HSIN-CHIH"
       }
     ],
     "meetings": [
@@ -79875,7 +79938,7 @@
     "id": "11520JAD 626600",
     "chinese_title": "藝術與人文專題研究",
     "english_title": "Study of Arts and Humanity",
-    "note": "創作組選修，授課教師:彭佳慧",
+    "note": "創作組選修",
     "limit_note": "藝設系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -79900,8 +79963,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "彭佳慧",
+        "name_en": "PENG,JIA-HUEI"
       }
     ],
     "meetings": [
@@ -80439,7 +80502,7 @@
     "id": "11520JITA110400",
     "chinese_title": "數位自造",
     "english_title": "Digital Fabrication",
-    "note": "教師：蔡奇宏(聘任中)加退選期間不受理線上加選此門課程，若欲選課得以加簽方式辦理。",
+    "note": "加退選期間不受理線上加選此門課程，若欲選課得以加簽方式辦理。",
     "limit_note": "限藝術學院學士班大學部1年級",
     "object": "",
     "ge_type": "",
@@ -80464,8 +80527,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡奇宏",
+        "name_en": "TSAI, CHI-HUNG"
       }
     ],
     "meetings": [
@@ -80503,7 +80566,7 @@
     "id": "11520JITA110600",
     "chinese_title": "微電子互動創作",
     "english_title": "Micro Electronic Creation",
-    "note": "教師：蔡奇宏(聘任中)",
+    "note": "",
     "limit_note": "藝術學院學士班大學部1年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -80528,8 +80591,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡奇宏",
+        "name_en": "TSAI, CHI-HUNG"
       }
     ],
     "meetings": [
@@ -80765,7 +80828,7 @@
     "id": "11520JITA130100",
     "chinese_title": "基礎造形",
     "english_title": "Basic Principle of Formation",
-    "note": "教師：黃贊倫(聘任中)",
+    "note": "",
     "limit_note": "藝術學院學士班大學部1年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -80790,8 +80853,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃贊倫",
+        "name_en": "HUANG,TSAN LUN"
       }
     ],
     "meetings": [
@@ -80833,7 +80896,7 @@
     "id": "11520JITA130300",
     "chinese_title": "數位影像製作",
     "english_title": "Digital Image Production",
-    "note": "老師：洪譽豪(聘任中)。(原：數位影像剪輯(改)、環景360影像製作)",
+    "note": "(原：數位影像剪輯(改)、環景360影像製作)",
     "limit_note": "藝術學院學士班大學部1年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -80858,8 +80921,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "洪譽豪",
+        "name_en": "HUNG, YU-HAO"
       }
     ],
     "meetings": [
@@ -81351,7 +81414,7 @@
     "id": "11520JITA320900",
     "chinese_title": "人工智慧藝術創作",
     "english_title": "Artificial Intelligence Art Creation",
-    "note": "(原：人工生命)教師：陳姿尹(聘任中)",
+    "note": "(原：人工生命)",
     "limit_note": "大學部優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -81376,8 +81439,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳姿尹",
+        "name_en": "CHEN, ZI-YIN"
       }
     ],
     "meetings": [
@@ -86756,7 +86819,7 @@
     "id": "11520KEE 100700",
     "chinese_title": "環境與幼兒教育",
     "english_title": "Environment and Early Childhood Education",
-    "note": "鄭良儀老師聘任中",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -86781,8 +86844,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鄭良儀",
+        "name_en": "CHENG,LIANG-YI"
       }
     ],
     "meetings": [
@@ -86977,7 +87040,7 @@
     "id": "11520KEE 101300",
     "chinese_title": "家庭教育",
     "english_title": "Family Education",
-    "note": "王海音老師聘任中",
+    "note": "",
     "limit_note": "幼教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -87002,8 +87065,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "王海音",
+        "name_en": "WANG, HAI-IN"
       }
     ],
     "meetings": [
@@ -87141,7 +87204,7 @@
     "id": "11520KEE 201700",
     "chinese_title": "幼兒園課程發展",
     "english_title": "Early Childhood Curriculum Development",
-    "note": "幼教學程(教育方法)，曾竺西老師聘任中",
+    "note": "幼教學程(教育方法)",
     "limit_note": "幼教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -87166,8 +87229,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "曾竺西",
+        "name_en": "CHU HSI TSENG"
       }
     ],
     "meetings": [
@@ -87582,7 +87645,7 @@
     "id": "11520KEE 300700",
     "chinese_title": "幼兒學習環境設計",
     "english_title": "Designing Learning Environment for Children",
-    "note": "幼教學程(教育方法)，趙婉娟老師聘任中",
+    "note": "幼教學程(教育方法)",
     "limit_note": "幼教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -87607,8 +87670,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "趙婉娟",
+        "name_en": "CHAO,WAN-CHUAN"
       }
     ],
     "meetings": [
@@ -87690,7 +87753,7 @@
     "id": "11520KEE 301000",
     "chinese_title": "各國學前教育",
     "english_title": "Early Childhood Education in Various Countries",
-    "note": "曾竺西老師聘任中",
+    "note": "",
     "limit_note": "幼教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -87715,8 +87778,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "曾竺西",
+        "name_en": "CHU HSI TSENG"
       }
     ],
     "meetings": [
@@ -87954,7 +88017,7 @@
     "id": "11520KEE 400400",
     "chinese_title": "幼兒園、家庭與社區",
     "english_title": "Preschool, Family and Community",
-    "note": "幼教學程(教保專業知能課程)，陳秀梅老師聘任中",
+    "note": "幼教學程(教保專業知能課程)",
     "limit_note": "幼教系大學部優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -87979,8 +88042,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳秀梅",
+        "name_en": "CHEN,HSIU-MEI"
       }
     ],
     "meetings": [
@@ -88013,7 +88076,7 @@
     "id": "11520KEE 400500",
     "chinese_title": "幼兒輔導",
     "english_title": "Behavioral Guidance for Young Children",
-    "note": "幼教學程(教育方法)，趙婉娟老師聘任中",
+    "note": "幼教學程(教育方法)",
     "limit_note": "幼教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -88038,8 +88101,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "趙婉娟",
+        "name_en": "CHAO,WAN-CHUAN"
       }
     ],
     "meetings": [
@@ -88369,7 +88432,7 @@
     "id": "11520KEE 600400",
     "chinese_title": "幼兒學習環境專題研究",
     "english_title": "Learning Environment for Young Children",
-    "note": "課程與教學組選修，碩一碩二合開。授課教師陳秀梅聘任中。",
+    "note": "課程與教學組選修，碩一碩二合開",
     "limit_note": "限幼教系,幼教系在職專班",
     "object": "",
     "ge_type": "",
@@ -88394,8 +88457,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳秀梅",
+        "name_en": "CHEN,HSIU-MEI"
       }
     ],
     "meetings": [
@@ -90524,7 +90587,7 @@
     "id": "11520KEL 701600",
     "chinese_title": "課程評鑑理論與實務專題研究",
     "english_title": "Special Issues in the Theory and Practice of Curriculum Evaluation",
-    "note": "碩班屬課程組內選修，博班屬課程領域選修課程，合授教師:李俊湖",
+    "note": "碩班屬課程組內選修，博班屬課程領域選修課程",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -90553,8 +90616,8 @@
         "name_en": "CHEN, MEI-JU"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李俊湖",
+        "name_en": "LI, JUN-HU"
       }
     ],
     "meetings": [
@@ -91002,7 +91065,7 @@
     "id": "11520KEL 707002",
     "chinese_title": "國際學術專題研究",
     "english_title": "Special Issues in International Academic Research",
-    "note": "博班屬三組共同選修，碩班屬自由選修(密集授課待聘港大Hugo教授)",
+    "note": "博班屬三組共同選修，碩班屬自由選修(密集授課)",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -91027,8 +91090,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "HUGO",
+        "name_en": "HUGO DUARTE ALVES HORTA"
       }
     ],
     "meetings": [],
@@ -91891,7 +91954,7 @@
     "id": "11520KELN512300",
     "chinese_title": "教育計畫與決定研究",
     "english_title": "Educational Planning and Decision Making",
-    "note": "共三位老師授課:林志成,葉于正,潘致惠",
+    "note": "",
     "limit_note": "限教科系碩士在職專班",
     "object": "",
     "ge_type": "",
@@ -91916,8 +91979,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "潘致惠",
+        "name_en": "PAN, CHIH-HUI"
       },
       {
         "name_zh": "葉于正",
@@ -92998,7 +93061,7 @@
     "id": "11520KENI231400",
     "chinese_title": "英美戲劇選讀",
     "english_title": "Selected Readings on English Drama",
-    "note": "Synchronous online course.教師:劉雪珍",
+    "note": "Synchronous online course",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -93023,8 +93086,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉雪珍",
+        "name_en": "LIU, HSUEH-CHEN"
       }
     ],
     "meetings": [
@@ -93052,7 +93115,7 @@
     "id": "11520KENI231500",
     "chinese_title": "英文青少年小說",
     "english_title": "English Young-adult Fiction",
-    "note": "Synchronous online course.教師:劉雪珍",
+    "note": "Synchronous online course",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -93077,8 +93140,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "劉雪珍",
+        "name_en": "LIU, HSUEH-CHEN"
       }
     ],
     "meetings": [
@@ -93214,7 +93277,7 @@
     "id": "11520KENI240400",
     "chinese_title": "英語故事教學",
     "english_title": "English Storytelling Instruction",
-    "note": "教師:鍾于喬",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -93239,8 +93302,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍾于喬",
+        "name_en": "CHUNG, YU-CHIAO"
       }
     ],
     "meetings": [
@@ -97807,7 +97870,7 @@
     "id": "11520KPC 142100",
     "chinese_title": "團體動力學",
     "english_title": "Group Dynamics",
-    "note": "授課教師：鄭博文。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系大學部",
     "object": "",
     "ge_type": "",
@@ -97832,8 +97895,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鄭博文",
+        "name_en": "CHENG, PO-WEN"
       }
     ],
     "meetings": [
@@ -97922,7 +97985,7 @@
     "id": "11520KPC 173100",
     "chinese_title": "人際關係與溝通",
     "english_title": "Human Relations and Communication",
-    "note": "授課教師：黃文潔。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系大學部1年級2年級",
     "object": "",
     "ge_type": "",
@@ -97947,8 +98010,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃文潔",
+        "name_en": "HUANG,WUN-JIE"
       }
     ],
     "meetings": [
@@ -98036,7 +98099,7 @@
     "id": "11520KPC 220200",
     "chinese_title": "心理與教育測驗",
     "english_title": "Psychological and Educational Testing",
-    "note": "授課教師：陳繼成。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系大學部2年級3年級4年級",
     "object": "",
     "ge_type": "",
@@ -98061,8 +98124,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳繼成",
+        "name_en": "CHEN,CHI-CHEN"
       }
     ],
     "meetings": [
@@ -98201,7 +98264,7 @@
     "id": "11520KPC 242300",
     "chinese_title": "諮商輔導技術與策略",
     "english_title": "Techniques and Strategies of Counseling",
-    "note": "授課教師:韓佩凌。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系大學部2年級3年級4年級",
     "object": "",
     "ge_type": "",
@@ -98226,8 +98289,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "韓佩凌",
+        "name_en": "HARN PAY LING"
       }
     ],
     "meetings": [
@@ -98552,7 +98615,7 @@
     "id": "11520KPC 332400",
     "chinese_title": "神經心理學",
     "english_title": "Neuropsychology",
-    "note": "授課教師：林明寬。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "心諮系大學部3年級4年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -98577,8 +98640,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林明寬",
+        "name_en": "LIN,MING-KUAN"
       }
     ],
     "meetings": [
@@ -98615,7 +98678,7 @@
     "id": "11520KPC 342700",
     "chinese_title": "團體諮商",
     "english_title": "Group Counseling",
-    "note": "授課教師：蘇俊誠。加退選請至系統申請加簽並請務必出席第一週課程。應全程參與全學期課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。應全程參與全學期課程。",
     "limit_note": "限心諮系大學部3年級4年級",
     "object": "",
     "ge_type": "",
@@ -98640,8 +98703,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蘇俊誠",
+        "name_en": "SU, CHUN CHENG"
       }
     ],
     "meetings": [
@@ -98951,7 +99014,7 @@
     "id": "11520KPC 363400",
     "chinese_title": "就業服務與勞動法規",
     "english_title": "Employment Service and Labor Legislation",
-    "note": "授課教師：林建銘。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "心諮系大學部3年級4年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -98976,8 +99039,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林建銘",
+        "name_en": "LIN, CHIEN-MING"
       }
     ],
     "meetings": [
@@ -99035,6 +99098,10 @@
     "is_cancelled": false,
     "language_code": "zh",
     "lecturers": [
+      {
+        "name_zh": "柯全恒",
+        "name_en": "KO, CHUAN-HENG"
+      },
       {
         "name_zh": "聘任中",
         "name_en": null
@@ -99230,7 +99297,7 @@
     "id": "11520KPC 452600",
     "chinese_title": "犯罪心理與防治",
     "english_title": "Criminal Psychology and Prevention",
-    "note": "授課教師：孔祥宇。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "心諮系大學部4年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -99255,8 +99322,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "孔祥宇",
+        "name_en": "KUNG, HSIANG YU"
       }
     ],
     "meetings": [
@@ -99285,7 +99352,7 @@
     "id": "11520KPC 452700",
     "chinese_title": "危機處理與自傷防治",
     "english_title": "Crisis Intervention and Self-Injury Prevention",
-    "note": "授課教師：許靖萱。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系大學部4年級",
     "object": "",
     "ge_type": "",
@@ -99310,8 +99377,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "許靖萱",
+        "name_en": "CHING-HSUAN, HSU"
       }
     ],
     "meetings": [
@@ -99614,7 +99681,7 @@
     "id": "11520KPC 563100",
     "chinese_title": "教練心理學專題",
     "english_title": "Seminar on Coaching Psychology",
-    "note": "授課教師：葉書芸。密集授課，上課時間詳大綱。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "密集授課，上課時間詳大綱。加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系碩士班",
     "object": "",
     "ge_type": "",
@@ -99639,8 +99706,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "葉書芸",
+        "name_en": "YEH, SHU-YUN"
       }
     ],
     "meetings": [
@@ -99976,7 +100043,7 @@
     "id": "11520KPC 722000",
     "chinese_title": "敘說心理與研究",
     "english_title": "Narrative Psychology and Research",
-    "note": "授課教師：邱英芳。加退選請至系統申請加簽並請務必出席第一週課程。",
+    "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
     "limit_note": "限心諮系碩士班博士班",
     "object": "",
     "ge_type": "",
@@ -100001,8 +100068,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "邱英芳",
+        "name_en": "YINGFANG CHIOU"
       }
     ],
     "meetings": [
@@ -100795,7 +100862,7 @@
     "id": "11520KPCN522400",
     "chinese_title": "行動研究",
     "english_title": "Action Research",
-    "note": "授課教師：李易昆。已/欲選課者請務必出席第一週課程。欲加簽者請Email登記候補，將依序遞補退選名額。",
+    "note": "已/欲選課者請務必出席第一週課程。欲加簽者請Email登記候補，將依序遞補退選名額。",
     "limit_note": "限心諮系在職專班專班",
     "object": "",
     "ge_type": "",
@@ -100820,8 +100887,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李易昆",
+        "name_en": "LEE, YI-KUNG"
       }
     ],
     "meetings": [
@@ -101677,7 +101744,7 @@
     "id": "11520KSPE110700",
     "chinese_title": "手語",
     "english_title": "Sign Language",
-    "note": "國小身障組特需調整科目。兼任林慧芳講師開課。",
+    "note": "國小身障組特需調整科目",
     "limit_note": "特教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -101702,8 +101769,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林慧芳",
+        "name_en": "LIN, HUI-FANG"
       }
     ],
     "meetings": [
@@ -101790,7 +101857,7 @@
     "id": "11520KSPE120200",
     "chinese_title": "多元智能理論與應用",
     "english_title": "Theory and Application of Multiple Intelligences",
-    "note": "國小資優組教育方法科目。兼任朱允文助理教授授課。",
+    "note": "國小資優組教育方法科目",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -101815,8 +101882,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "朱允文",
+        "name_en": "CHU, YUN-WEN"
       }
     ],
     "meetings": [
@@ -102299,7 +102366,7 @@
     "id": "11520KSPE240200",
     "chinese_title": "教育心理學",
     "english_title": "Educational Psychology",
-    "note": "國小階段及學前階段一般專業選修。兼任簡吟文助理教授開課。",
+    "note": "國小階段及學前階段一般專業選修",
     "limit_note": "特教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -102324,8 +102391,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "簡吟文",
+        "name_en": "CHIEN,YIN-WEN"
       }
     ],
     "meetings": [
@@ -102802,7 +102869,7 @@
     "id": "11520KSPE321200",
     "chinese_title": "數學資優教育",
     "english_title": "Mathematics Education for Gifted Students",
-    "note": "國小資優組特需調整科目，二三年級合開。兼任陳國龍副教授開課。",
+    "note": "國小資優組特需調整科目，二三年級合開",
     "limit_note": "特教系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -102827,8 +102894,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳國龍",
+        "name_en": "CHEN, KUO-LONG"
       }
     ],
     "meetings": [
@@ -109910,50 +109977,6 @@
     "parsing_issues": []
   },
   {
-    "id": "11520LANG103013",
-    "chinese_title": "中高級英文三-聽講",
-    "english_title": "Upper-Intermediate English III：Listening and Speaking",
-    "note": "",
-    "limit_note": "限生醫學院,原科院,環文系大學部,幼教系大學部,教科系大學部,教育學院學士班大學部,心諮系大學部,特教系大學部,運科系大學部,頂標生",
-    "object": "",
-    "ge_type": "",
-    "ge_category": "",
-    "no_extra_selection": "《不接受加簽 No extra selection》",
-    "semester_code": "11520",
-    "department_code": "LANG",
-    "course_number": "103013",
-    "department_name": null,
-    "college_name": null,
-    "course_level_code": null,
-    "course_level": null,
-    "remote_teaching": null,
-    "credits": 2,
-    "capacity": 30,
-    "capacity_unlimited": false,
-    "enrolled_count": null,
-    "enrollment_after_selection": null,
-    "enrollment_after_withdrawal": null,
-    "reserved_for_freshmen": 0,
-    "is_cancelled": false,
-    "language_code": "en",
-    "lecturers": [],
-    "meetings": [
-      {
-        "classroom": "GEN II綜二204",
-        "time": "M3M4",
-        "time_codes": [
-          "M3",
-          "M4"
-        ]
-      }
-    ],
-    "expertises": [],
-    "programs": [],
-    "curriculum_requirements": [],
-    "prerequisite_text": "",
-    "parsing_issues": []
-  },
-  {
     "id": "11520LANG103014",
     "chinese_title": "中高級英文三-閱讀",
     "english_title": "Upper-Intermediate English III：Reading",
@@ -116650,7 +116673,7 @@
     "id": "11520LSBS566600",
     "chinese_title": "從基因調控網路、系統生物學到系統醫學",
     "english_title": "From Gene Regulatory Networks, Systems Biology to Systems Medicine",
-    "note": "授課教師：喻秋華",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -116675,8 +116698,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "喻秋華",
+        "name_en": "YUH CHIOU HWA"
       }
     ],
     "meetings": [
@@ -120878,7 +120901,7 @@
     "id": "11520LSMM575800",
     "chinese_title": "分子及細胞腫瘤治療學",
     "english_title": "Molecular and Cellular Theurapeutics for Cancer Patients",
-    "note": "授課教師：陳功深",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -120903,8 +120926,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳功深",
+        "name_en": "CALEB GONSHEN CHEN"
       }
     ],
     "meetings": [
@@ -123396,7 +123419,7 @@
     "id": "11520LST 502000",
     "chinese_title": "法律倫理學",
     "english_title": "Legal Ethics",
-    "note": "教師:蔡采薇",
+    "note": "",
     "limit_note": "科法所優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -123421,8 +123444,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡采薇",
+        "name_en": "TSAI, TSAI-WEI"
       }
     ],
     "meetings": [
@@ -123887,7 +123910,7 @@
     "id": "11520LST 540100",
     "chinese_title": "歐盟法導論",
     "english_title": "Introduction to EU law",
-    "note": "",
+    "note": "教師:陳菽芊",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -123910,12 +123933,7 @@
     "reserved_for_freshmen": 0,
     "is_cancelled": false,
     "language_code": "zh",
-    "lecturers": [
-      {
-        "name_zh": "聘任中",
-        "name_en": null
-      }
-    ],
+    "lecturers": [],
     "meetings": [
       {
         "classroom": "TSMC台積835",
@@ -124141,7 +124159,7 @@
     "id": "11520LST 560600",
     "chinese_title": "法律之經濟分析",
     "english_title": "Economic Analysis of Law",
-    "note": "教師:蔡彥守",
+    "note": "",
     "limit_note": "科法所優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -124166,8 +124184,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡彥守",
+        "name_en": "TSAI, YENSHOU"
       }
     ],
     "meetings": [
@@ -126110,7 +126128,7 @@
     "id": "11520MATH202002",
     "chinese_title": "高等微積分二",
     "english_title": "Advanced Calculus II",
-    "note": "教師:黃柏鈞,演習課時間為M19:00-21:00，地點為綜三115,203",
+    "note": "演習課時間為M19:00-21:00，地點為綜三115,203",
     "limit_note": "【上學期原修高等微積分一MATH201002(黃柏鈞老師)同學選課優先,第3次選課起開放】",
     "object": "",
     "ge_type": "",
@@ -126135,8 +126153,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃柏鈞",
+        "name_en": "HUANG, PO-CHUN"
       }
     ],
     "meetings": [
@@ -127347,11 +127365,11 @@
     "meetings": [
       {
         "classroom": "GEN III綜三 631",
-        "time": "M6M7M8",
+        "time": "M7M8M9",
         "time_codes": [
-          "M6",
           "M7",
-          "M8"
+          "M8",
+          "M9"
         ]
       }
     ],
@@ -128855,7 +128873,7 @@
     "id": "11520MCLC500100",
     "chinese_title": "古代經典選文雙向討論",
     "english_title": "Interactive Discussion on Selected Classical Chinese Texts",
-    "note": "教師:鍾夢婷助理教授",
+    "note": "",
     "limit_note": "華語文碩士學位學程優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -128880,8 +128898,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍾夢婷",
+        "name_en": "CHUNG, MUNG TING"
       }
     ],
     "meetings": [
@@ -128909,7 +128927,7 @@
     "id": "11520MCLC500200",
     "chinese_title": "華語文教材編寫與分析",
     "english_title": "Studies in Chinese as a Second Language Teaching Material Compilation and Analysis",
-    "note": "教師：林宛蓉助理教授",
+    "note": "",
     "limit_note": "華語文碩士學位學程優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -128934,8 +128952,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林宛蓉",
+        "name_en": "LIN, WAN-JUNG"
       }
     ],
     "meetings": [
@@ -129019,7 +129037,7 @@
     "id": "11520MCLC500800",
     "chinese_title": "口語練習二",
     "english_title": "Oral Practice II",
-    "note": "國際漢學組必修。本課適用華語文能力 CEFR B2,他系所學生請詳閱課綱後以加簽選課。教師:林宛蓉助理教授",
+    "note": "國際漢學組必修。本課適用華語文能力 CEFR B2,他系所學生請詳閱課綱後以加簽選課。",
     "limit_note": "限華語文碩士學位學程",
     "object": "",
     "ge_type": "",
@@ -129044,8 +129062,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林宛蓉",
+        "name_en": "LIN, WAN-JUNG"
       }
     ],
     "meetings": [
@@ -129072,7 +129090,7 @@
     "id": "11520MCLC501100",
     "chinese_title": "古代經典選文閱讀",
     "english_title": "Close Reading of Selected Classical Chinese Texts",
-    "note": "國際漢學組必修。教師:鍾夢婷助理教授",
+    "note": "國際漢學組必修",
     "limit_note": "華語文碩士學位學程優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -129097,8 +129115,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍾夢婷",
+        "name_en": "CHUNG, MUNG TING"
       }
     ],
     "meetings": [
@@ -129277,7 +129295,7 @@
     "id": "11520MCLC501900",
     "chinese_title": "華語文教學實務一",
     "english_title": "Teaching Practice for Chinese as a Second Language I",
-    "note": "高階華語文教學組必修課程。教師:鍾夢婷助理教授",
+    "note": "高階華語文教學組必修課程",
     "limit_note": "華語文碩士學位學程優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -129302,8 +129320,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鍾夢婷",
+        "name_en": "CHUNG, MUNG TING"
       }
     ],
     "meetings": [
@@ -129353,12 +129371,7 @@
     "reserved_for_freshmen": 0,
     "is_cancelled": false,
     "language_code": "zh",
-    "lecturers": [
-      {
-        "name_zh": "聘任中",
-        "name_en": null
-      }
-    ],
+    "lecturers": [],
     "meetings": [
       {
         "classroom": "HSS人社C205",
@@ -132642,7 +132655,7 @@
     "id": "11520MS  441200",
     "chinese_title": "打造未來科技：創投視角下的科技創業與投資",
     "english_title": "Engineering the Future: Deep Tech Entrepreneurship from a VC Perspective",
-    "note": "授課講師吳孟璘-待聘任",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -132667,8 +132680,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "吳孟璘",
+        "name_en": "WU, MENG-LING"
       }
     ],
     "meetings": [
@@ -133426,7 +133439,7 @@
     "id": "11520MS  539500",
     "chinese_title": "3D IC 異質整合及先進封裝",
     "english_title": "3D IC Heterogenuous Integration and Advanced Packaging",
-    "note": "授課教師林錫堅-待聘任。",
+    "note": "",
     "limit_note": "工學院優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -133451,8 +133464,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林錫堅",
+        "name_en": "LIN, HSI-CHIEN"
       }
     ],
     "meetings": [
@@ -133501,7 +133514,7 @@
     "id": "11520MS  540600",
     "chinese_title": "先進半導體技術",
     "english_title": "Advanced Technologies of Semiconductor and Display",
-    "note": "王寶琪老師,限大三以上,應用材料公司半導體與顯示器技術最新技術專題課程,排除修過半導體與顯示器製程技術",
+    "note": "限大三以上,應用材料公司半導體與顯示器技術最新技術專題課程,排除修過半導體與顯示器製程技術",
     "limit_note": "排除大學部",
     "object": "",
     "ge_type": "",
@@ -133526,8 +133539,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "王寶琪",
+        "name_en": "WANG, PAO-C HI"
       }
     ],
     "meetings": [
@@ -134993,7 +135006,7 @@
     "id": "11520NES 525100",
     "chinese_title": "放射治療物理學",
     "english_title": "Radiation Therapy Physics",
-    "note": "X-Class (in-person midterm and final exams are required)，新聘兼任教授林慕涵",
+    "note": "X-Class (in-person midterm and final exams are required)",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -135018,8 +135031,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "林慕涵",
+        "name_en": "MU-HAN LIN"
       }
     ],
     "meetings": [
@@ -135113,7 +135126,7 @@
     "id": "11520NES 545000",
     "chinese_title": "核電廠安全度評估",
     "english_title": "Nuclear Power Plant Risk Assessment",
-    "note": "兼任副教授趙椿長X03270",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -135138,8 +135151,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "趙椿長",
+        "name_en": "CHAO, CHUN-CHANG"
       }
     ],
     "meetings": [
@@ -144503,7 +144516,7 @@
     "id": "11520PHYS102009",
     "chinese_title": "普通物理實驗二",
     "english_title": "General Physics Laboratory (II)",
-    "note": "教師:洪雪行，建議修課對象：材華、工學院學士班(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
+    "note": "建議修課對象：材華、工學院學士班(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
     "limit_note": "工學院學士班,材料系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -144528,8 +144541,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "洪雪行",
+        "name_en": "HUNG, HSUEH-HSING"
       }
     ],
     "meetings": [
@@ -144554,7 +144567,7 @@
     "id": "11520PHYS102010",
     "chinese_title": "普通物理實驗二",
     "english_title": "General Physics Laboratory (II)",
-    "note": "教師:洪雪行，建議修課對象：材華、工學院學士班(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
+    "note": "建議修課對象：材華、工學院學士班(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
     "limit_note": "工學院學士班,材料系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -144579,8 +144592,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "洪雪行",
+        "name_en": "HUNG, HSUEH-HSING"
       }
     ],
     "meetings": [
@@ -144707,7 +144720,7 @@
     "id": "11520PHYS102015",
     "chinese_title": "普通物理實驗二",
     "english_title": "General Physics Laboratory (II)",
-    "note": "教師:洪雪行。醫環系大學部優先，第3次選課起開放全校修習",
+    "note": "",
     "limit_note": "醫環系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -144732,8 +144745,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "洪雪行",
+        "name_en": "HUNG, HSUEH-HSING"
       }
     ],
     "meetings": [
@@ -144758,7 +144771,7 @@
     "id": "11520PHYS102016",
     "chinese_title": "普通物理實驗二",
     "english_title": "General Physics Laboratory (II)",
-    "note": "教師:洪雪行。建議修課對象：材清(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
+    "note": "建議修課對象：材清(教室入口位於鴿子廣場愛因斯坦Q版人像旁)",
     "limit_note": "材料系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -144783,8 +144796,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "洪雪行",
+        "name_en": "HUNG, HSUEH-HSING"
       }
     ],
     "meetings": [
@@ -152759,7 +152772,7 @@
     "id": "11520PME 570300",
     "chinese_title": "智慧製造應用及實務",
     "english_title": "Artificial Intelligence in Advanced Manufacturing",
-    "note": "授課教師：王俊傑。",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -152784,8 +152797,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "王俊傑",
+        "name_en": "CHUN CHIEH WANG"
       }
     ],
     "meetings": [
@@ -153095,7 +153108,7 @@
     "id": "11520PMED774600",
     "chinese_title": "生物資料庫與生物標記探勘：基礎到臨床應用",
     "english_title": "Biological Databases and Biomarker Discovery: From Fundamentals to Clinical Applications",
-    "note": "精準醫博學生選修,開放其他學院系所或學程選修。密集上課。授課老師:王聖鑫、褚候維",
+    "note": "精準醫博學生選修,開放其他學院系所或學程選修。密集上課。",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -153120,8 +153133,12 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "王聖鑫",
+        "name_en": "WANG, SHENG-SHIN"
+      },
+      {
+        "name_zh": "褚候維",
+        "name_en": "CHU, HOU-WEI"
       }
     ],
     "meetings": [
@@ -153910,7 +153927,7 @@
     "id": "11520QF  321200",
     "chinese_title": "房地產投資與市場分析",
     "english_title": "Real Estate Investment and Market Analysis",
-    "note": "授課老師：鄧筱蓉老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -153935,8 +153952,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "鄧筱蓉",
+        "name_en": "TENG, HSIAO-JUNG"
       }
     ],
     "meetings": [
@@ -154323,7 +154340,7 @@
     "id": "11520QF  445700",
     "chinese_title": "玉山金融與科技講堂",
     "english_title": "E.SUN Fintech Lecture Series",
-    "note": "計財、經濟、科管院學士班 (大學+研究所)優先修習，授課老師：黃男州老師",
+    "note": "計財、經濟、科管院學士班 (大學+研究所)優先修習",
     "limit_note": "限大學部2年級以上",
     "object": "",
     "ge_type": "",
@@ -154348,8 +154365,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "黃男州",
+        "name_en": "HUANG NAN-CHOU"
       }
     ],
     "meetings": [
@@ -155286,7 +155303,7 @@
     "id": "11520RADM500200",
     "chinese_title": "美國藥品開發法規研析",
     "english_title": "Research and Analysis of Drug Development Regulations in the United States",
-    "note": "與「美國及歐盟等生醫專利審查實務」隔週次彈性安排，詳細上課日期參考學程公告,教師:陳秀宜",
+    "note": "與「美國及歐盟等生醫專利審查實務」隔週次彈性安排，詳細上課日期參考學程公告",
     "limit_note": "限藥品醫材法規科學專班專班1年級",
     "object": "",
     "ge_type": "",
@@ -155311,8 +155328,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳秀宜",
+        "name_en": "CHEN,SHIOUH-YI"
       }
     ],
     "meetings": [
@@ -155341,7 +155358,7 @@
     "id": "11520RADM500300",
     "chinese_title": "美國及歐盟等生醫專利審查實務",
     "english_title": "Patent practice of Bio medical in EU &USA",
-    "note": "與「美國藥品開發法規研析」隔週彈性授課，詳細上課日期請參照學程公告,教師:蔡坤旺",
+    "note": "與「美國藥品開發法規研析」隔週彈性授課，詳細上課日期請參照學程公告",
     "limit_note": "限藥品醫材法規科學專班專班1年級",
     "object": "",
     "ge_type": "",
@@ -155366,8 +155383,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蔡坤旺",
+        "name_en": "KUENWANG TSAI"
       }
     ],
     "meetings": [
@@ -155451,7 +155468,7 @@
     "id": "11520RADM501200",
     "chinese_title": "精準醫療",
     "english_title": "Precision medicine",
-    "note": "修課學生須於教室一同遠距上課,教師:陳修聖",
+    "note": "修課學生須於教室一同遠距上課",
     "limit_note": "限藥品醫材法規科學專班專班",
     "object": "",
     "ge_type": "",
@@ -155476,8 +155493,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳修聖",
+        "name_en": "CHEN SHIOU-SHENG"
       }
     ],
     "meetings": [
@@ -158821,7 +158838,7 @@
     "id": "11520TE  216300",
     "chinese_title": "物理/自然與科學領域教學實習",
     "english_title": "Practicum: Teaching Physics",
-    "note": "合開教師：陳金楓。限中教物理專長師資生修習.加退選期間以加簽選課",
+    "note": "限中教物理專長師資生修習.加退選期間以加簽選課",
     "limit_note": "限中等教育學程生",
     "object": "",
     "ge_type": "",
@@ -158850,8 +158867,8 @@
         "name_en": "CHEN, FU-CHIN"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "陳金楓",
+        "name_en": "CHEN, CHIN-FENG"
       }
     ],
     "meetings": [
@@ -162598,7 +162615,7 @@
     "id": "11520THC 430300",
     "chinese_title": "軍事專案管理",
     "english_title": "Military Project Management",
-    "note": "教師：蒲澤春，將星計畫組必修,將星生優先修習，餘額予本國籍生選修但無法折抵役期，加退選加簽選課,Native",
+    "note": "將星計畫組必修,將星生優先修習，餘額予本國籍生選修但無法折抵役期，加退選加簽選課,Native",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -162623,8 +162640,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "蒲澤春",
+        "name_en": "PU, TSE-CHUN"
       }
     ],
     "meetings": [
@@ -162695,7 +162712,7 @@
     "id": "11520THSM111000",
     "chinese_title": "社區與偏鄉醫療實務",
     "english_title": "Community and Rural Health Care Practice",
-    "note": "上課地點竹榮、大千、聯新、新竹國泰、新竹馬偕及為恭醫院。(待聘教師4位：林明燈、康曉妍、曾英智、林邦彥",
+    "note": "上課地點竹榮、大千、聯新、新竹國泰、新竹馬偕及為恭醫院。",
     "limit_note": "限醫學系",
     "object": "",
     "ge_type": "",
@@ -162720,6 +162737,10 @@
     "language_code": "zh",
     "lecturers": [
       {
+        "name_zh": "林明燈",
+        "name_en": "LIN, MING-TENG"
+      },
+      {
         "name_zh": "徐蓓婕",
         "name_en": "HSU, PEI-CHIEH"
       },
@@ -162736,16 +162757,24 @@
         "name_en": "CHANG, WAN-CHENG"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
-      },
-      {
         "name_zh": "常善媚",
         "name_en": "CHANG, SHAN-MEI"
       },
       {
+        "name_zh": "康曉妍",
+        "name_en": "KANG, HSIAO-YEN"
+      },
+      {
         "name_zh": "王瑛玫",
         "name_en": "YING-MEI WANG"
+      },
+      {
+        "name_zh": "林邦彥",
+        "name_en": "LIN, PAN-YEN"
+      },
+      {
+        "name_zh": "曾英智",
+        "name_en": "TSENG, YING-CHIH"
       }
     ],
     "meetings": [],
@@ -163743,7 +163772,7 @@
     "id": "11520THSM221000",
     "chinese_title": "血液及腫瘤學",
     "english_title": "Hematology and Oncology",
-    "note": "詳見課程大綱 (待聘1位_高瑞和)",
+    "note": "詳見課程大綱",
     "limit_note": "限醫學系2年級",
     "object": "",
     "ge_type": "",
@@ -163808,12 +163837,12 @@
         "name_en": "HUANG, YU-TING"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
-      },
-      {
         "name_zh": "黃千瑜",
         "name_en": "HUANG, CHIEN-YU"
+      },
+      {
+        "name_zh": "高瑞和",
+        "name_en": "RUEY HO KAO"
       },
       {
         "name_zh": "王群超",
@@ -163849,7 +163878,7 @@
     "id": "11520THSM222000",
     "chinese_title": "女性生殖系統(含遺傳醫學)",
     "english_title": "Female reproductive system (Obstetrics and Gynecology)",
-    "note": "詳見課程大綱。(待聘1位_黃賢能)",
+    "note": "詳見課程大綱",
     "limit_note": "限醫學系2年級",
     "object": "",
     "ge_type": "",
@@ -163946,10 +163975,6 @@
         "name_en": "YA-CHING CHOU"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
-      },
-      {
         "name_zh": "陳世杰",
         "name_en": "CHEN, SHIH-CHIEH"
       },
@@ -163960,6 +163985,10 @@
       {
         "name_zh": "詹耀龍",
         "name_en": "CHANG, YAO-LUNG"
+      },
+      {
+        "name_zh": "黃賢能",
+        "name_en": "HUANG,HSIEN-NENG"
       }
     ],
     "meetings": [
