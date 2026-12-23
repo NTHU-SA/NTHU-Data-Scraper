@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-23T16:14:54.257617+08:00",
+        "last_updated": "2026-12-23T18:11:19.912365+08:00",
         "name": "announcements.json",
-        "sha256": "e5393bd097f2b4026bcab0b52132219412b8b7050aad494e930defc295580972",
-        "version": "e5393bd097f2b4026bcab0b52132219412b8b7050aad494e930defc295580972"
+        "sha256": "cd770d421de95511b7593c629cb468afb2bcbb09b6f6357505cf1755200e7f1a",
+        "version": "cd770d421de95511b7593c629cb468afb2bcbb09b6f6357505cf1755200e7f1a"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -720,10 +720,10 @@
         "version": "44697732644125c8bcff2b4a22d34999673019981f102ce05c1cf3ede81020d4"
       },
       {
-        "last_updated": "2026-12-23T16:14:54.257617+08:00",
+        "last_updated": "2026-12-23T18:11:19.912365+08:00",
         "name": "系上資訊_zh-tw.json",
-        "sha256": "eae9fecf58e7685a547240b28a7958786ef078996c37c9a788c2aee056120f0e",
-        "version": "eae9fecf58e7685a547240b28a7958786ef078996c37c9a788c2aee056120f0e"
+        "sha256": "24b9d37b8e3bddbdc46a78e66c2b587f428bf9e5caa23c2fbfe7f2ebeeba1175",
+        "version": "24b9d37b8e3bddbdc46a78e66c2b587f428bf9e5caa23c2fbfe7f2ebeeba1175"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-23T16:14:54.257617+08:00"
+  "last_updated": "2026-12-23T18:11:19.912365+08:00"
 }
