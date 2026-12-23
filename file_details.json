@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-23T18:11:19.912365+08:00",
+        "last_updated": "2026-12-23T20:15:43.332363+08:00",
         "name": "announcements.json",
-        "sha256": "cd770d421de95511b7593c629cb468afb2bcbb09b6f6357505cf1755200e7f1a",
-        "version": "cd770d421de95511b7593c629cb468afb2bcbb09b6f6357505cf1755200e7f1a"
+        "sha256": "363e84f363e1222c1b6227ff3d67ed7d482b0c67214a5c1ecf584067703d7495",
+        "version": "363e84f363e1222c1b6227ff3d67ed7d482b0c67214a5c1ecf584067703d7495"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -532,10 +532,10 @@
         "version": "ce0fb1be90105c20d3d74ceb608562d513840ed45d123b76764d5376edbb17c3"
       },
       {
-        "last_updated": "2026-12-23T10:15:00.567203+08:00",
+        "last_updated": "2026-12-23T20:15:43.332363+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "bc5583272f795233e8d5bdaf72bc4f4961ff681cb0c5ae0018f85ecdac0d7caa",
-        "version": "bc5583272f795233e8d5bdaf72bc4f4961ff681cb0c5ae0018f85ecdac0d7caa"
+        "sha256": "c6100a0a5e9b443bd086a2dc1d02e0a997e777d788dba83bc847d1f5bd124380",
+        "version": "c6100a0a5e9b443bd086a2dc1d02e0a997e777d788dba83bc847d1f5bd124380"
       },
       {
         "last_updated": "2026-11-30T12:16:30.480756+08:00",
@@ -2080,10 +2080,10 @@
         "version": "14bcd91ad7373542b970864927659e9514413859ec8aa1950e9bbd4142432e31"
       },
       {
-        "last_updated": "2026-12-22T12:13:09.150332+08:00",
+        "last_updated": "2026-12-23T20:15:43.332363+08:00",
         "name": "轉知訊息_zh-tw.json",
-        "sha256": "483d32b1994b4f63fe66cf945a9088fb4f5bc7a4f3e51f3f06ecef9961954722",
-        "version": "483d32b1994b4f63fe66cf945a9088fb4f5bc7a4f3e51f3f06ecef9961954722"
+        "sha256": "cea4739ae3f2571e6dda1980e4d4290567e798544d866561e63fd5db59c99186",
+        "version": "cea4739ae3f2571e6dda1980e4d4290567e798544d866561e63fd5db59c99186"
       }
     ],
     "announcements/竹師教育學院數理教育研究所": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-23T18:11:19.912365+08:00"
+  "last_updated": "2026-12-23T20:15:43.332363+08:00"
 }
