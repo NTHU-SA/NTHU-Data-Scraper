@@ -1578,7 +1578,7 @@
     "enrollment_after_withdrawal": null,
     "reserved_for_freshmen": 0,
     "is_cancelled": false,
-    "language_code": "zh",
+    "language_code": "en",
     "lecturers": [
       {
         "name_zh": "賴婉琪",
@@ -15603,7 +15603,7 @@
   },
   {
     "id": "11520CL  336400",
-    "chinese_title": "中國文典文學中的動物與人",
+    "chinese_title": "中國古典文學中的動物與人",
     "english_title": "Animals and Humans in Classical Chinese Literature",
     "note": "古典文學類選修課程。",
     "limit_note": "",
@@ -41178,7 +41178,7 @@
     "id": "11520ESS 227000",
     "chinese_title": "邏輯設計",
     "english_title": "Logic Design",
-    "note": "授課教師：盧緯",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -41203,8 +41203,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "盧緯",
+        "name_en": "LU WEI"
       }
     ],
     "meetings": [
@@ -43238,12 +43238,12 @@
     ],
     "meetings": [
       {
-        "classroom": "ESS工科 504",
-        "time": "F5F6F7",
+        "classroom": "ESS工科 502",
+        "time": "M5M6M7",
         "time_codes": [
-          "F5",
-          "F6",
-          "F7"
+          "M5",
+          "M6",
+          "M7"
         ]
       }
     ],
@@ -54048,6 +54048,55 @@
     "parsing_issues": []
   },
   {
+    "id": "11520GE  146400",
+    "chinese_title": "心理治療視角下的心靈地圖",
+    "english_title": "A Map of the Psyche from the Perspective of Psychotherapy",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "*1",
+    "ge_category": "社會科學領域 Elective GE course: Social Sciences",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "GE",
+    "course_number": "146400",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 2,
+    "capacity": 48,
+    "capacity_unlimited": false,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "張歆昀",
+        "name_en": "CHANG, HSIN-YUN"
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "EDU教  101",
+        "time": "W3W4",
+        "time_codes": [
+          "W3",
+          "W4"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
     "id": "11520GE  147400",
     "chinese_title": "兒童雙語播客協作：具在地視野的教學設計",
     "english_title": "Kid Bilingual Podcast Production: Instructional Design (ID) with Local Perspectives",
@@ -54343,6 +54392,46 @@
     ],
     "curriculum_requirements": [],
     "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520GE  154200",
+    "chinese_title": "系統思維與統計應用",
+    "english_title": "System thinking and Statistics application",
+    "note": "上課教室預計為計中電腦教室",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "*1",
+    "ge_category": "自然科學領域 Elective GE course: Natural Sciences",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "GE",
+    "course_number": "154200",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": 40,
+    "capacity_unlimited": false,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "桑慧敏",
+        "name_en": "SONG, WHEYMING"
+      }
+    ],
+    "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [],
+    "prerequisite_text": "擋修對象 : 全校 先修科目 : 未修過系統思維學統計 上述條件一定要有，則不擋修。",
     "parsing_issues": []
   },
   {
@@ -73735,7 +73824,7 @@
   {
     "id": "11520ISS 200100",
     "chinese_title": "數位轉型與資料分析基礎(磨課師)",
-    "english_title": "Fundamentals of Digital Transformation and Data Analytics",
+    "english_title": "Fundamentals of Digital Transformation and Data Analytics(MOOC)",
     "note": "選課及修課注意事項請詳閱https://reurl.cc/5Vra96",
     "limit_note": "",
     "object": "",
@@ -73783,7 +73872,7 @@
   {
     "id": "11520ISS 200200",
     "chinese_title": "商業分析資料科學：計算入門(磨課師)",
-    "english_title": "Data Science for Business Analytics: Introduction to Computing",
+    "english_title": "Data Science for Business Analytics: Introduction to Computing(MOOC)",
     "note": "選課及修課注意事項請詳閱https://reurl.cc/5Vra96",
     "limit_note": "",
     "object": "",
@@ -78663,7 +78752,7 @@
     "chinese_title": "現代水墨創作二",
     "english_title": "Modern Chinese Ink Painting II",
     "note": "創作組專業選修",
-    "limit_note": "【上學期原修現代水墨創作一JAD 429400(簡佑任老師)同學選課優先,第3次選課起開放】",
+    "limit_note": "【上學期原修現代水墨創作一JAD 429400(胡以誠老師)同學選課優先,第3次選課起開放】",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -82242,7 +82331,16 @@
         "name_en": null
       }
     ],
-    "meetings": [],
+    "meetings": [
+      {
+        "classroom": "NANDB南6B405",
+        "time": "S5S6",
+        "time_codes": [
+          "S5",
+          "S6"
+        ]
+      }
+    ],
     "expertises": [],
     "programs": [],
     "curriculum_requirements": [
@@ -84732,7 +84830,7 @@
     "course_level_code": null,
     "course_level": null,
     "remote_teaching": null,
-    "credits": 4,
+    "credits": 1,
     "capacity": null,
     "capacity_unlimited": true,
     "enrolled_count": null,
@@ -102219,7 +102317,7 @@
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
     "reserved_for_freshmen": 0,
-    "is_cancelled": false,
+    "is_cancelled": true,
     "language_code": "zh",
     "lecturers": [
       {
@@ -117033,7 +117131,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 42,
+    "capacity": 43,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -118571,7 +118669,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 42,
+    "capacity": 43,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -120076,7 +120174,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 42,
+    "capacity": 43,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -121196,7 +121294,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 42,
+    "capacity": 43,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -122155,7 +122253,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 42,
+    "capacity": 43,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -122705,7 +122803,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 2,
-    "capacity": 70,
+    "capacity": 50,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -128091,7 +128189,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "500100",
@@ -128154,7 +128252,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "501600",
@@ -128216,7 +128314,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503100",
@@ -128274,7 +128372,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503200",
@@ -128329,7 +128427,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503500",
@@ -128382,7 +128480,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503700",
@@ -128449,7 +128547,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503800",
@@ -128503,7 +128601,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "503900",
@@ -128556,7 +128654,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "504000",
@@ -128610,7 +128708,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "504100",
@@ -128664,7 +128762,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "552600",
@@ -128717,7 +128815,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "554200",
@@ -128771,7 +128869,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "556100",
@@ -128825,7 +128923,7 @@
     "object": "",
     "ge_type": "",
     "ge_category": "",
-    "no_extra_selection": "",
+    "no_extra_selection": "《不接受加簽 No extra selection》",
     "semester_code": "11520",
     "department_code": "MBA",
     "course_number": "559300",
@@ -133081,7 +133179,7 @@
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
     "reserved_for_freshmen": 0,
-    "is_cancelled": false,
+    "is_cancelled": true,
     "language_code": "zh",
     "lecturers": [
       {
@@ -152951,7 +153049,7 @@
     "id": "11520PME 635000",
     "chinese_title": "有限單元法之應用",
     "english_title": "Applications of Finite Element Method",
-    "note": "教師:李銘孝老師",
+    "note": "",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -152976,8 +153074,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "李銘孝",
+        "name_en": "LEE, MING-HSIAO"
       }
     ],
     "meetings": [
@@ -153676,7 +153774,7 @@
     "id": "11520QF  314101",
     "chinese_title": "衍生性商品訂價",
     "english_title": "Derivatives Pricing",
-    "note": "",
+    "note": "教師:鍾經樊教授",
     "limit_note": "計財系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -153982,7 +154080,7 @@
     "id": "11520QF  322000",
     "chinese_title": "金融大數據",
     "english_title": "Financial Big Data Analysis",
-    "note": "",
+    "note": "教師:鍾經樊教授",
     "limit_note": "計財系優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -155775,8 +155873,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "胡幼圃",
+        "name_en": "OLIVER YOA –PU HU"
       }
     ],
     "meetings": [
