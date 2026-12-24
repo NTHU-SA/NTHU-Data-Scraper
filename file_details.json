@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-24T14:18:29.884908+08:00",
+        "last_updated": "2026-12-24T16:14:46.528866+08:00",
         "name": "announcements.json",
-        "sha256": "77b300d79847d36937bcae369ad8350b045e43cb2064773e5556494009704daa",
-        "version": "77b300d79847d36937bcae369ad8350b045e43cb2064773e5556494009704daa"
+        "sha256": "e53916ec1239306cb1934d4f22ecfa46879e6277ef8fe6835847f05c9de99917",
+        "version": "e53916ec1239306cb1934d4f22ecfa46879e6277ef8fe6835847f05c9de99917"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -454,10 +454,10 @@
         "version": "28224d58ec632a42cccb14a1fd853ed1fd984a575650afc309a669ecd6529660"
       },
       {
-        "last_updated": "2026-12-23T12:13:11.017593+08:00",
+        "last_updated": "2026-12-24T16:14:46.528866+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "9edc34bbdbc9494759c50fab172e602b4b0092a8ded2ca869f3aaf1890044013",
-        "version": "9edc34bbdbc9494759c50fab172e602b4b0092a8ded2ca869f3aaf1890044013"
+        "sha256": "47e1f851c1ba504f676f4c88c2837c1849fa6d43dcb53d6b8ed78313d8adb97d",
+        "version": "47e1f851c1ba504f676f4c88c2837c1849fa6d43dcb53d6b8ed78313d8adb97d"
       }
     ],
     "announcements/學務處生活輔導組(水木生活中心2樓)": [
@@ -818,10 +818,10 @@
     ],
     "announcements/師資培育中心華德福教育中心": [
       {
-        "last_updated": "2026-12-18T16:14:24.040872+08:00",
+        "last_updated": "2026-12-24T16:14:46.528866+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "44c1c4d3c8240ebbb722486306bfd9da090e2cd1d0ec70b99e418575356f2208",
-        "version": "44c1c4d3c8240ebbb722486306bfd9da090e2cd1d0ec70b99e418575356f2208"
+        "sha256": "70875bb382d469c68da1991e445342dbe57e21db125870356457b8685a76c073",
+        "version": "70875bb382d469c68da1991e445342dbe57e21db125870356457b8685a76c073"
       }
     ],
     "announcements/教務處": [
@@ -1074,10 +1074,10 @@
         "version": "24fef92bf18f9f15515c518f5ad512febbb63da5ff04d878e9d0086bb15f612d"
       },
       {
-        "last_updated": "2026-12-24T10:14:58.166136+08:00",
+        "last_updated": "2026-12-24T16:14:46.528866+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "70cf0d1bc1b6c6746446465be6b951cccc780c32ee6888414972cae7059757fd",
-        "version": "70cf0d1bc1b6c6746446465be6b951cccc780c32ee6888414972cae7059757fd"
+        "sha256": "9d18f59acbbd8ba8e2b605dd542d62b6245f2943d71ecbae68e274e23ea08c48",
+        "version": "9d18f59acbbd8ba8e2b605dd542d62b6245f2943d71ecbae68e274e23ea08c48"
       },
       {
         "last_updated": "2026-11-05T10:17:23.833990+08:00",
@@ -1836,10 +1836,10 @@
     ],
     "announcements/科技管理學院安富金融工程研究中心": [
       {
-        "last_updated": "2026-11-26T20:17:13.791154+08:00",
+        "last_updated": "2026-12-24T16:14:46.528866+08:00",
         "name": "中心消息 News_zh-tw.json",
-        "sha256": "b20a71fd9f5b57b088dc746d6b34421ba84735a3edc75d3883518559595cc557",
-        "version": "b20a71fd9f5b57b088dc746d6b34421ba84735a3edc75d3883518559595cc557"
+        "sha256": "10416489ef186952672ef906a7fb1cbf65d99ea749806ccb6b2c530a78ffd36d",
+        "version": "10416489ef186952672ef906a7fb1cbf65d99ea749806ccb6b2c530a78ffd36d"
       }
     ],
     "announcements/秘書處性別平等教育委員會": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T14:18:29.884908+08:00"
+  "last_updated": "2026-12-24T16:14:46.528866+08:00"
 }
