@@ -1,6 +1,20 @@
 {
     "news": [
         {
+            "guid": "2104",
+            "category": "電子資源",
+            "title": "【電子資源】CNKI中國知網(臺灣站點)12/24(四)16:00至12/28(一)12:00暫停服務",
+            "link": null,
+            "pubDate": "Thu, 24 Dec 2026 08:58:41 +0800",
+            "description": "CNKI中國知網(臺灣站點)配合施工停機。暫停服務期間，請至CNKI中國知網(國際站點)查詢。\n🗓️暫停服務時間：2026年12月24日(四)16:00至2026年12月28日(一)12:00\n🚫暫停服務範圍：CNKI中國知網(臺灣站點)系列資料庫\n🖥️CNKI中國知網(國際站點)網址：https://oversea.cnki.net/tra/",
+            "author": "shchang@lib.nthu.edu.tw (NTHU Library 學研組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/19/20261224_LRS_CNKI.jpg",
+                "title": "【電子資源】CNKI中國知網(臺灣站點)12/24(四)16:00至12/28(一)12:00暫停服務",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
+        {
             "guid": "2103",
             "category": "服務消息",
             "title": "【服務公告】2027/1/1(五)至1/3(日)總圖書館及各分館服務調整公告",
@@ -618,6 +632,20 @@
         }
     ],
     "eresources": [
+        {
+            "guid": "2104",
+            "category": "電子資源",
+            "title": "【電子資源】CNKI中國知網(臺灣站點)12/24(四)16:00至12/28(一)12:00暫停服務",
+            "link": null,
+            "pubDate": "Thu, 24 Dec 2026 08:58:41 +0800",
+            "description": "CNKI中國知網(臺灣站點)配合施工停機。暫停服務期間，請至CNKI中國知網(國際站點)查詢。\n🗓️暫停服務時間：2026年12月24日(四)16:00至2026年12月28日(一)12:00\n🚫暫停服務範圍：CNKI中國知網(臺灣站點)系列資料庫\n🖥️CNKI中國知網(國際站點)網址：https://oversea.cnki.net/tra/",
+            "author": "shchang@lib.nthu.edu.tw (NTHU Library 學研組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/19/20261224_LRS_CNKI.jpg",
+                "title": "【電子資源】CNKI中國知網(臺灣站點)12/24(四)16:00至12/28(一)12:00暫停服務",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
         {
             "guid": "2100",
             "category": "電子資源",
