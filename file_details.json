@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-23T22:11:10.610481+08:00",
+        "last_updated": "2026-12-24T08:27:09.278606+08:00",
         "name": "announcements.json",
-        "sha256": "7110169b1f50dadd89680b8b1698515827ca470884bf1cc10f872a5e961108ba",
-        "version": "7110169b1f50dadd89680b8b1698515827ca470884bf1cc10f872a5e961108ba"
+        "sha256": "e3d725357ade38e182c53b89560f76749a3717f3d17f85b3e0b0caf97ef523be",
+        "version": "e3d725357ade38e182c53b89560f76749a3717f3d17f85b3e0b0caf97ef523be"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1210,10 +1210,10 @@
         "version": "3573389ab6cc64e669f511774e43b5ef7cc43d613bc592fd2308a135dd79a447"
       },
       {
-        "last_updated": "2026-12-23T08:27:04.530984+08:00",
+        "last_updated": "2026-12-24T08:27:09.278606+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "eac4a90186c7887dceaf84feadd6ce6883bafc1bb39a62ff47ec4da220a3bb3f",
-        "version": "eac4a90186c7887dceaf84feadd6ce6883bafc1bb39a62ff47ec4da220a3bb3f"
+        "sha256": "1f83573062c34bf8b9efb61ba9ecea4be202b6d35584198f0e49ef71658a2a47",
+        "version": "1f83573062c34bf8b9efb61ba9ecea4be202b6d35584198f0e49ef71658a2a47"
       },
       {
         "last_updated": "2026-11-25T08:31:03.956536+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T06:10:40.132425+08:00"
+  "last_updated": "2026-12-24T08:27:09.278606+08:00"
 }
