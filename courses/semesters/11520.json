@@ -7250,7 +7250,7 @@
         ],
         "meetings": [
             {
-                "classroom": "LS II生二 209",
+                "classroom": "CHE化工 209",
                 "time": "M7M8M9",
                 "time_codes": [
                     "M7",
@@ -15091,7 +15091,9 @@
                 "type": "第二專長"
             }
         ],
-        "programs": [],
+        "programs": [
+            "(跨領域)藝術學分學程"
+        ],
         "curriculum_requirements": [
             {
                 "target": "中文系114B",
@@ -22882,7 +22884,7 @@
         "chinese_title": "超大型積體電路系統設計",
         "english_title": "VLSI System Design",
         "note": "原則授課150分鐘，餘時彈性運用。未完成加簽登記不予加簽: https://reurl.cc/Z8Ykzp(2027/2/14前)",
-        "limit_note": "資工系大學部優先，第3次選課起開放全校修習",
+        "limit_note": "",
         "object": "",
         "ge_type": "",
         "ge_category": "",
@@ -44352,7 +44354,7 @@
         ],
         "meetings": [
             {
-                "classroom": "GEN II綜二201",
+                "classroom": "EDU教  312",
                 "time": "W3W4",
                 "time_codes": [
                     "W3",
@@ -44497,7 +44499,16 @@
                 "name_en": "LIU, WEN-REN"
             }
         ],
-        "meetings": [],
+        "meetings": [
+            {
+                "classroom": "GEN II綜二204",
+                "time": "M3M4",
+                "time_codes": [
+                    "M3",
+                    "M4"
+                ]
+            }
+        ],
         "expertises": [],
         "programs": [],
         "curriculum_requirements": [],
@@ -44537,7 +44548,16 @@
                 "name_en": "KWONG, YUET MAN"
             }
         ],
-        "meetings": [],
+        "meetings": [
+            {
+                "classroom": "EDU教  315",
+                "time": "W3W4",
+                "time_codes": [
+                    "W3",
+                    "W4"
+                ]
+            }
+        ],
         "expertises": [],
         "programs": [],
         "curriculum_requirements": [],
@@ -45682,7 +45702,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 3,
-        "capacity": 42,
+        "capacity": 25,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -45698,7 +45718,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C407",
+                "classroom": "HSS人Ｃ513A",
                 "time": "F2F3F4",
                 "time_codes": [
                     "F2",
@@ -45750,7 +45770,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C407",
+                "classroom": "HSS人社C512",
                 "time": "FnF5F6",
                 "time_codes": [
                     "Fn",
@@ -47010,7 +47030,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C511",
+                "classroom": "EDU教  315",
                 "time": "FnF5F6",
                 "time_codes": [
                     "Fn",
@@ -47062,7 +47082,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C511",
+                "classroom": "EDU教  315",
                 "time": "F7F8F9",
                 "time_codes": [
                     "F7",
@@ -48530,12 +48550,12 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C407",
-                "time": "M6M7M8",
+                "classroom": "HSS人社C413",
+                "time": "M7M8M9",
                 "time_codes": [
-                    "M6",
                     "M7",
-                    "M8"
+                    "M8",
+                    "M9"
                 ]
             }
         ],
@@ -49489,7 +49509,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人社C413",
+                "classroom": "HSS人社C412",
                 "time": "M3M4",
                 "time_codes": [
                     "M3",
@@ -49748,7 +49768,7 @@
         ],
         "meetings": [
             {
-                "classroom": "HSS人Ｃ513A",
+                "classroom": "EDU教  102",
                 "time": "T7T8T9",
                 "time_codes": [
                     "T7",
@@ -64145,7 +64165,9 @@
             }
         ],
         "expertises": [],
-        "programs": [],
+        "programs": [
+            "(跨領域)藝術學分學程"
+        ],
         "curriculum_requirements": [
             {
                 "target": "人社院學士班112BA",
@@ -64782,12 +64804,12 @@
         ],
         "meetings": [
             {
-                "classroom": "EDU教  115",
-                "time": "W5W6W7",
+                "classroom": "EDU教  312",
+                "time": "F5F6F7",
                 "time_codes": [
-                    "W5",
-                    "W6",
-                    "W7"
+                    "F5",
+                    "F6",
+                    "F7"
                 ]
             }
         ],
@@ -64821,7 +64843,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 3,
-        "capacity": 70,
+        "capacity": 65,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -64837,12 +64859,12 @@
         ],
         "meetings": [
             {
-                "classroom": "C.L.Liu炯朗128",
-                "time": "F5F6F7",
+                "classroom": "EDU教  115",
+                "time": "W5W6W7",
                 "time_codes": [
-                    "F5",
-                    "F6",
-                    "F7"
+                    "W5",
+                    "W6",
+                    "W7"
                 ]
             }
         ],
@@ -71331,6 +71353,65 @@
             {
                 "target": "光電所115M",
                 "requirement": "必修"
+            }
+        ],
+        "prerequisite_text": "",
+        "parsing_issues": []
+    },
+    {
+        "id": "11520IPT 511000",
+        "chinese_title": "非線性光學",
+        "english_title": "Nonlinear Optics",
+        "note": "",
+        "limit_note": "",
+        "object": "",
+        "ge_type": "",
+        "ge_category": "",
+        "no_extra_selection": "",
+        "semester_code": "11520",
+        "department_code": "IPT",
+        "course_number": "511000",
+        "department_name": null,
+        "college_name": null,
+        "course_level_code": null,
+        "course_level": null,
+        "remote_teaching": null,
+        "credits": 3,
+        "capacity": 22,
+        "capacity_unlimited": false,
+        "enrolled_count": null,
+        "enrollment_after_selection": null,
+        "enrollment_after_withdrawal": null,
+        "reserved_for_freshmen": 0,
+        "is_cancelled": false,
+        "language_code": "en",
+        "lecturers": [
+            {
+                "name_zh": "黃衍介",
+                "name_en": "HUANG, YEN-CHIEH"
+            }
+        ],
+        "meetings": [
+            {
+                "classroom": "DELTA台達208",
+                "time": "W5R3R4",
+                "time_codes": [
+                    "W5",
+                    "R3",
+                    "R4"
+                ]
+            }
+        ],
+        "expertises": [],
+        "programs": [],
+        "curriculum_requirements": [
+            {
+                "target": "光電所115D",
+                "requirement": "選修"
+            },
+            {
+                "target": "光電所115M",
+                "requirement": "選修"
             }
         ],
         "prerequisite_text": "",
@@ -91163,7 +91244,7 @@
         "id": "11520KEL 707002",
         "chinese_title": "國際學術專題研究",
         "english_title": "Special Issues in International Academic Research",
-        "note": "博班屬三組共同選修，碩班屬自由選修(密集授課)",
+        "note": "博班屬三組共同選修，碩班屬自由選修(5/8-9及5/15-16假日密集授課,共16小時)",
         "limit_note": "",
         "object": "",
         "ge_type": "",
@@ -98312,7 +98393,7 @@
         "id": "11520KPC 232500",
         "chinese_title": "心理實驗法",
         "english_title": "Methods of Psychological Experiments",
-        "note": "申請調整課程時間中，加退選請至系統申請加簽並請務必出席第一週課程。",
+        "note": "加退選請至系統申請加簽並請務必出席第一週課程。",
         "limit_note": "限心諮系大學部2年級3年級4年級",
         "object": "",
         "ge_type": "",
@@ -98341,7 +98422,17 @@
                 "name_en": "YAO, ZAI-FU"
             }
         ],
-        "meetings": [],
+        "meetings": [
+            {
+                "classroom": "COE教院125",
+                "time": "R7R8R9",
+                "time_codes": [
+                    "R7",
+                    "R8",
+                    "R9"
+                ]
+            }
+        ],
         "expertises": [
             {
                 "name": "心理學",
@@ -107183,7 +107274,7 @@
         "enrollment_after_selection": null,
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
-        "is_cancelled": false,
+        "is_cancelled": true,
         "language_code": "zh",
         "lecturers": [
             {
@@ -160863,7 +160954,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 2,
-        "capacity": 40,
+        "capacity": 30,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -161116,7 +161207,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 2,
-        "capacity": 40,
+        "capacity": 30,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,

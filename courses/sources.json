@@ -139,17 +139,17 @@
             "id": "latest",
             "url": "https://www.ccxp.nthu.edu.tw/ccxp/INQUIRE/JH/OPENDATA/open_course_data.json",
             "path": "raw/latest.json",
-            "sha256": "1ed679744fa66711d13f130415d93519ea98ad311e76155b791e757253228a08",
+            "sha256": "11b4a39bcb6fec45ec459bbeb10de0255f12e25b4c7a0243f808e82d9fa497e0",
             "format": "json",
             "sheets": [],
             "supplemental_sheets": [],
-            "records": 2956,
+            "records": 2957,
             "semesters": [
                 "11520"
             ],
             "converted": {
                 "path": "raw/converted/latest.json",
-                "sha256": "0a3e7fd7440db17e2838cd513807f12b4ee606bbdb7be11aa01cdc88cee3529e",
+                "sha256": "2a8d42ccda0f209d3556f7be094fdf8f0dc92d87bd9701effefc4e3722b4f97c",
                 "schema_version": 1
             }
         },
@@ -223,8 +223,8 @@
         "11520"
     ],
     "missing_regular_semesters": [],
-    "normalized_records": 43699,
+    "normalized_records": 43700,
     "retained_records": 2896,
-    "published_records": 46595,
+    "published_records": 46596,
     "parsing_issue_records": 13
 }
