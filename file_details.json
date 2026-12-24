@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-24T16:14:46.528866+08:00",
+        "last_updated": "2026-12-25T00:12:02.873761+08:00",
         "name": "announcements.json",
-        "sha256": "e53916ec1239306cb1934d4f22ecfa46879e6277ef8fe6835847f05c9de99917",
-        "version": "e53916ec1239306cb1934d4f22ecfa46879e6277ef8fe6835847f05c9de99917"
+        "sha256": "155349e7c378f89f15404317af4dbed75676012d1c1e50b136ce5549c5fd95aa",
+        "version": "155349e7c378f89f15404317af4dbed75676012d1c1e50b136ce5549c5fd95aa"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -378,10 +378,10 @@
     ],
     "announcements/學務處": [
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-25T00:12:02.873761+08:00",
         "name": "News_en.json",
-        "sha256": "ae9374beee5637462230a12675029baae6ca706e897fcc59987472b421e7a9f5",
-        "version": "ae9374beee5637462230a12675029baae6ca706e897fcc59987472b421e7a9f5"
+        "sha256": "79fd099a30e7bb260a9df7bfcc76e0b0df70534c05791542250fe848a43028ef",
+        "version": "79fd099a30e7bb260a9df7bfcc76e0b0df70534c05791542250fe848a43028ef"
       },
       {
         "last_updated": "2026-12-15T00:15:23.697049+08:00",
@@ -1454,10 +1454,10 @@
         "version": "e945005c0ffa2cdc037891b3c8900c522fcfc73cb406106003455601e066e409"
       },
       {
-        "last_updated": "2026-12-22T12:13:09.150332+08:00",
+        "last_updated": "2026-12-25T00:12:02.873761+08:00",
         "name": "系辦公告_zh-tw.json",
-        "sha256": "363547d7e278441e51c9938e45eb36e69c1aa89ff176cf9f0aad91aabdbb53cb",
-        "version": "363547d7e278441e51c9938e45eb36e69c1aa89ff176cf9f0aad91aabdbb53cb"
+        "sha256": "45c601addcef637dc0fb9123bd688420406de90778fade11fec38febdeae4115",
+        "version": "45c601addcef637dc0fb9123bd688420406de90778fade11fec38febdeae4115"
       }
     ],
     "announcements/環境保護暨安全衛生中心": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-24T16:14:46.528866+08:00"
+  "last_updated": "2026-12-25T00:12:02.873761+08:00"
 }
