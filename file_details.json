@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-26T00:11:57.486390+08:00",
+        "last_updated": "2026-12-26T10:14:49.503715+08:00",
         "name": "announcements.json",
-        "sha256": "bd7c0eed2efac50e7f56cdf58998c10011e03db6e6d5633a59e37544d29aa629",
-        "version": "bd7c0eed2efac50e7f56cdf58998c10011e03db6e6d5633a59e37544d29aa629"
+        "sha256": "79033f1a4cbc20f967f14ddbf4a6ddda71c0bbfeda440c23ce11da06e6ca6b2c",
+        "version": "79033f1a4cbc20f967f14ddbf4a6ddda71c0bbfeda440c23ce11da06e6ca6b2c"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -858,10 +858,10 @@
         "version": "cc829617c45f1a867bc7dc20180faf8a16a3355afadab318dd5029dd3be80a84"
       },
       {
-        "last_updated": "2026-12-24T10:14:58.166136+08:00",
+        "last_updated": "2026-12-26T10:14:49.503715+08:00",
         "name": "碩士專班最新公告_zh-tw.json",
-        "sha256": "c2d6dcd37f5decef775e9d50d48b7bfe4974c3f3dba559e35c7928e15ebd710b",
-        "version": "c2d6dcd37f5decef775e9d50d48b7bfe4974c3f3dba559e35c7928e15ebd710b"
+        "sha256": "40d84ee80bea6f5afd5e6ed63d81b42597ab70ac3c0805a83a515f37e244005b",
+        "version": "40d84ee80bea6f5afd5e6ed63d81b42597ab70ac3c0805a83a515f37e244005b"
       },
       {
         "last_updated": "2026-12-23T16:14:54.257617+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-26T00:11:57.486390+08:00"
+  "last_updated": "2026-12-26T10:14:49.503715+08:00"
 }
