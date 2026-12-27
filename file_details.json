@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-27T00:10:48.681390+08:00",
+        "last_updated": "2026-12-27T22:09:41.315066+08:00",
         "name": "announcements.json",
-        "sha256": "4337cd23c65a62ff4a4311b640b715126b669e56093a3291db2327436be8efaf",
-        "version": "4337cd23c65a62ff4a4311b640b715126b669e56093a3291db2327436be8efaf"
+        "sha256": "c4e43f146e75cb8833ce4381b12863eec555b285a34e2c78e56386af92afeb02",
+        "version": "c4e43f146e75cb8833ce4381b12863eec555b285a34e2c78e56386af92afeb02"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1068,10 +1068,10 @@
         "version": "5caeca63e7adb4333da7dc972c25608de8bd4a5b07c9bdba214ce47b8baa6c87"
       },
       {
-        "last_updated": "2026-11-05T10:17:23.833990+08:00",
+        "last_updated": "2026-12-27T22:09:41.315066+08:00",
         "name": "Upcoming Important Dates_en.json",
-        "sha256": "24fef92bf18f9f15515c518f5ad512febbb63da5ff04d878e9d0086bb15f612d",
-        "version": "24fef92bf18f9f15515c518f5ad512febbb63da5ff04d878e9d0086bb15f612d"
+        "sha256": "f7ed8a8d54e7c830e9f93265271e87b6aa35c18bd3b1e1cd9bda0b2d539b7236",
+        "version": "f7ed8a8d54e7c830e9f93265271e87b6aa35c18bd3b1e1cd9bda0b2d539b7236"
       },
       {
         "last_updated": "2026-12-24T16:14:46.528866+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T00:10:48.681390+08:00"
+  "last_updated": "2026-12-27T22:09:41.315066+08:00"
 }
