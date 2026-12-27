@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-27T22:09:41.315066+08:00",
+        "last_updated": "2026-12-28T00:11:08.287207+08:00",
         "name": "announcements.json",
-        "sha256": "c4e43f146e75cb8833ce4381b12863eec555b285a34e2c78e56386af92afeb02",
-        "version": "c4e43f146e75cb8833ce4381b12863eec555b285a34e2c78e56386af92afeb02"
+        "sha256": "db9ad10a13e5c5fd521c25d4e8ddbb592042de1f5659862bf7e8b038c49b211d",
+        "version": "db9ad10a13e5c5fd521c25d4e8ddbb592042de1f5659862bf7e8b038c49b211d"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1222,10 +1222,10 @@
         "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
       },
       {
-        "last_updated": "2026-12-24T10:14:58.166136+08:00",
+        "last_updated": "2026-12-28T00:11:08.287207+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "b9655c6d282d8608e5b9f7d6b3f415372328f978c5d780128c55a5e44e6b2864",
-        "version": "b9655c6d282d8608e5b9f7d6b3f415372328f978c5d780128c55a5e44e6b2864"
+        "sha256": "a95dd3b4f667e59bb282538e59b9ceeb6f2746857c08d654a9301722fd409c34",
+        "version": "a95dd3b4f667e59bb282538e59b9ceeb6f2746857c08d654a9301722fd409c34"
       },
       {
         "last_updated": "2026-12-24T14:18:29.884908+08:00",
@@ -2036,10 +2036,10 @@
         "version": "1643d03f8967501186a1fcce75f1448b2280b416d7e15f9aef3a9d2ca7348a96"
       },
       {
-        "last_updated": "2026-12-21T12:14:11.115891+08:00",
+        "last_updated": "2026-12-28T00:11:08.287207+08:00",
         "name": "系務公告_zh-tw.json",
-        "sha256": "5879dfb0396797d191a014a406840fed492e77c2d6a8c4b5bf31f8e122df4569",
-        "version": "5879dfb0396797d191a014a406840fed492e77c2d6a8c4b5bf31f8e122df4569"
+        "sha256": "ea780240babb556549670db36fa4884ec1323c2d5b61ad86cca967705fdf92da",
+        "version": "ea780240babb556549670db36fa4884ec1323c2d5b61ad86cca967705fdf92da"
       },
       {
         "last_updated": "2026-11-27T12:14:26.693516+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-27T22:09:41.315066+08:00"
+  "last_updated": "2026-12-28T00:11:08.287207+08:00"
 }
