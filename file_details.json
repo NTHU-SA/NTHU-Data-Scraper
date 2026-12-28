@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "announcements.json",
-        "sha256": "6ddeca5953534048d50590f624bcb8dce1763fa04eb34f2d8b594cb026947763",
-        "version": "6ddeca5953534048d50590f624bcb8dce1763fa04eb34f2d8b594cb026947763"
+        "sha256": "c7487426907beab5057b1427e8a5c91530aa5dc73e13a74fad44b66b3656deac",
+        "version": "c7487426907beab5057b1427e8a5c91530aa5dc73e13a74fad44b66b3656deac"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "dining.json",
-        "sha256": "1b3a0ad5c165350f180c4f9e0d349f402ea253b3da4bd59913c9f23d359c98de",
-        "version": "1b3a0ad5c165350f180c4f9e0d349f402ea253b3da4bd59913c9f23d359c98de"
+        "sha256": "b212cf34b00e479575abcce3ef83ebf93d43d359a1527ad2dc08346456733547",
+        "version": "b212cf34b00e479575abcce3ef83ebf93d43d359a1527ad2dc08346456733547"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -1222,16 +1222,16 @@
         "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "89f0645ed56d5aba1a2fd91f01cfd6b03dc47777186205a621d67d1b40acdd33",
-        "version": "89f0645ed56d5aba1a2fd91f01cfd6b03dc47777186205a621d67d1b40acdd33"
+        "sha256": "9d54898c796fb74877642038517d3fd99c9f254dbbfd03730cf835460f59b8a9",
+        "version": "9d54898c796fb74877642038517d3fd99c9f254dbbfd03730cf835460f59b8a9"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "cd8439e032b312802350302233fed2785f6caadf0bc3544beeb9feeb3f6425ef",
-        "version": "cd8439e032b312802350302233fed2785f6caadf0bc3544beeb9feeb3f6425ef"
+        "sha256": "935780ef60d6fa32c47c80d6e8e430564d90cba84eda6c020a4d116250742119",
+        "version": "935780ef60d6fa32c47c80d6e8e430564d90cba84eda6c020a4d116250742119"
       },
       {
         "last_updated": "2026-12-28T10:16:48.218343+08:00",
@@ -2348,10 +2348,10 @@
         "version": "fbf2c80f8e769c904bdac26071ef484a2c999a3d5230fa670771e3f89aff93a8"
       },
       {
-        "last_updated": "2026-12-23T16:14:54.257617+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "cf73ac3691c4ad4a162f77871d8fe6ad3211e8ce0695981d93d9f0b6a9a69f0e",
-        "version": "cf73ac3691c4ad4a162f77871d8fe6ad3211e8ce0695981d93d9f0b6a9a69f0e"
+        "sha256": "ec702c7fa4788b84fe9253c946e32a6732e2283f097f434528a44b67f988b8c0",
+        "version": "ec702c7fa4788b84fe9253c946e32a6732e2283f097f434528a44b67f988b8c0"
       }
     ],
     "announcements/總務處南大校區 總務行政組": [
@@ -2414,10 +2414,10 @@
     ],
     "announcements/總務處經營管理組": [
       {
-        "last_updated": "2026-09-27T22:24:37.491896+08:00",
+        "last_updated": "2026-12-28T14:26:26.801077+08:00",
         "name": "招待所公告_zh-tw.json",
-        "sha256": "d4763a0029059b0ce887bcca665ff37078374f86b2db1bad94268f0aa8b4495d",
-        "version": "d4763a0029059b0ce887bcca665ff37078374f86b2db1bad94268f0aa8b4495d"
+        "sha256": "deca8d518ebe8ed0f0576a80e3cac9716b44741e82e1180970a7b55ca7705d2e",
+        "version": "deca8d518ebe8ed0f0576a80e3cac9716b44741e82e1180970a7b55ca7705d2e"
       },
       {
         "last_updated": "2026-11-23T10:18:45.596564+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T12:15:22.520764+08:00"
+  "last_updated": "2026-12-28T14:26:26.801077+08:00"
 }
