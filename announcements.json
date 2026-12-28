@@ -542,6 +542,11 @@
                 "date": "2026-11-10"
             },
             {
+                "title": "116學年度碩士班甄試第7次備取遞補名單(含報到須知)",
+                "link": "https://adms.site.nthu.edu.tw/p/406-1207-321504,r323.php?Lang=zh-tw",
+                "date": "2026-12-28"
+            },
+            {
                 "title": "116學年度碩士班甄試台北政經學院政治經濟碩士班錄取名單",
                 "link": "https://adms.site.nthu.edu.tw/p/406-1207-321415,r323.php?Lang=zh-tw",
                 "date": "2026-12-23"
@@ -630,11 +635,6 @@
                 "title": "116學年度碩、博士班甄試核定報名人數統計表",
                 "link": "https://adms.site.nthu.edu.tw/p/406-1207-316267,r323.php?Lang=zh-tw",
                 "date": "2026-10-22"
-            },
-            {
-                "title": "116學年度碩、博士班甄試 招生公告(含簡章下載)",
-                "link": "https://adms.site.nthu.edu.tw/p/406-1207-314011,r323.php?Lang=zh-tw",
-                "date": "2026-09-16"
             }
         ]
     },
@@ -889,12 +889,7 @@
         "department": "總務處事務組",
         "articles": [
             {
-                "title": "行憲紀念日連假12/25(五)~12/27(日)校園公車及南大校區區間車停駛",
-                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-321236,r1065.php?Lang=zh-tw",
-                "date": "2026-12-17"
-            },
-            {
-                "title": "115/12/28(一)~115/2/12(五)寒假期間校園公車時刻表",
+                "title": "115/12/28(一)~116/2/12(五)寒假期間校園公車時刻表",
                 "link": "https://affairs.site.nthu.edu.tw/p/406-1165-321247,r1065.php?Lang=zh-tw",
                 "date": "2026-12-17"
             },
@@ -904,19 +899,19 @@
                 "date": "2026-12-17"
             },
             {
+                "title": "校園公車服務意見調查表",
+                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-275753,r1065.php?Lang=zh-tw",
+                "date": "2024-09-27"
+            },
+            {
+                "title": "二校區區間車服務意見調查表",
+                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-275754,r1065.php?Lang=zh-tw",
+                "date": "2024-09-27"
+            },
+            {
                 "title": "南門停車場/竹師教育學院大樓站牌遷移公告(自115/11/6起)",
                 "link": "https://affairs.site.nthu.edu.tw/p/406-1165-317248,r1065.php?Lang=zh-tw",
                 "date": "2026-10-30"
-            },
-            {
-                "title": "11/9(一)~12/27(日)南大校區區間車時刻表",
-                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-317481,r1065.php?Lang=zh-tw",
-                "date": "2026-11-04"
-            },
-            {
-                "title": "11/9(一)~12/26(六)校園公車時刻表",
-                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-317480,r1065.php?Lang=zh-tw",
-                "date": "2026-11-04"
             },
             {
                 "title": "搭乘校巴資訊及維護搭乘秩序宣導",
@@ -929,14 +924,19 @@
                 "date": "2026-09-04"
             },
             {
-                "title": "校園公車服務意見調查表",
-                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-275753,r1065.php?Lang=zh-tw",
-                "date": "2024-09-27"
+                "title": "11/9(一)~12/27(日)南大校區區間車時刻表",
+                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-317481,r1065.php?Lang=zh-tw",
+                "date": "2026-11-04"
             },
             {
-                "title": "二校區區間車服務意見調查表",
-                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-275754,r1065.php?Lang=zh-tw",
-                "date": "2024-09-27"
+                "title": "11/9(一)~12/26(六)校園公車時刻表",
+                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-317480,r1065.php?Lang=zh-tw",
+                "date": "2026-11-04"
+            },
+            {
+                "title": "行憲紀念日連假12/25(五)~12/27(日)校園公車及南大校區區間車停駛",
+                "link": "https://affairs.site.nthu.edu.tw/p/406-1165-321236,r1065.php?Lang=zh-tw",
+                "date": "2026-12-17"
             },
             {
                 "title": "11/11(三)運動會停課一日，調整校園公車及南大校區區間車時刻表",
@@ -1030,7 +1030,7 @@
                 "date": "2026-12-23"
             },
             {
-                "title": "115/12/28(一)~115/2/12(五)寒假期間校園公車時刻表",
+                "title": "115/12/28(一)~116/2/12(五)寒假期間校園公車時刻表",
                 "link": "https://affairs.site.nthu.edu.tw/p/406-1165-321247,r127.php?Lang=zh-tw",
                 "date": "2026-12-17"
             },
@@ -2508,6 +2508,11 @@
         "department": "清華公佈欄",
         "articles": [
             {
+                "title": "【徵才】國立清華大學科技考古與文物鑑定研究中心 誠徵專案組員一名",
+                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-321606,r5075.php?Lang=zh-tw",
+                "date": "2026-12-28"
+            },
+            {
                 "title": "【誠徵】科管院在職專班徵115-2工讀生(2027/2/15~2027/6/6)",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-311992,r5075.php?Lang=zh-tw",
                 "date": "2026-12-28"
@@ -2561,11 +2566,6 @@
                 "title": "【徵才】教育與學習科技學系誠徵專任專案組員(計畫助理)乙名(長聘缺)",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-321281,r5075.php?Lang=zh-tw",
                 "date": "2026-12-18"
-            },
-            {
-                "title": "【徵才】趙慧璿老師徵求115(下)「藝術經典：世界的古典音樂與音樂經典」核心通識課程助教1名，徵才訊息請點入閱讀。",
-                "link": "https://bulletin.site.nthu.edu.tw/p/450-1086-321260,c0.php?Lang=zh-tw",
-                "date": "2026-12-17"
             }
         ]
     },
@@ -2575,6 +2575,11 @@
         "language": "zh-tw",
         "department": "清華公佈欄",
         "articles": [
+            {
+                "title": "【徵才】國立清華大學科技考古與文物鑑定研究中心 誠徵專案組員一名",
+                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-321606,r5081.php?Lang=zh-tw",
+                "date": "2026-12-28"
+            },
             {
                 "title": "【誠徵】國立清華大學英語教學精進中心 徵 研究助理一名",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-321592,r5081.php?Lang=zh-tw",
@@ -2629,11 +2634,6 @@
                 "title": "【誠徵】國立清華大學 工業工程與工程管理學系 徵聘專任教師(收件截止日:116/01/31)",
                 "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320768,r5081.php?Lang=zh-tw",
                 "date": "2026-12-12"
-            },
-            {
-                "title": "【徵才】國立清華大學教務處跨領域科學教育中心 誠徵專任研究助理",
-                "link": "https://bulletin.site.nthu.edu.tw/p/406-1086-320647,r5081.php?Lang=zh-tw",
-                "date": "2026-12-10"
             }
         ]
     },
@@ -3876,14 +3876,19 @@
         "department": "師資培育中心",
         "articles": [
             {
+                "title": "12/29加開線上說明會場次-115學年度新竹縣偏鄉課輔計畫師資生招募公告",
+                "link": "https://cfte.site.nthu.edu.tw/p/406-1275-320809,r48.php?Lang=zh-tw",
+                "date": "2026-12-14"
+            },
+            {
+                "title": "🎉 【恭賀】本中心吳聲毅教授榮獲 2026「全球前 1% 學者」殊榮！",
+                "link": "https://cfte.site.nthu.edu.tw/p/406-1275-321599,r48.php?Lang=zh-tw",
+                "date": "2026-12-28"
+            },
+            {
                 "title": "國立清華大學師資生雙語教學實作計劃",
                 "link": "https://cfte.site.nthu.edu.tw/p/406-1275-321407,r48.php?Lang=zh-tw",
                 "date": "2026-12-22"
-            },
-            {
-                "title": "115學年度新竹縣偏鄉課輔計畫師資生招募公告",
-                "link": "https://cfte.site.nthu.edu.tw/p/406-1275-320809,r48.php?Lang=zh-tw",
-                "date": "2026-12-14"
             },
             {
                 "title": "115-2師培中心課程選課解除擋修限制申請，請於12月27日(日)中午12點前完成填寫。",
@@ -3903,11 +3908,6 @@
             {
                 "title": "【教師資格考試】115年度第二次教師資格考試簡章公告",
                 "link": "https://cfte.site.nthu.edu.tw/p/406-1275-319952,r48.php?Lang=zh-tw",
-                "date": "2026-12-03"
-            },
-            {
-                "title": "「期末考請假規範」",
-                "link": "https://cfte.site.nthu.edu.tw/p/406-1275-319883,r48.php?Lang=zh-tw",
                 "date": "2026-12-03"
             },
             {
@@ -10841,6 +10841,11 @@
         "department": "竹師教育學院幼兒教育學系",
         "articles": [
             {
+                "title": "【校外】115學年度「AI數學素養教學新進設計師有獎培育競賽」開放報名（收件至116年1月31日）",
+                "link": "https://gdece.site.nthu.edu.tw/p/406-1587-321593,r10520.php?Lang=zh-tw",
+                "date": ""
+            },
+            {
                 "title": "【校內】生醫學院醫資學程 【形象牆設計競賽】",
                 "link": "https://gdece.site.nthu.edu.tw/p/406-1587-321579,r10520.php?Lang=zh-tw",
                 "date": ""
@@ -10893,11 +10898,6 @@
             {
                 "title": "【校外】國立臺灣師範大學「正音與口語表達師資培訓班」招生",
                 "link": "https://gdece.site.nthu.edu.tw/p/406-1587-318946,r10520.php?Lang=zh-tw",
-                "date": ""
-            },
-            {
-                "title": "【心智中心】心理學實驗程式設計工作坊",
-                "link": "https://gdece.site.nthu.edu.tw/p/406-1587-317813,r10520.php?Lang=zh-tw",
                 "date": ""
             }
         ]

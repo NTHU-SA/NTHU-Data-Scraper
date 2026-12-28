@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "announcements.json",
-        "sha256": "436dad3dbab5c2b85e1f53d13297327fa52a627a33d1836aed9a84b654be65d4",
-        "version": "436dad3dbab5c2b85e1f53d13297327fa52a627a33d1836aed9a84b654be65d4"
+        "sha256": "6ddeca5953534048d50590f624bcb8dce1763fa04eb34f2d8b594cb026947763",
+        "version": "6ddeca5953534048d50590f624bcb8dce1763fa04eb34f2d8b594cb026947763"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "dining.json",
-        "sha256": "f40cd2ae71ea0a93a09e1cc8ef9501d4eaeed886819564e84d9d0c64bc442749",
-        "version": "f40cd2ae71ea0a93a09e1cc8ef9501d4eaeed886819564e84d9d0c64bc442749"
+        "sha256": "1b3a0ad5c165350f180c4f9e0d349f402ea253b3da4bd59913c9f23d359c98de",
+        "version": "1b3a0ad5c165350f180c4f9e0d349f402ea253b3da4bd59913c9f23d359c98de"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -790,10 +790,10 @@
         "version": "c0f95d22ca0bf9fe7048b71e79641b1d2a2e425a8ba10c6844f84f57f93e1ae8"
       },
       {
-        "last_updated": "2026-12-22T12:13:09.150332+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "a832ff8f88fc0dcf6c13413d0ed22ca05ed4cf0992ff8742b59aecb833e0887f",
-        "version": "a832ff8f88fc0dcf6c13413d0ed22ca05ed4cf0992ff8742b59aecb833e0887f"
+        "sha256": "76cf83b5ae8492bfd8c77ca4d9ae1946815b372c986a59372fe2437b46595172",
+        "version": "76cf83b5ae8492bfd8c77ca4d9ae1946815b372c986a59372fe2437b46595172"
       }
     ],
     "announcements/師資培育中心特殊教育中心": [
@@ -864,10 +864,10 @@
         "version": "40d84ee80bea6f5afd5e6ed63d81b42597ab70ac3c0805a83a515f37e244005b"
       },
       {
-        "last_updated": "2026-12-23T16:14:54.257617+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "碩士班最新公告_zh-tw.json",
-        "sha256": "a5f9daa8ab8efa4f75300f775bbd22d15e79ea00b063bc8325231686316264b6",
-        "version": "a5f9daa8ab8efa4f75300f775bbd22d15e79ea00b063bc8325231686316264b6"
+        "sha256": "e7f1e4a95ef1de69cb3754a567a5b25f7d07f6a29675898153a996b16dec5b1c",
+        "version": "e7f1e4a95ef1de69cb3754a567a5b25f7d07f6a29675898153a996b16dec5b1c"
       }
     ],
     "announcements/教務處推廣教育中心": [
@@ -1222,16 +1222,16 @@
         "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "d837cf3b21d0337d5a149666894ae6cd84578a5597f5ec75276da9806db4d763",
-        "version": "d837cf3b21d0337d5a149666894ae6cd84578a5597f5ec75276da9806db4d763"
+        "sha256": "89f0645ed56d5aba1a2fd91f01cfd6b03dc47777186205a621d67d1b40acdd33",
+        "version": "89f0645ed56d5aba1a2fd91f01cfd6b03dc47777186205a621d67d1b40acdd33"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "947d6c1dfcfdd5a041ce87d2a0dab26f405ab4b15351925257474eaf031ddc06",
-        "version": "947d6c1dfcfdd5a041ce87d2a0dab26f405ab4b15351925257474eaf031ddc06"
+        "sha256": "cd8439e032b312802350302233fed2785f6caadf0bc3544beeb9feeb3f6425ef",
+        "version": "cd8439e032b312802350302233fed2785f6caadf0bc3544beeb9feeb3f6425ef"
       },
       {
         "last_updated": "2026-12-28T10:16:48.218343+08:00",
@@ -1984,10 +1984,10 @@
         "version": "6593407676b2aac9660457691148b19168968a10643a94f88aab95f389f8561e"
       },
       {
-        "last_updated": "2026-12-25T16:14:15.220837+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "校內外活動_zh-tw.json",
-        "sha256": "8142b5f35992a613b5e36c460d2df2524db060643809926a8d77b3dd91797a7d",
-        "version": "8142b5f35992a613b5e36c460d2df2524db060643809926a8d77b3dd91797a7d"
+        "sha256": "bd0c6617584f1aa52580e94189f7689232ab203ca903138dbbf2df70d3081a32",
+        "version": "bd0c6617584f1aa52580e94189f7689232ab203ca903138dbbf2df70d3081a32"
       },
       {
         "last_updated": "2026-10-03T02:10:13.241185+08:00",
@@ -2308,10 +2308,10 @@
         "version": "63aaee410887ba50253a3e780658664f2a470001b4e7fceb4cfd917661caa159"
       },
       {
-        "last_updated": "2026-12-23T16:14:54.257617+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "e41581e2c318c8afde88b6f2ca3c8c74eeb1dfecd69a16b2e63c79a61cbc4e3e",
-        "version": "e41581e2c318c8afde88b6f2ca3c8c74eeb1dfecd69a16b2e63c79a61cbc4e3e"
+        "sha256": "97072f6dbb0f6fd8dd503a4ed2170dbd32d045079930ee42013ba655637854ca",
+        "version": "97072f6dbb0f6fd8dd503a4ed2170dbd32d045079930ee42013ba655637854ca"
       },
       {
         "last_updated": "2026-12-17T16:15:01.587612+08:00",
@@ -2320,10 +2320,10 @@
         "version": "e130f4729421a7448abe51db1b23206b03df514c2e20dc31caa22a777c1aae88"
       },
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-28T12:15:22.520764+08:00",
         "name": "校園公車暨巡迴公車公告_zh-tw.json",
-        "sha256": "a4cf5a22028fc6f02a03ea3368f327e0da978169bb2b35589a972a47ca6d62b0",
-        "version": "a4cf5a22028fc6f02a03ea3368f327e0da978169bb2b35589a972a47ca6d62b0"
+        "sha256": "e13d247f33e40232120c7728584a63d9bf8836b1cc1ad5ee49f2f6f6dd52fea1",
+        "version": "e13d247f33e40232120c7728584a63d9bf8836b1cc1ad5ee49f2f6f6dd52fea1"
       }
     ],
     "announcements/總務處保管組": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T10:16:48.218343+08:00"
+  "last_updated": "2026-12-28T12:15:22.520764+08:00"
 }
