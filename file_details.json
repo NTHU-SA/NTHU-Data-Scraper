@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-28T18:11:14.995457+08:00",
+        "last_updated": "2026-12-29T00:12:11.785402+08:00",
         "name": "announcements.json",
-        "sha256": "ec4e8008968f22b0fdd13ddaf5d790cae3a098c23d32d33518f0a4c3b16ec14a",
-        "version": "ec4e8008968f22b0fdd13ddaf5d790cae3a098c23d32d33518f0a4c3b16ec14a"
+        "sha256": "6e8820b9218e666fc6bb0a24c3f09a3a924116ef4f25edbc2efb920110795917",
+        "version": "6e8820b9218e666fc6bb0a24c3f09a3a924116ef4f25edbc2efb920110795917"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -90,10 +90,10 @@
         "version": "c7ae216f294754557c2da5628e2721930b14630b6955d8a835244623c30053a8"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-29T00:12:11.785402+08:00",
         "name": "活動訊息_zh-tw.json",
-        "sha256": "800745ea51f1bd5a29f92319a24e71c8e5d43abfeddc3c944745c26edad83bdc",
-        "version": "800745ea51f1bd5a29f92319a24e71c8e5d43abfeddc3c944745c26edad83bdc"
+        "sha256": "9141b4153aeb48c0ba681acf386bf701eec32c3f6e726f5e435fde956dcf1ec3",
+        "version": "9141b4153aeb48c0ba681acf386bf701eec32c3f6e726f5e435fde956dcf1ec3"
       },
       {
         "last_updated": "2026-12-22T00:11:58.284977+08:00",
@@ -1454,10 +1454,10 @@
         "version": "e945005c0ffa2cdc037891b3c8900c522fcfc73cb406106003455601e066e409"
       },
       {
-        "last_updated": "2026-12-25T00:12:02.873761+08:00",
+        "last_updated": "2026-12-29T00:12:11.785402+08:00",
         "name": "系辦公告_zh-tw.json",
-        "sha256": "45c601addcef637dc0fb9123bd688420406de90778fade11fec38febdeae4115",
-        "version": "45c601addcef637dc0fb9123bd688420406de90778fade11fec38febdeae4115"
+        "sha256": "76b5fbe3288a96b4f39669619c0148a3495b0747cb43a596da8836632352e0b5",
+        "version": "76b5fbe3288a96b4f39669619c0148a3495b0747cb43a596da8836632352e0b5"
       }
     ],
     "announcements/環境保護暨安全衛生中心": [
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-27T00:10:48.681390+08:00",
+        "last_updated": "2026-12-29T00:12:11.785402+08:00",
         "name": "rss.json",
-        "sha256": "495e610b333431dab904e9c786e0f69e6a7a006dffdbedbfdc0991e64d00a5a1",
-        "version": "495e610b333431dab904e9c786e0f69e6a7a006dffdbedbfdc0991e64d00a5a1"
+        "sha256": "2e82c00df1d643154b59d694f84f8ee56468ea83fa5ea7cf9d3dae97f0c02bef",
+        "version": "2e82c00df1d643154b59d694f84f8ee56468ea83fa5ea7cf9d3dae97f0c02bef"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T18:11:14.995457+08:00"
+  "last_updated": "2026-12-29T00:12:11.785402+08:00"
 }
