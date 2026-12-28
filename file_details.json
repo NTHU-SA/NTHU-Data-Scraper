@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-28T08:30:20.988867+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "announcements.json",
-        "sha256": "3b468f73cd5d6888f0f34b842a206394cdacec2565a5618e2abdc9667b63b5a8",
-        "version": "3b468f73cd5d6888f0f34b842a206394cdacec2565a5618e2abdc9667b63b5a8"
+        "sha256": "436dad3dbab5c2b85e1f53d13297327fa52a627a33d1836aed9a84b654be65d4",
+        "version": "436dad3dbab5c2b85e1f53d13297327fa52a627a33d1836aed9a84b654be65d4"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -26,10 +26,10 @@
         "version": "41885434ffa787a791072b5d33cedf838c62858cec340ef186d8a7c265e4c5e8"
       },
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "buses.json",
-        "sha256": "318fc7822c92c8334fbcb6baec22f382b3ca0932bba4230a9eb6369745d07928",
-        "version": "318fc7822c92c8334fbcb6baec22f382b3ca0932bba4230a9eb6369745d07928"
+        "sha256": "8f5119dad3dbf4b11c02ded6989b67b042f12dfed3bed4148bc653e731dda840",
+        "version": "8f5119dad3dbf4b11c02ded6989b67b042f12dfed3bed4148bc653e731dda840"
       },
       {
         "last_updated": "2026-11-25T12:15:09.918685+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-28T08:30:20.988867+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "dining.json",
-        "sha256": "411afad976956d0a417f0df6279f2e5aab2b63b3aa5ac374c3e5cdb7c94412bc",
-        "version": "411afad976956d0a417f0df6279f2e5aab2b63b3aa5ac374c3e5cdb7c94412bc"
+        "sha256": "f40cd2ae71ea0a93a09e1cc8ef9501d4eaeed886819564e84d9d0c64bc442749",
+        "version": "f40cd2ae71ea0a93a09e1cc8ef9501d4eaeed886819564e84d9d0c64bc442749"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -90,10 +90,10 @@
         "version": "c7ae216f294754557c2da5628e2721930b14630b6955d8a835244623c30053a8"
       },
       {
-        "last_updated": "2026-12-26T00:11:57.486390+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "活動訊息_zh-tw.json",
-        "sha256": "d2cf3ce043ac3d446c079052c9bc27ff092e0892eabe45d2ea963e1c5aac7c51",
-        "version": "d2cf3ce043ac3d446c079052c9bc27ff092e0892eabe45d2ea963e1c5aac7c51"
+        "sha256": "800745ea51f1bd5a29f92319a24e71c8e5d43abfeddc3c944745c26edad83bdc",
+        "version": "800745ea51f1bd5a29f92319a24e71c8e5d43abfeddc3c944745c26edad83bdc"
       },
       {
         "last_updated": "2026-12-22T00:11:58.284977+08:00",
@@ -532,10 +532,10 @@
         "version": "ce0fb1be90105c20d3d74ceb608562d513840ed45d123b76764d5376edbb17c3"
       },
       {
-        "last_updated": "2026-12-23T20:15:43.332363+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "c6100a0a5e9b443bd086a2dc1d02e0a997e777d788dba83bc847d1f5bd124380",
-        "version": "c6100a0a5e9b443bd086a2dc1d02e0a997e777d788dba83bc847d1f5bd124380"
+        "sha256": "74701e95198c5c119cb0cd1e717d0c608438b2c27206e8424657d7106973fb46",
+        "version": "74701e95198c5c119cb0cd1e717d0c608438b2c27206e8424657d7106973fb46"
       },
       {
         "last_updated": "2026-11-30T12:16:30.480756+08:00",
@@ -852,10 +852,10 @@
         "version": "63205a034156d70446fe72f3d5025d890fdd4f90af90f05a2f33022fe9a6ffda"
       },
       {
-        "last_updated": "2026-12-21T10:16:02.922419+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "學士班最新公告_zh-tw.json",
-        "sha256": "cc829617c45f1a867bc7dc20180faf8a16a3355afadab318dd5029dd3be80a84",
-        "version": "cc829617c45f1a867bc7dc20180faf8a16a3355afadab318dd5029dd3be80a84"
+        "sha256": "ce7ea61d8708b3132d79761a264dafe9bc3421eac7f50d4854c8a600d255fb4b",
+        "version": "ce7ea61d8708b3132d79761a264dafe9bc3421eac7f50d4854c8a600d255fb4b"
       },
       {
         "last_updated": "2026-12-26T10:14:49.503715+08:00",
@@ -1198,16 +1198,16 @@
         "version": "e06ba6cdeaf633f2847cc44a42f08d550b02cbbb2ba78e21e5079b8c4fd66530"
       },
       {
-        "last_updated": "2026-12-24T14:18:29.884908+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "其他公告_zh-tw.json",
-        "sha256": "39977754e5473a2c5598e34d42456916a00b8c9db25453cd565f1ae401f1337c",
-        "version": "39977754e5473a2c5598e34d42456916a00b8c9db25453cd565f1ae401f1337c"
+        "sha256": "c39d41c73f82c3c2a5279d67466054655137de5570a335a519f5c8d6fb33fe50",
+        "version": "c39d41c73f82c3c2a5279d67466054655137de5570a335a519f5c8d6fb33fe50"
       },
       {
-        "last_updated": "2026-12-24T12:13:16.118536+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "學生活動_zh-tw.json",
-        "sha256": "bfb0f034ca7e679a5c40e7ee7b98916fa4e32297a738d2b64df771ccc12dbc79",
-        "version": "bfb0f034ca7e679a5c40e7ee7b98916fa4e32297a738d2b64df771ccc12dbc79"
+        "sha256": "da059c809332a01129292ed0a5bafdf9f19de709d8703a00bcd31c6fd63cc3b0",
+        "version": "da059c809332a01129292ed0a5bafdf9f19de709d8703a00bcd31c6fd63cc3b0"
       },
       {
         "last_updated": "2026-12-24T08:27:09.278606+08:00",
@@ -1222,28 +1222,28 @@
         "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
       },
       {
-        "last_updated": "2026-12-28T00:11:08.287207+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "a95dd3b4f667e59bb282538e59b9ceeb6f2746857c08d654a9301722fd409c34",
-        "version": "a95dd3b4f667e59bb282538e59b9ceeb6f2746857c08d654a9301722fd409c34"
+        "sha256": "d837cf3b21d0337d5a149666894ae6cd84578a5597f5ec75276da9806db4d763",
+        "version": "d837cf3b21d0337d5a149666894ae6cd84578a5597f5ec75276da9806db4d763"
       },
       {
-        "last_updated": "2026-12-24T14:18:29.884908+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "11febd34bd62c26f627f32ce8dc9066c82a0b67236ce8cdc503d3dd189c47ec2",
-        "version": "11febd34bd62c26f627f32ce8dc9066c82a0b67236ce8cdc503d3dd189c47ec2"
+        "sha256": "947d6c1dfcfdd5a041ce87d2a0dab26f405ab4b15351925257474eaf031ddc06",
+        "version": "947d6c1dfcfdd5a041ce87d2a0dab26f405ab4b15351925257474eaf031ddc06"
       },
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "藝文活動_zh-tw.json",
-        "sha256": "7c514a49de5789f0b6f4790e619ba7cd78f7637b65b81d38752be8fe90e9a897",
-        "version": "7c514a49de5789f0b6f4790e619ba7cd78f7637b65b81d38752be8fe90e9a897"
+        "sha256": "c5f30d4b6c8d11da482d9a133be331718962fd4688ae8b7c88d58c95d365f423",
+        "version": "c5f30d4b6c8d11da482d9a133be331718962fd4688ae8b7c88d58c95d365f423"
       },
       {
-        "last_updated": "2026-12-24T14:18:29.884908+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "8b351bc78122ada38313b170e87c14f7cbc579f49d2f5509dcf752e73f18e448",
-        "version": "8b351bc78122ada38313b170e87c14f7cbc579f49d2f5509dcf752e73f18e448"
+        "sha256": "3a53bd5cc216caaf07198989704c0f4e8afe3fc2cf81c166d8e91de9dee30955",
+        "version": "3a53bd5cc216caaf07198989704c0f4e8afe3fc2cf81c166d8e91de9dee30955"
       }
     ],
     "announcements/清華學院": [
@@ -1996,10 +1996,10 @@
         "version": "a0035d155c29fa4a41091d83487d479e8062fcbe75a0fa1a526d9890897c5881"
       },
       {
-        "last_updated": "2026-12-14T16:21:03.516104+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "a595f9e3cdc3c4c0de23c962cb543bfa22da3c723bb688bcc10c41f822a82ea7",
-        "version": "a595f9e3cdc3c4c0de23c962cb543bfa22da3c723bb688bcc10c41f822a82ea7"
+        "sha256": "2b2858d13dbfd3f1c8cc3aab373bc1c57ba45c2210612df2c4e4dde7a508d120",
+        "version": "2b2858d13dbfd3f1c8cc3aab373bc1c57ba45c2210612df2c4e4dde7a508d120"
       }
     ],
     "announcements/竹師教育學院性_別教育發展中心": [
@@ -2590,16 +2590,16 @@
         "version": "b3fd7258ae15a17d005158040d78d56fbb6114ace1950920f4526aa1e1ad0308"
       },
       {
-        "last_updated": "2026-11-04T10:16:02.939150+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "towardMainCampusInfo.json",
-        "sha256": "3c20605459719a49352a0b5ade119a09433bbf5b7fa7ec17c6dcd266efa657b0",
-        "version": "3c20605459719a49352a0b5ade119a09433bbf5b7fa7ec17c6dcd266efa657b0"
+        "sha256": "2e7858e61bf2304f6c336e4036df379a9c4687c9963f0c64fa54758ad65e8c15",
+        "version": "2e7858e61bf2304f6c336e4036df379a9c4687c9963f0c64fa54758ad65e8c15"
       },
       {
-        "last_updated": "2026-11-04T10:16:02.939150+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "towardMainGateInfo.json",
-        "sha256": "a6f9f1cb06288c396f84ace27bf6462d80eb0139484b6aa6aa63b90f29b796c7",
-        "version": "a6f9f1cb06288c396f84ace27bf6462d80eb0139484b6aa6aa63b90f29b796c7"
+        "sha256": "9ea394573362b331c0d0e5d859a4bfaf2edf2ec7335850e7b42f7cfb2baa11b3",
+        "version": "9ea394573362b331c0d0e5d859a4bfaf2edf2ec7335850e7b42f7cfb2baa11b3"
       },
       {
         "last_updated": "2026-11-04T10:16:02.939150+08:00",
@@ -2608,22 +2608,22 @@
         "version": "04aeb4d2982a35a9db2e27265d89b3da5f705a49dd3b971a7a1c09a707e3de8f"
       },
       {
-        "last_updated": "2026-11-04T10:16:02.939150+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "towardTSMCBuildingInfo.json",
-        "sha256": "8ab267fcd621da97ad64f6f757ee94a15458b3dd531be5e45657b418243b98c7",
-        "version": "8ab267fcd621da97ad64f6f757ee94a15458b3dd531be5e45657b418243b98c7"
+        "sha256": "2d710701410fc9f8747678cddfd2a1b73c0f1e4084bc8df4db930fe052e42575",
+        "version": "2d710701410fc9f8747678cddfd2a1b73c0f1e4084bc8df4db930fe052e42575"
       },
       {
-        "last_updated": "2026-11-04T10:16:02.939150+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "weekdayBusScheduleTowardMainCampus.json",
-        "sha256": "a197f32ea2d2f7919b6cc33435959baeabce58009055052661c041ece7bda6cd",
-        "version": "a197f32ea2d2f7919b6cc33435959baeabce58009055052661c041ece7bda6cd"
+        "sha256": "495896bc767e72fe48558d01218c0b0c6e1b3f32256f30939c1c73be6a2deb27",
+        "version": "495896bc767e72fe48558d01218c0b0c6e1b3f32256f30939c1c73be6a2deb27"
       },
       {
-        "last_updated": "2026-10-05T10:37:44.015950+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "weekdayBusScheduleTowardMainGate.json",
-        "sha256": "e95813c70718ac2c9cd28018da2eeb3d57cdc9fa4a7d5c0345356e9a68e0df38",
-        "version": "e95813c70718ac2c9cd28018da2eeb3d57cdc9fa4a7d5c0345356e9a68e0df38"
+        "sha256": "efdbd5a6926f9ee2ef1039311fca111e45564a4cd6c0b1bb4e4bfc37d37b5b4d",
+        "version": "efdbd5a6926f9ee2ef1039311fca111e45564a4cd6c0b1bb4e4bfc37d37b5b4d"
       },
       {
         "last_updated": "2026-11-04T10:16:02.939150+08:00",
@@ -2632,10 +2632,10 @@
         "version": "9932d7163aa4281978ea33154f61989d5f34ca92487a94bca78bf8fa34fe9cc9"
       },
       {
-        "last_updated": "2026-10-05T10:37:44.015950+08:00",
+        "last_updated": "2026-12-28T10:16:48.218343+08:00",
         "name": "weekdayBusScheduleTowardTSMCBuilding.json",
-        "sha256": "3cf084a83bc4928bd8059cff766f8e9c7b2a1c0c69a26b30c89312eb625d5ba0",
-        "version": "3cf084a83bc4928bd8059cff766f8e9c7b2a1c0c69a26b30c89312eb625d5ba0"
+        "sha256": "70169b01f16d540de7a238c8cff8ad5bf28a76cc02b5c7fc5c22b940ca3083f6",
+        "version": "70169b01f16d540de7a238c8cff8ad5bf28a76cc02b5c7fc5c22b940ca3083f6"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-28T08:30:20.988867+08:00"
+  "last_updated": "2026-12-28T10:16:48.218343+08:00"
 }
