@@ -714,7 +714,7 @@
         "id": "11520AES 611100",
         "chinese_title": "專題書報討論",
         "english_title": "Seminar",
-        "note": "需先修畢書報討論，限分環所博士生、碩二及環境科技博士生可選。",
+        "note": "AES/EST Ph.D. & AES 2nd-yr+ Master's only. AES Master's prereq: Seminar (AES5111).",
         "limit_note": "限分環所,環境博士學程",
         "object": "",
         "ge_type": "",
@@ -2727,8 +2727,8 @@
         "id": "11520BAI 500300",
         "chinese_title": "實驗輪轉二",
         "english_title": "Lab Rotation (II)",
-        "note": "",
-        "limit_note": "限智慧生醫博士學程博士班1年級2年級3年級4年級",
+        "note": "Open only to BAI Ph.D. students.",
+        "limit_note": "限智慧生醫博士學程博士班",
         "object": "",
         "ge_type": "",
         "ge_category": "",
@@ -6404,7 +6404,7 @@
         "id": "11520CHE 305002",
         "chinese_title": "程序控制",
         "english_title": "Process Control",
-        "note": "本系同學依分組名單選課，外系(含院學士班)同學選課前先向化工系辦登記分組，再依分組結果選課。",
+        "note": "CHE: enroll by group list. Non-CHE (incl. IP): check CHE site & register group before enrolling.",
         "limit_note": "化工系大學部優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
@@ -11371,10 +11371,10 @@
         "meetings": [
             {
                 "classroom": "CHEM化   326",
-                "time": "M7M8",
+                "time": "F7F8",
                 "time_codes": [
-                    "M7",
-                    "M8"
+                    "F7",
+                    "F8"
                 ]
             }
         ],
@@ -12179,10 +12179,10 @@
         "meetings": [
             {
                 "classroom": "CHEM化   326",
-                "time": "M9Ma",
+                "time": "F9Fa",
                 "time_codes": [
-                    "M9",
-                    "Ma"
+                    "F9",
+                    "Fa"
                 ]
             }
         ],
@@ -20621,7 +20621,7 @@
         "chinese_title": "計算機程式設計二",
         "english_title": "Introduction to Programming (II)",
         "note": "150 mins/wk; remaining time flexible per instructor. T56在炯朗323、326、328、132電腦教室上課。",
-        "limit_note": "【上學期原修計算機程式設計一CS 135501(胡敏君老師)同學選課優先,第3次選課起開放】",
+        "limit_note": "【上學期原修計算機程式設計一CS 135502(羅婈老師)同學選課優先,第3次選課起開放】",
         "object": "",
         "ge_type": "",
         "ge_category": "",
@@ -20715,7 +20715,7 @@
         "chinese_title": "計算機程式設計二",
         "english_title": "Introduction to Programming (II)",
         "note": "本課程上150分鐘，其餘時間由教授視情況彈性運用。F56在炯朗323、326、328、132電腦教室上課。",
-        "limit_note": "【上學期原修計算機程式設計一CS 135502(羅婈老師)同學選課優先,第3次選課起開放】",
+        "limit_note": "【上學期原修計算機程式設計一CS 135501(胡敏君老師)同學選課優先,第3次選課起開放】",
         "object": "",
         "ge_type": "",
         "ge_category": "",
@@ -24189,6 +24189,51 @@
             },
             {
                 "target": "國際半導體IC專班115M",
+                "requirement": "選修"
+            }
+        ],
+        "prerequisite_text": "",
+        "parsing_issues": []
+    },
+    {
+        "id": "11520CS  580200",
+        "chinese_title": "研究方法二",
+        "english_title": "Research Methodology (II)",
+        "note": "尚未找到指導教授者請勿選課,也不接受加簽",
+        "limit_note": "限資工系碩士班",
+        "object": "",
+        "ge_type": "",
+        "ge_category": "",
+        "no_extra_selection": "《不接受加簽 No extra selection》",
+        "semester_code": "11520",
+        "department_code": "CS",
+        "course_number": "580200",
+        "department_name": null,
+        "college_name": null,
+        "course_level_code": null,
+        "course_level": null,
+        "remote_teaching": null,
+        "credits": 2,
+        "capacity": null,
+        "capacity_unlimited": true,
+        "enrolled_count": null,
+        "enrollment_after_selection": null,
+        "enrollment_after_withdrawal": null,
+        "reserved_for_freshmen": 0,
+        "is_cancelled": false,
+        "language_code": "zh",
+        "lecturers": [
+            {
+                "name_zh": "指導教授",
+                "name_en": null
+            }
+        ],
+        "meetings": [],
+        "expertises": [],
+        "programs": [],
+        "curriculum_requirements": [
+            {
+                "target": "資工系115M",
                 "requirement": "選修"
             }
         ],
@@ -27893,6 +27938,58 @@
         ],
         "expertises": [],
         "programs": [],
+        "curriculum_requirements": [],
+        "prerequisite_text": "",
+        "parsing_issues": []
+    },
+    {
+        "id": "11520E   500300",
+        "chinese_title": "創新創業與營運管理實務",
+        "english_title": "Innovation, Start-Ups and Company Operation",
+        "note": "",
+        "limit_note": "工學院,理學院,碩士班博士班優先，第3次選課起開放全校修習",
+        "object": "",
+        "ge_type": "",
+        "ge_category": "",
+        "no_extra_selection": "",
+        "semester_code": "11520",
+        "department_code": "E",
+        "course_number": "500300",
+        "department_name": null,
+        "college_name": null,
+        "course_level_code": null,
+        "course_level": null,
+        "remote_teaching": null,
+        "credits": 3,
+        "capacity": 28,
+        "capacity_unlimited": false,
+        "enrolled_count": null,
+        "enrollment_after_selection": null,
+        "enrollment_after_withdrawal": null,
+        "reserved_for_freshmen": 0,
+        "is_cancelled": false,
+        "language_code": "zh",
+        "lecturers": [
+            {
+                "name_zh": "傅建中",
+                "name_en": "FU, CHIEN-CHUNG"
+            }
+        ],
+        "meetings": [
+            {
+                "classroom": "DELTA台達321",
+                "time": "W5W6W7",
+                "time_codes": [
+                    "W5",
+                    "W6",
+                    "W7"
+                ]
+            }
+        ],
+        "expertises": [],
+        "programs": [
+            "(跨領域)創新創業學分學程"
+        ],
         "curriculum_requirements": [],
         "prerequisite_text": "",
         "parsing_issues": []
@@ -35793,7 +35890,7 @@
         "id": "11520EE  525400",
         "chinese_title": "高等數位晶片設計流程",
         "english_title": "Advanced Digital Design Flow",
-        "note": "限系統組研究生、半導體學院研究生、電機系大四生、電資院學士班大四生、資工系大四生。上述學土班大四學生",
+        "note": "限系統組研究生, 半導體學院研究生, 電機系大四生, 電資院學士班大四生, 資工系大四生. 上述學士班大四學生",
         "limit_note": "限半導體學院碩士班博士班,電機系碩士班博士班",
         "object": "",
         "ge_type": "",
@@ -44072,7 +44169,7 @@
         "id": "11520EST 710200",
         "chinese_title": "博士班專題研究二",
         "english_title": "PhD Graduate Research (II)",
-        "note": "Open to second-year and above Ph.D. students only.",
+        "note": "Open to second-year and above Ph.D. students of EST only.",
         "limit_note": "排除環境博士學程博士班1年級",
         "object": "",
         "ge_type": "",
@@ -77610,7 +77707,7 @@
                 "requirement": "選修"
             }
         ],
-        "prerequisite_text": "擋修對象 : 全校 先修科目 : 木屬藝術與設計二-成績需D以上 上述條件一定要有，則不擋修。",
+        "prerequisite_text": "擋修對象 : 全校 先修科目 : 木屬藝術與設計-成績需D以上 上述條件一定要有，則不擋修。",
         "parsing_issues": []
     },
     {
@@ -86528,7 +86625,7 @@
         "chinese_title": "空間行為與旅遊決策",
         "english_title": "Spatial Behavior and Decision-making of Tours",
         "note": "",
-        "limit_note": "環文系碩士班,環文系在職專班碩士班優先，第3次選課起開放全校修習",
+        "limit_note": "環文系碩士班專班,環文系在職專班碩士班專班優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
         "ge_category": "",
@@ -88439,7 +88536,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 4,
-        "capacity": 20,
+        "capacity": 30,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -90937,6 +91034,10 @@
             },
             {
                 "target": "教科系115MA",
+                "requirement": "選修"
+            },
+            {
+                "target": "教科系115MB",
                 "requirement": "選修"
             }
         ],
@@ -105164,7 +105265,7 @@
         "course_level_code": null,
         "course_level": null,
         "remote_teaching": null,
-        "credits": 2,
+        "credits": 1,
         "capacity": 25,
         "capacity_unlimited": false,
         "enrolled_count": null,
@@ -162421,7 +162522,7 @@
         "expertises": [],
         "programs": [],
         "curriculum_requirements": [],
-        "prerequisite_text": "擋修對象 : 全校 先修科目 : 曾修轉銜探索課程 上述條件一定要有，則不擋修。",
+        "prerequisite_text": "擋修對象 : 全校 先修科目 : 未修過轉銜探索課程 上述條件一定要有，則不擋修。",
         "parsing_issues": []
     },
     {
@@ -162479,7 +162580,7 @@
         "expertises": [],
         "programs": [],
         "curriculum_requirements": [],
-        "prerequisite_text": "擋修對象 : 全校 先修科目 : 曾修探索領導課程（探索你的可能性系列） 上述條件一定要有，則不擋修。",
+        "prerequisite_text": "擋修對象 : 全校 先修科目 : 未修過探索領導課程（探索你的可能性系列） 上述條件一定要有，則不擋修。",
         "parsing_issues": []
     },
     {
@@ -162533,7 +162634,7 @@
         "expertises": [],
         "programs": [],
         "curriculum_requirements": [],
-        "prerequisite_text": "擋修對象 : 全校 先修科目 : 曾修探索你的可能性 曾修探索你的可能性-人生設計 上述條件任選一科，則不擋修。",
+        "prerequisite_text": "擋修對象 : 全校 先修科目 : 未修過探索你的可能性 未修過探索你的可能性-人生設計 上述條件一定要有，則不擋修。",
         "parsing_issues": []
     },
     {
