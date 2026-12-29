@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-29T08:31:49.086480+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "announcements.json",
-        "sha256": "0dd72954ee0ac5d629220db4584935fbd220de89f12c02d8255057259a438fac",
-        "version": "0dd72954ee0ac5d629220db4584935fbd220de89f12c02d8255057259a438fac"
+        "sha256": "06a1d27ba1229d37af7152db6db2d9a5573fd225ce71306dc976637766433a87",
+        "version": "06a1d27ba1229d37af7152db6db2d9a5573fd225ce71306dc976637766433a87"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -26,10 +26,10 @@
         "version": "41885434ffa787a791072b5d33cedf838c62858cec340ef186d8a7c265e4c5e8"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "buses.json",
-        "sha256": "8f5119dad3dbf4b11c02ded6989b67b042f12dfed3bed4148bc653e731dda840",
-        "version": "8f5119dad3dbf4b11c02ded6989b67b042f12dfed3bed4148bc653e731dda840"
+        "sha256": "3beacda7217225f9cb24eb5b1e38ff02998092e0a4f923708937c08583847e91",
+        "version": "3beacda7217225f9cb24eb5b1e38ff02998092e0a4f923708937c08583847e91"
       },
       {
         "last_updated": "2026-11-25T12:15:09.918685+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-29T08:31:49.086480+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "dining.json",
-        "sha256": "13ba5b68c40064970036fe659f0a0dda98b40b9fd8698e3d5120f73406efc24f",
-        "version": "13ba5b68c40064970036fe659f0a0dda98b40b9fd8698e3d5120f73406efc24f"
+        "sha256": "295b63bed37f9b044a8d443bd39e344ca1dc921edad58b3697f87e884e5b1c76",
+        "version": "295b63bed37f9b044a8d443bd39e344ca1dc921edad58b3697f87e884e5b1c76"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -552,10 +552,10 @@
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
       {
-        "last_updated": "2026-12-24T12:13:16.118536+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "中心公告_zh-tw.json",
-        "sha256": "6bdfe6cf7ad1347d78196f0323bc80611ecf8f0b0141605a973c76dcd13f0ff5",
-        "version": "6bdfe6cf7ad1347d78196f0323bc80611ecf8f0b0141605a973c76dcd13f0ff5"
+        "sha256": "e3923eb8e7f98b9b1bf90a4e50e8820fdf14f8af8130e8efd8ad5dfac51449a5",
+        "version": "e3923eb8e7f98b9b1bf90a4e50e8820fdf14f8af8130e8efd8ad5dfac51449a5"
       },
       {
         "last_updated": "2026-12-09T18:14:35.292893+08:00",
@@ -1204,10 +1204,10 @@
         "version": "c39d41c73f82c3c2a5279d67466054655137de5570a335a519f5c8d6fb33fe50"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "學生活動_zh-tw.json",
-        "sha256": "da059c809332a01129292ed0a5bafdf9f19de709d8703a00bcd31c6fd63cc3b0",
-        "version": "da059c809332a01129292ed0a5bafdf9f19de709d8703a00bcd31c6fd63cc3b0"
+        "sha256": "c378cd09ffa1223d795ff642525159d2cfafe2d9a8de485040190d583b833610",
+        "version": "c378cd09ffa1223d795ff642525159d2cfafe2d9a8de485040190d583b833610"
       },
       {
         "last_updated": "2026-12-24T08:27:09.278606+08:00",
@@ -1996,10 +1996,10 @@
         "version": "a0035d155c29fa4a41091d83487d479e8062fcbe75a0fa1a526d9890897c5881"
       },
       {
-        "last_updated": "2026-12-28T10:16:48.218343+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "2b2858d13dbfd3f1c8cc3aab373bc1c57ba45c2210612df2c4e4dde7a508d120",
-        "version": "2b2858d13dbfd3f1c8cc3aab373bc1c57ba45c2210612df2c4e4dde7a508d120"
+        "sha256": "0260e553ab354978b43cc807826d81a3f5f25ba1ec9cde0dd4c6397cbc67da52",
+        "version": "0260e553ab354978b43cc807826d81a3f5f25ba1ec9cde0dd4c6397cbc67da52"
       }
     ],
     "announcements/竹師教育學院性_別教育發展中心": [
@@ -2302,16 +2302,16 @@
     ],
     "announcements/總務處事務組": [
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "News_en.json",
-        "sha256": "63aaee410887ba50253a3e780658664f2a470001b4e7fceb4cfd917661caa159",
-        "version": "63aaee410887ba50253a3e780658664f2a470001b4e7fceb4cfd917661caa159"
+        "sha256": "370d83907c22ab9375474d4f4a3df22c249a7ce2b7d8f2b8856909344b9dc360",
+        "version": "370d83907c22ab9375474d4f4a3df22c249a7ce2b7d8f2b8856909344b9dc360"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "97072f6dbb0f6fd8dd503a4ed2170dbd32d045079930ee42013ba655637854ca",
-        "version": "97072f6dbb0f6fd8dd503a4ed2170dbd32d045079930ee42013ba655637854ca"
+        "sha256": "fe5a44d2d71e3d97c9634e9044d785b65c4f77755d82558b3af08fae07140a97",
+        "version": "fe5a44d2d71e3d97c9634e9044d785b65c4f77755d82558b3af08fae07140a97"
       },
       {
         "last_updated": "2026-12-17T16:15:01.587612+08:00",
@@ -2320,18 +2320,18 @@
         "version": "e130f4729421a7448abe51db1b23206b03df514c2e20dc31caa22a777c1aae88"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "校園公車暨巡迴公車公告_zh-tw.json",
-        "sha256": "e13d247f33e40232120c7728584a63d9bf8836b1cc1ad5ee49f2f6f6dd52fea1",
-        "version": "e13d247f33e40232120c7728584a63d9bf8836b1cc1ad5ee49f2f6f6dd52fea1"
+        "sha256": "4eb1d8ce375d6431de4b341dbaf7520d22ae8ee1b35545571914a0cf0ddc2a7c",
+        "version": "4eb1d8ce375d6431de4b341dbaf7520d22ae8ee1b35545571914a0cf0ddc2a7c"
       }
     ],
     "announcements/總務處保管組": [
       {
-        "last_updated": "2026-12-01T16:21:47.827036+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "d0df22ee71df7f1dcfea5d199664634eb8debd30b1bdd8433be00e0c4db7ac4f",
-        "version": "d0df22ee71df7f1dcfea5d199664634eb8debd30b1bdd8433be00e0c4db7ac4f"
+        "sha256": "92e26c6a435457d8d3e9578e27f67d78088832d204900a58866b5a7f23949f4e",
+        "version": "92e26c6a435457d8d3e9578e27f67d78088832d204900a58866b5a7f23949f4e"
       }
     ],
     "announcements/總務處出納組": [
@@ -2578,16 +2578,16 @@
     ],
     "buses": [
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "main_schedule_images.json",
-        "sha256": "f47e74d84da6d566ad5b1791442d42105eae20e2a636cabcc51120b39af62567",
-        "version": "f47e74d84da6d566ad5b1791442d42105eae20e2a636cabcc51120b39af62567"
+        "sha256": "cf92b906169033bca1d1a05130abb406a3321752e94e0ee17329a2140db0f53d",
+        "version": "cf92b906169033bca1d1a05130abb406a3321752e94e0ee17329a2140db0f53d"
       },
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "nanda_schedule_images.json",
-        "sha256": "b3fd7258ae15a17d005158040d78d56fbb6114ace1950920f4526aa1e1ad0308",
-        "version": "b3fd7258ae15a17d005158040d78d56fbb6114ace1950920f4526aa1e1ad0308"
+        "sha256": "f67463c69ec30cb9337b09cab606a5f12271242412ffbef109278cca0167b300",
+        "version": "f67463c69ec30cb9337b09cab606a5f12271242412ffbef109278cca0167b300"
       },
       {
         "last_updated": "2026-12-28T10:16:48.218343+08:00",
@@ -2664,10 +2664,10 @@
     ],
     "buses/images": [
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "main_0.jpg",
-        "sha256": "11863f153a8edc158ecafe20713974c2e2a4d8b7dd64627bf6bd076f064740a0",
-        "version": "11863f153a8edc158ecafe20713974c2e2a4d8b7dd64627bf6bd076f064740a0"
+        "sha256": "2645f80e28d5496d4a294396de0a7dafbc7fb9b47680b00f8c19efd9f430d8d1",
+        "version": "2645f80e28d5496d4a294396de0a7dafbc7fb9b47680b00f8c19efd9f430d8d1"
       },
       {
         "last_updated": "2026-11-04T12:13:53.950257+08:00",
@@ -2676,10 +2676,10 @@
         "version": "43361c8a67454614d93cd37738b79adb122f70dd990511d2f839f3b5bc3ecfbb"
       },
       {
-        "last_updated": "2026-12-17T16:15:01.587612+08:00",
+        "last_updated": "2026-12-29T10:23:26.944539+08:00",
         "name": "nanda_0.jpg",
-        "sha256": "e78f813a36dcbb3b2721c393f5d85d6decc933270376da33fd50933b94a5e504",
-        "version": "e78f813a36dcbb3b2721c393f5d85d6decc933270376da33fd50933b94a5e504"
+        "sha256": "0a26be2ac1bfb344780ae93923ea735a2932f1a780345bc8097df905153072f1",
+        "version": "0a26be2ac1bfb344780ae93923ea735a2932f1a780345bc8097df905153072f1"
       },
       {
         "last_updated": "2026-11-04T14:20:29.077398+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-29T08:31:49.086480+08:00"
+  "last_updated": "2026-12-29T10:23:26.944539+08:00"
 }
