@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-30T00:12:26.089460+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "announcements.json",
-        "sha256": "cc67408a0855c2af23fb5a06c9ad4993dfb6a904b7dcfb98eda9691eda09aa3a",
-        "version": "cc67408a0855c2af23fb5a06c9ad4993dfb6a904b7dcfb98eda9691eda09aa3a"
+        "sha256": "3b4dbea332ad53309976eaf7310d530fb474e52c445e24b9f3d614ddeb332ad0",
+        "version": "3b4dbea332ad53309976eaf7310d530fb474e52c445e24b9f3d614ddeb332ad0"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -532,10 +532,10 @@
         "version": "ce0fb1be90105c20d3d74ceb608562d513840ed45d123b76764d5376edbb17c3"
       },
       {
-        "last_updated": "2026-12-29T18:11:02.284806+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "2cc393f21ddd1bc99e0303b8452dc21f89351ae4f476ca73a35aebee240ffa51",
-        "version": "2cc393f21ddd1bc99e0303b8452dc21f89351ae4f476ca73a35aebee240ffa51"
+        "sha256": "010798cf9d8cd3fd35866e657dd1a91302e1d1a080c36349abb14775c870ab71",
+        "version": "010798cf9d8cd3fd35866e657dd1a91302e1d1a080c36349abb14775c870ab71"
       },
       {
         "last_updated": "2026-11-30T12:16:30.480756+08:00",
@@ -690,10 +690,10 @@
         "version": "612e6207707308b2beb2fe1d3fe8ebc624dd7b5c8b4565b2343f3fa9fe1dee9a"
       },
       {
-        "last_updated": "2026-10-03T02:10:13.241185+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "最新-學生榮譽_zh-tw.json",
-        "sha256": "7f0470f15fa5bfaba1c6314dc317caf62eea586e35e932c8c67ade0538178558",
-        "version": "7f0470f15fa5bfaba1c6314dc317caf62eea586e35e932c8c67ade0538178558"
+        "sha256": "7b90254711b2481dbd66d3a0b414b05dd108e5bdf682bbdece604f173f5fb5a0",
+        "version": "7b90254711b2481dbd66d3a0b414b05dd108e5bdf682bbdece604f173f5fb5a0"
       },
       {
         "last_updated": "2026-12-29T08:31:49.086480+08:00",
@@ -1222,16 +1222,16 @@
         "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
       },
       {
-        "last_updated": "2026-12-29T16:15:26.948321+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "d8957aac4d39c13137b7801aac99c63823024dee95f76eaa1a14e958739b4ba7",
-        "version": "d8957aac4d39c13137b7801aac99c63823024dee95f76eaa1a14e958739b4ba7"
+        "sha256": "10ab1aed83e1a57ebea87b22c3fbec47246e187bda83555e52770cc56b0213c0",
+        "version": "10ab1aed83e1a57ebea87b22c3fbec47246e187bda83555e52770cc56b0213c0"
       },
       {
-        "last_updated": "2026-12-29T12:21:50.120862+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "b4fd59f25388d06597f9f66424efdc0f0f2822d92db2a8ff61aa492904cadad6",
-        "version": "b4fd59f25388d06597f9f66424efdc0f0f2822d92db2a8ff61aa492904cadad6"
+        "sha256": "5673da8aaa529741ea0b2724ef0c57291ae97fe3d90f6f562ba585f029699416",
+        "version": "5673da8aaa529741ea0b2724ef0c57291ae97fe3d90f6f562ba585f029699416"
       },
       {
         "last_updated": "2026-12-28T10:16:48.218343+08:00",
@@ -1240,10 +1240,10 @@
         "version": "c5f30d4b6c8d11da482d9a133be331718962fd4688ae8b7c88d58c95d365f423"
       },
       {
-        "last_updated": "2026-12-29T12:21:50.120862+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "03d2135253d5cb4be80b007c4987dbd47810e7feddd4e002a92ad879d5f0bef0",
-        "version": "03d2135253d5cb4be80b007c4987dbd47810e7feddd4e002a92ad879d5f0bef0"
+        "sha256": "a5643c0869a76667e623a46f2b4d2545877f902f3d461dd144eb9ea7af54df55",
+        "version": "a5643c0869a76667e623a46f2b4d2545877f902f3d461dd144eb9ea7af54df55"
       }
     ],
     "announcements/清華學院": [
@@ -1448,16 +1448,16 @@
         "version": "aa37903007281e4aa9903edbbc961f8d6654771439ad4e69f17caf7ca194c393"
       },
       {
-        "last_updated": "2026-12-22T12:13:09.150332+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "e945005c0ffa2cdc037891b3c8900c522fcfc73cb406106003455601e066e409",
-        "version": "e945005c0ffa2cdc037891b3c8900c522fcfc73cb406106003455601e066e409"
+        "sha256": "a6017cbe04834582b43fbbeb7dfb0b5f3032c0e712c613946c63865a74e28340",
+        "version": "a6017cbe04834582b43fbbeb7dfb0b5f3032c0e712c613946c63865a74e28340"
       },
       {
-        "last_updated": "2026-12-29T00:12:11.785402+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "系辦公告_zh-tw.json",
-        "sha256": "76b5fbe3288a96b4f39669619c0148a3495b0747cb43a596da8836632352e0b5",
-        "version": "76b5fbe3288a96b4f39669619c0148a3495b0747cb43a596da8836632352e0b5"
+        "sha256": "55a0ba3d199fc9f9dcd480964c635dbcea75d60da2180da349556144ab54db68",
+        "version": "55a0ba3d199fc9f9dcd480964c635dbcea75d60da2180da349556144ab54db68"
       }
     ],
     "announcements/環境保護暨安全衛生中心": [
@@ -1884,10 +1884,10 @@
         "version": "996b42264e6d22e676a24911d61f6f72436423a5ff85005b45723e32e877cd09"
       },
       {
-        "last_updated": "2026-12-29T14:18:30.687221+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "學院公告 Announcement_zh-tw.json",
-        "sha256": "381b6a46533c3ebbaee7666655687c234c23012a4ac4087c6a84283a897f8341",
-        "version": "381b6a46533c3ebbaee7666655687c234c23012a4ac4087c6a84283a897f8341"
+        "sha256": "f7648743a39e7e4270d968cf58e505b8ae6de40346b3a46935075e8c678f150d",
+        "version": "f7648743a39e7e4270d968cf58e505b8ae6de40346b3a46935075e8c678f150d"
       },
       {
         "last_updated": "2026-12-15T12:16:48.778913+08:00",
@@ -1896,10 +1896,10 @@
         "version": "5375d546798ee3cb6554cf51e7eefee94edf426ed4e38d95921b81b68c2ea084"
       },
       {
-        "last_updated": "2026-12-29T14:18:30.687221+08:00",
+        "last_updated": "2026-12-30T10:14:47.328712+08:00",
         "name": "最新消息 News_zh-tw.json",
-        "sha256": "55caf5e51a0c88f6f5c1027d09823f3ef0dfceb874e0db86eaba2ff87adc5c15",
-        "version": "55caf5e51a0c88f6f5c1027d09823f3ef0dfceb874e0db86eaba2ff87adc5c15"
+        "sha256": "7047c83d1f077ab1222c7d43b5a27f4ec62df893d899e8bb95a00095b2915890",
+        "version": "7047c83d1f077ab1222c7d43b5a27f4ec62df893d899e8bb95a00095b2915890"
       },
       {
         "last_updated": "2026-11-17T12:14:12.132623+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T08:27:31.323663+08:00"
+  "last_updated": "2026-12-30T10:14:47.328712+08:00"
 }
