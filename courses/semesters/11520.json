@@ -25593,7 +25593,7 @@
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
-        "language_code": "zh",
+        "language_code": "en",
         "lecturers": [
             {
                 "name_zh": "李炯霆",
@@ -78297,7 +78297,7 @@
     {
         "id": "11520JAD 360600",
         "chinese_title": "當代影像專題二",
-        "english_title": "Topics of ContemporaryImage II",
+        "english_title": "Topics of Contemporary Image II",
         "note": "創作組專業選修",
         "limit_note": "【上學期原修當代影像專題一JAD 360400(林欣怡老師)同學選課優先,第3次選課起開放】",
         "object": "",
@@ -84642,7 +84642,7 @@
     {
         "id": "11520JMU 304500",
         "chinese_title": "巴洛克音樂理論與詮釋二",
-        "english_title": "Baroque Music:Performance and Practice Interpretation II",
+        "english_title": "Baroque Music: Performance and Practice Interpretation II",
         "note": "",
         "limit_note": "",
         "object": "",
@@ -86207,7 +86207,7 @@
         "id": "11520KEC 131000",
         "chinese_title": "地方創生與循環經濟",
         "english_title": "Regional Revitalization and Circular Economy",
-        "note": "授課教師:魏義旻兼任助理教授(待聘中)",
+        "note": "",
         "limit_note": "環文系大學部1年級優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
@@ -86232,8 +86232,8 @@
         "language_code": "zh",
         "lecturers": [
             {
-                "name_zh": "聘任中",
-                "name_en": null
+                "name_zh": "魏義旻",
+                "name_en": "WEI, YI-MIN"
             }
         ],
         "meetings": [
@@ -88487,7 +88487,7 @@
         "enrollment_after_withdrawal": null,
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
-        "language_code": "en",
+        "language_code": "zh",
         "lecturers": [
             {
                 "name_zh": "曹亞倫",
@@ -91687,7 +91687,7 @@
         "id": "11520KEL 806300",
         "chinese_title": "高等教育專題研究",
         "english_title": "Special Issues in Higher Education",
-        "note": "碩班屬兩組自由選修，博班屬行政領域選修課程(協同待聘芬蘭阿爾托大學Ivarsson-Keng Nicole)",
+        "note": "碩班屬兩組自由選修，博班屬行政領域選修課程",
         "limit_note": "",
         "object": "",
         "ge_type": "",
@@ -91712,12 +91712,12 @@
         "language_code": "en",
         "lecturers": [
             {
-                "name_zh": "聘任中",
-                "name_en": null
-            },
-            {
                 "name_zh": "謝卓君",
                 "name_en": "HSIEH, CHUO-CHUN"
+            },
+            {
+                "name_zh": "耿嘉琪",
+                "name_en": "IVARSSON-KENG, CHIA-CHI"
             }
         ],
         "meetings": [
@@ -95252,7 +95252,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 3,
-        "capacity": 25,
+        "capacity": 20,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -98866,7 +98866,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 3,
-        "capacity": 15,
+        "capacity": 13,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -100750,7 +100750,7 @@
         "course_level": null,
         "remote_teaching": null,
         "credits": 3,
-        "capacity": 15,
+        "capacity": 13,
         "capacity_unlimited": false,
         "enrolled_count": null,
         "enrollment_after_selection": null,
@@ -124263,7 +124263,7 @@
         "id": "11520LST 540100",
         "chinese_title": "歐盟法導論",
         "english_title": "Introduction to EU law",
-        "note": "教師:陳菽芊",
+        "note": "",
         "limit_note": "",
         "object": "",
         "ge_type": "",
@@ -124286,7 +124286,12 @@
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
         "language_code": "zh",
-        "lecturers": [],
+        "lecturers": [
+            {
+                "name_zh": "陳菽芊",
+                "name_en": "CHEN, SHU-CHIEN"
+            }
+        ],
         "meetings": [
             {
                 "classroom": "TSMC台積835",
@@ -126220,7 +126225,7 @@
         "id": "11520MATH160000",
         "chinese_title": "基礎數論",
         "english_title": "Basic Number Theory",
-        "note": "",
+        "note": "演習課時間為W19:00~21:00",
         "limit_note": "數學系大學部1年級優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
@@ -129701,7 +129706,7 @@
         "id": "11520MCLC502000",
         "chinese_title": "華語文教學實務二",
         "english_title": "Teaching Practice for Chinese as a Second Language II",
-        "note": "高階華語文教學組必修課程。密集課程，上課時間請見課程大綱。教師：戴金惠教授",
+        "note": "高階華語文教學組必修課程。密集課程，上課時間請見課程大綱。",
         "limit_note": "華語文碩士學位學程優先，第3次選課起開放全校修習",
         "object": "",
         "ge_type": "",
@@ -129724,7 +129729,12 @@
         "reserved_for_freshmen": 0,
         "is_cancelled": false,
         "language_code": "zh",
-        "lecturers": [],
+        "lecturers": [
+            {
+                "name_zh": "戴金惠",
+                "name_en": "JINHUEI ENYA DAI"
+            }
+        ],
         "meetings": [
             {
                 "classroom": "HSS人社C205",
@@ -168061,7 +168071,7 @@
         "id": "11520TIGP740201",
         "chinese_title": "奈米科技進階A",
         "english_title": "Advanced Nanotechnology (A)",
-        "note": "Location:Taipei,Academia Sinica,物理所P101會議室",
+        "note": "Location:Room C101,1RBST,Taipei,Academia Sinica",
         "limit_note": "限碩士班博士班",
         "object": "",
         "ge_type": "",
@@ -168093,11 +168103,11 @@
         "meetings": [
             {
                 "classroom": "SINICA中  研院",
-                "time": "W2W3W4",
+                "time": "F2F3F4",
                 "time_codes": [
-                    "W2",
-                    "W3",
-                    "W4"
+                    "F2",
+                    "F3",
+                    "F4"
                 ]
             }
         ],
