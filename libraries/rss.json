@@ -1,6 +1,20 @@
 {
     "news": [
         {
+            "guid": "2105",
+            "category": "服務消息",
+            "title": "【服務公告】配合南大校區圖書分館停止營運，修正校外人士入館規定",
+            "link": null,
+            "pubDate": "Wed, 30 Dec 2026 07:53:56 +0800",
+            "description": "配合南大校區圖書分館於115年8月1日起停止營運，本館已修正「國立清華大學圖書館閱覽規則」，業於115年11月27日經圖書館委員會議審議通過，115年12月21日奉校長核定，公告後實施。\n本次修正重點如下：\n■ 刪除本規則第一條第六款有關南大校區圖書分館每日入館限額50名之規定（總圖書館每日入館限額200名之規定維持不變）。\n修正後完整條文請參閱本館網站：「國立清華大學圖書館閱覽規則」。\n相關連結:\n國立清華大學圖書館閱覽規則\nhttps://www.lib.nthu.edu.tw/use/policies/policy24.html",
+            "author": "cir@my.nthu.edu.tw (NTHU Library 典藏閱覽組)",
+            "image": {
+                "url": "https://www.lib.nthu.edu.tw/image/news/6/services.jpg",
+                "title": "【服務公告】配合南大校區圖書分館停止營運，修正校外人士入館規定",
+                "link": "https://www.lib.nthu.edu.tw/"
+            }
+        },
+        {
             "guid": "2103",
             "category": "服務消息",
             "title": "【服務公告】2027/1/1(五)至1/3(日)總圖書館及各分館服務調整公告",

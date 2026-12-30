@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-29T16:15:26.948321+08:00",
+        "last_updated": "2026-12-30T08:27:31.323663+08:00",
         "name": "dining.json",
-        "sha256": "5c59f7433cfcf0427c3308eba2acd433047402c44c2cbf7224ab6f5aec8f81f4",
-        "version": "5c59f7433cfcf0427c3308eba2acd433047402c44c2cbf7224ab6f5aec8f81f4"
+        "sha256": "a7aeefdb51ebd5ab2f4dca9aa4275800c972e4b4d6508cc52e698a71131c0117",
+        "version": "a7aeefdb51ebd5ab2f4dca9aa4275800c972e4b4d6508cc52e698a71131c0117"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -2998,10 +2998,10 @@
         "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
       },
       {
-        "last_updated": "2026-12-29T08:31:49.086480+08:00",
+        "last_updated": "2026-12-30T08:27:31.323663+08:00",
         "name": "rss.json",
-        "sha256": "520e49964bd2755b9958694a1878dd4c1030cf0de9d575fb35bcc63eea7036a8",
-        "version": "520e49964bd2755b9958694a1878dd4c1030cf0de9d575fb35bcc63eea7036a8"
+        "sha256": "0a80a4bd7874676efd50d3264be532f1fa83d11b88b15304b89bb7ab62a5e5a8",
+        "version": "0a80a4bd7874676efd50d3264be532f1fa83d11b88b15304b89bb7ab62a5e5a8"
       }
     ],
     "maps": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T06:09:55.750416+08:00"
+  "last_updated": "2026-12-30T08:27:31.323663+08:00"
 }
