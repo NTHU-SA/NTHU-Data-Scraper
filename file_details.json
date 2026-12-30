@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "announcements.json",
-        "sha256": "043902dfe10133f2835152db6cb75398742a77f546b52ceab19d616b33a6e6f4",
-        "version": "043902dfe10133f2835152db6cb75398742a77f546b52ceab19d616b33a6e6f4"
+        "sha256": "98d966610ef5c2e972a0863d997b5a7d6175e33f7952f763d1edda91fa7f4d5e",
+        "version": "98d966610ef5c2e972a0863d997b5a7d6175e33f7952f763d1edda91fa7f4d5e"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "dining.json",
-        "sha256": "9fea84e055e3fb421d743f7db49ca939227173d6f42cf79ef84f98e73ea2c019",
-        "version": "9fea84e055e3fb421d743f7db49ca939227173d6f42cf79ef84f98e73ea2c019"
+        "sha256": "7a32a020dfc6c67be358d5cc0a6cf4d4c7b83d9b2d120363bdc021015d67c673",
+        "version": "7a32a020dfc6c67be358d5cc0a6cf4d4c7b83d9b2d120363bdc021015d67c673"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -544,10 +544,10 @@
         "version": "6858ef0f9d171b986b4208f85dc3e3c2e39f49e1e51b1ad0ceb4200528dc45aa"
       },
       {
-        "last_updated": "2026-12-30T00:12:26.089460+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "課外組重要公告_zh-tw.json",
-        "sha256": "a58ab48f08d6c3d707010e6cf4f39f4514c912cd490adcfebd5cf462ce7527aa",
-        "version": "a58ab48f08d6c3d707010e6cf4f39f4514c912cd490adcfebd5cf462ce7527aa"
+        "sha256": "fe0c028a4665bf9e266fc49bee75fb97efdfeed8d23c207803f5f689eea979fb",
+        "version": "fe0c028a4665bf9e266fc49bee75fb97efdfeed8d23c207803f5f689eea979fb"
       }
     ],
     "announcements/學務處諮商中心(醫輔大樓2樓)": [
@@ -1198,16 +1198,16 @@
         "version": "e06ba6cdeaf633f2847cc44a42f08d550b02cbbb2ba78e21e5079b8c4fd66530"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "其他公告_zh-tw.json",
-        "sha256": "0ffa1f155ef8984fc405e916dfb007ea169dee50d7cf36d7f3972ac363e022ba",
-        "version": "0ffa1f155ef8984fc405e916dfb007ea169dee50d7cf36d7f3972ac363e022ba"
+        "sha256": "6a1719705e7a9d2bf0417213b9a5c63fbf5dec70d226fb13293be6a27d36b756",
+        "version": "6a1719705e7a9d2bf0417213b9a5c63fbf5dec70d226fb13293be6a27d36b756"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "學生活動_zh-tw.json",
-        "sha256": "078f39cda1869fed49115354e6938af65d60e0585599e8b84db4bdeb9bd89658",
-        "version": "078f39cda1869fed49115354e6938af65d60e0585599e8b84db4bdeb9bd89658"
+        "sha256": "60778009cec7314b82c62efed5bf482fcc824b9d7e3faea0bf2f1bba5cff9103",
+        "version": "60778009cec7314b82c62efed5bf482fcc824b9d7e3faea0bf2f1bba5cff9103"
       },
       {
         "last_updated": "2026-12-24T08:27:09.278606+08:00",
@@ -1216,34 +1216,34 @@
         "version": "1f83573062c34bf8b9efb61ba9ecea4be202b6d35584198f0e49ef71658a2a47"
       },
       {
-        "last_updated": "2026-12-24T12:13:16.118536+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "招生公告_zh-tw.json",
-        "sha256": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9",
-        "version": "0b90a889c64976d891230d12a9dd233929640c3cce25cc295ecd1517356f86c9"
+        "sha256": "2e2433f4952f0f648f7f533b71ba61691fd3dc0bd495d594dad36f3c05bf229c",
+        "version": "2e2433f4952f0f648f7f533b71ba61691fd3dc0bd495d594dad36f3c05bf229c"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "7f09457cfee71f3e7e4e1d857c0bc28d1d23760bd5544db464b54c0b2f6e4c21",
-        "version": "7f09457cfee71f3e7e4e1d857c0bc28d1d23760bd5544db464b54c0b2f6e4c21"
+        "sha256": "8381a9b752b292176ce8f7cbbd7781eb5b60da8060fc160d390feb365dee0f3f",
+        "version": "8381a9b752b292176ce8f7cbbd7781eb5b60da8060fc160d390feb365dee0f3f"
       },
       {
-        "last_updated": "2026-12-30T10:14:47.328712+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "校外徵才_zh-tw.json",
-        "sha256": "5673da8aaa529741ea0b2724ef0c57291ae97fe3d90f6f562ba585f029699416",
-        "version": "5673da8aaa529741ea0b2724ef0c57291ae97fe3d90f6f562ba585f029699416"
+        "sha256": "5ef1ca4d67c1c3832414596fa09aa5a493797f4a20598e5607a9ef82240facad",
+        "version": "5ef1ca4d67c1c3832414596fa09aa5a493797f4a20598e5607a9ef82240facad"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "藝文活動_zh-tw.json",
-        "sha256": "91f52d9f0fe187402190171076711aee06ff8e70fa0036ee3814d7a59419e270",
-        "version": "91f52d9f0fe187402190171076711aee06ff8e70fa0036ee3814d7a59419e270"
+        "sha256": "0f4368948d500187cd1810a26f6c7f01a241f4630c3842f864bc36cbb9de8027",
+        "version": "0f4368948d500187cd1810a26f6c7f01a241f4630c3842f864bc36cbb9de8027"
       },
       {
-        "last_updated": "2026-12-30T12:13:22.929717+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "行政公告_zh-tw.json",
-        "sha256": "91af73dcf83b3f2171bf4ba4487e194043752a7a0c5c0491b414451bda47d8d3",
-        "version": "91af73dcf83b3f2171bf4ba4487e194043752a7a0c5c0491b414451bda47d8d3"
+        "sha256": "244e3e3e4d974f9cd994258ca26818b735916a76846344807db74ccecf5fdf49",
+        "version": "244e3e3e4d974f9cd994258ca26818b735916a76846344807db74ccecf5fdf49"
       }
     ],
     "announcements/清華學院": [
@@ -2062,10 +2062,10 @@
         "version": "b4853838073b653db9f51683e78285fd70e2fa34858596b4c6bd1f36856fe9c4"
       },
       {
-        "last_updated": "2026-12-15T18:14:45.377064+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "徵才訊息_zh-tw.json",
-        "sha256": "1df236b7b29690fcf749f4b2e5dfea6c2fefe5b8d1197ad239ad28b222774a97",
-        "version": "1df236b7b29690fcf749f4b2e5dfea6c2fefe5b8d1197ad239ad28b222774a97"
+        "sha256": "70f157226adc4120ef646e55de820a13a3dcbafbdb0ff088e6d72c118b8302cb",
+        "version": "70f157226adc4120ef646e55de820a13a3dcbafbdb0ff088e6d72c118b8302cb"
       },
       {
         "last_updated": "2026-12-11T10:19:59.738171+08:00",
@@ -2080,10 +2080,10 @@
         "version": "14bcd91ad7373542b970864927659e9514413859ec8aa1950e9bbd4142432e31"
       },
       {
-        "last_updated": "2026-12-29T12:21:50.120862+08:00",
+        "last_updated": "2026-12-30T18:11:15.700684+08:00",
         "name": "轉知訊息_zh-tw.json",
-        "sha256": "10ea26bac34846828035954fc291f90651c010017500464eaf67e47f98966a12",
-        "version": "10ea26bac34846828035954fc291f90651c010017500464eaf67e47f98966a12"
+        "sha256": "6b0b353f5844f090f32c8aaebcacd68825cc263818e78d27cd8488243ed3788e",
+        "version": "6b0b353f5844f090f32c8aaebcacd68825cc263818e78d27cd8488243ed3788e"
       }
     ],
     "announcements/竹師教育學院數理教育研究所": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T16:14:57.864001+08:00"
+  "last_updated": "2026-12-30T18:11:15.700684+08:00"
 }
