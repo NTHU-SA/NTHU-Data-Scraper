@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-30T18:11:15.700684+08:00",
+        "last_updated": "2026-12-30T20:15:48.333548+08:00",
         "name": "announcements.json",
-        "sha256": "98d966610ef5c2e972a0863d997b5a7d6175e33f7952f763d1edda91fa7f4d5e",
-        "version": "98d966610ef5c2e972a0863d997b5a7d6175e33f7952f763d1edda91fa7f4d5e"
+        "sha256": "e6aea93638139261fbd8adbb886322680cdbe99a6a3294cc4af67568f1d425d4",
+        "version": "e6aea93638139261fbd8adbb886322680cdbe99a6a3294cc4af67568f1d425d4"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -578,10 +578,10 @@
         "version": "879f31a4d4afffe120055336b84ddc33e03a88145e0e23c20d1d3d7d87b24de2"
       },
       {
-        "last_updated": "2026-12-02T00:17:57.279914+08:00",
+        "last_updated": "2026-12-30T20:15:48.333548+08:00",
         "name": "榮譽榜_zh-tw.json",
-        "sha256": "853101d322f620613bc3ab4fa3c47be04e61f6711726590448855c2de7c9517d",
-        "version": "853101d322f620613bc3ab4fa3c47be04e61f6711726590448855c2de7c9517d"
+        "sha256": "50fa1b18d2e424a1b3b46552ccb7f08129bd0d2197823b6e86789e2c71245204",
+        "version": "50fa1b18d2e424a1b3b46552ccb7f08129bd0d2197823b6e86789e2c71245204"
       }
     ],
     "announcements/工學院奈米工程與微系統研究所": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-30T18:11:15.700684+08:00"
+  "last_updated": "2026-12-30T20:15:48.333548+08:00"
 }
