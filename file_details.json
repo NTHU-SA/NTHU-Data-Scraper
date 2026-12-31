@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-31T12:13:32.417328+08:00",
+        "last_updated": "2026-12-31T14:19:03.205062+08:00",
         "name": "announcements.json",
-        "sha256": "0f62bef3d780167f9a4b8857bb2db4f750b2a8acf8aeedbb1f8de16703b0982c",
-        "version": "0f62bef3d780167f9a4b8857bb2db4f750b2a8acf8aeedbb1f8de16703b0982c"
+        "sha256": "10110d2af7dd7489caeae323231c3ad8d7d9cff6941b6eefd03d4c3c50304475",
+        "version": "10110d2af7dd7489caeae323231c3ad8d7d9cff6941b6eefd03d4c3c50304475"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -1074,10 +1074,10 @@
         "version": "f7ed8a8d54e7c830e9f93265271e87b6aa35c18bd3b1e1cd9bda0b2d539b7236"
       },
       {
-        "last_updated": "2026-12-29T12:21:50.120862+08:00",
+        "last_updated": "2026-12-31T14:19:03.205062+08:00",
         "name": "最新公告_zh-tw.json",
-        "sha256": "5740513e82599cf632a4086f7a5bd2aa3f1efab93e026d05451f72d8bb8d59ee",
-        "version": "5740513e82599cf632a4086f7a5bd2aa3f1efab93e026d05451f72d8bb8d59ee"
+        "sha256": "3793e3dab0ff8707a416d244401008f5d687402e4e6f192035096c3c0b951440",
+        "version": "3793e3dab0ff8707a416d244401008f5d687402e4e6f192035096c3c0b951440"
       },
       {
         "last_updated": "2026-11-05T10:17:23.833990+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31T12:13:32.417328+08:00"
+  "last_updated": "2026-12-31T14:19:03.205062+08:00"
 }
