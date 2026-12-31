@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-31T10:15:05.585322+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "announcements.json",
-        "sha256": "be2a826f63fe6ee7af06302bea0cb4bded4381bc60917b6c58c783ca20006b53",
-        "version": "be2a826f63fe6ee7af06302bea0cb4bded4381bc60917b6c58c783ca20006b53"
+        "sha256": "0f62bef3d780167f9a4b8857bb2db4f750b2a8acf8aeedbb1f8de16703b0982c",
+        "version": "0f62bef3d780167f9a4b8857bb2db4f750b2a8acf8aeedbb1f8de16703b0982c"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-30T18:11:15.700684+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "dining.json",
-        "sha256": "7a32a020dfc6c67be358d5cc0a6cf4d4c7b83d9b2d120363bdc021015d67c673",
-        "version": "7a32a020dfc6c67be358d5cc0a6cf4d4c7b83d9b2d120363bdc021015d67c673"
+        "sha256": "3d406e18c58fe7474276ca512d22c5c28f262108e7b9ad1fb6d92547b5e0a6bd",
+        "version": "3d406e18c58fe7474276ca512d22c5c28f262108e7b9ad1fb6d92547b5e0a6bd"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -572,10 +572,10 @@
     ],
     "announcements/工學院": [
       {
-        "last_updated": "2026-12-19T16:12:48.279386+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "879f31a4d4afffe120055336b84ddc33e03a88145e0e23c20d1d3d7d87b24de2",
-        "version": "879f31a4d4afffe120055336b84ddc33e03a88145e0e23c20d1d3d7d87b24de2"
+        "sha256": "4f4c24df09b8479e002648f4b31e4a9c4f056907e13f4cfa94720cc26cfbc12d",
+        "version": "4f4c24df09b8479e002648f4b31e4a9c4f056907e13f4cfa94720cc26cfbc12d"
       },
       {
         "last_updated": "2026-12-30T20:15:48.333548+08:00",
@@ -864,10 +864,10 @@
         "version": "6ecb1351cb399bbb5d2c7e3e4ed068afe98395573e11b533fcd5ae65f921c4fb"
       },
       {
-        "last_updated": "2026-12-28T12:15:22.520764+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "碩士班最新公告_zh-tw.json",
-        "sha256": "e7f1e4a95ef1de69cb3754a567a5b25f7d07f6a29675898153a996b16dec5b1c",
-        "version": "e7f1e4a95ef1de69cb3754a567a5b25f7d07f6a29675898153a996b16dec5b1c"
+        "sha256": "0117e8b22cbb25c0a9a7be5c152512338dd8223e21189e7fce27469e18c3b53d",
+        "version": "0117e8b22cbb25c0a9a7be5c152512338dd8223e21189e7fce27469e18c3b53d"
       }
     ],
     "announcements/教務處推廣教育中心": [
@@ -1222,10 +1222,10 @@
         "version": "2e2433f4952f0f648f7f533b71ba61691fd3dc0bd495d594dad36f3c05bf229c"
       },
       {
-        "last_updated": "2026-12-30T18:11:15.700684+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "校內徵才_zh-tw.json",
-        "sha256": "8381a9b752b292176ce8f7cbbd7781eb5b60da8060fc160d390feb365dee0f3f",
-        "version": "8381a9b752b292176ce8f7cbbd7781eb5b60da8060fc160d390feb365dee0f3f"
+        "sha256": "f6b095b9d51e608c1e93e01357b7bb2e99642f07dac9a6505efd228fbb209048",
+        "version": "f6b095b9d51e608c1e93e01357b7bb2e99642f07dac9a6505efd228fbb209048"
       },
       {
         "last_updated": "2026-12-30T18:11:15.700684+08:00",
@@ -1884,22 +1884,22 @@
         "version": "996b42264e6d22e676a24911d61f6f72436423a5ff85005b45723e32e877cd09"
       },
       {
-        "last_updated": "2026-12-30T10:14:47.328712+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "學院公告 Announcement_zh-tw.json",
-        "sha256": "f7648743a39e7e4270d968cf58e505b8ae6de40346b3a46935075e8c678f150d",
-        "version": "f7648743a39e7e4270d968cf58e505b8ae6de40346b3a46935075e8c678f150d"
+        "sha256": "0625bf68bb81fd8212666f18bc3801974095b3b2ced88f2c2a8a5938bed51a9c",
+        "version": "0625bf68bb81fd8212666f18bc3801974095b3b2ced88f2c2a8a5938bed51a9c"
       },
       {
-        "last_updated": "2026-12-15T12:16:48.778913+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "學院榮譽榜 Roll of Honor_zh-tw.json",
-        "sha256": "5375d546798ee3cb6554cf51e7eefee94edf426ed4e38d95921b81b68c2ea084",
-        "version": "5375d546798ee3cb6554cf51e7eefee94edf426ed4e38d95921b81b68c2ea084"
+        "sha256": "480fd6096868d426379b65079960c1252373c880d532ec7ec8cd003731a89e75",
+        "version": "480fd6096868d426379b65079960c1252373c880d532ec7ec8cd003731a89e75"
       },
       {
-        "last_updated": "2026-12-30T10:14:47.328712+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "最新消息 News_zh-tw.json",
-        "sha256": "7047c83d1f077ab1222c7d43b5a27f4ec62df893d899e8bb95a00095b2915890",
-        "version": "7047c83d1f077ab1222c7d43b5a27f4ec62df893d899e8bb95a00095b2915890"
+        "sha256": "f5d3b0e21c0395a267acc619f65b241881fe31a31d80d74258ed93aae7dc5d2f",
+        "version": "f5d3b0e21c0395a267acc619f65b241881fe31a31d80d74258ed93aae7dc5d2f"
       },
       {
         "last_updated": "2026-11-17T12:14:12.132623+08:00",
@@ -2552,10 +2552,10 @@
     ],
     "announcements/電機資訊學院電子工程研究所": [
       {
-        "last_updated": "2026-12-15T10:19:42.339378+08:00",
+        "last_updated": "2026-12-31T12:13:32.417328+08:00",
         "name": "一般公告_zh-tw.json",
-        "sha256": "ec206836b021d0c1f011061ba33f342cc78e69329b9808487d7ee1bbd9794067",
-        "version": "ec206836b021d0c1f011061ba33f342cc78e69329b9808487d7ee1bbd9794067"
+        "sha256": "3c0d7599e9376ea2652066062bd66dc43b4891b6f9ad20723afb736785184e1d",
+        "version": "3c0d7599e9376ea2652066062bd66dc43b4891b6f9ad20723afb736785184e1d"
       },
       {
         "last_updated": "2026-11-10T16:17:10.681339+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31T10:15:05.585322+08:00"
+  "last_updated": "2026-12-31T12:13:32.417328+08:00"
 }
