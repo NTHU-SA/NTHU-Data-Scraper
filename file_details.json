@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-31T08:27:28.687570+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "announcements.json",
-        "sha256": "1da8fe18fe8a594f48fabdeb15e4cb01ddcae5d5905558008d5491d2125d258e",
-        "version": "1da8fe18fe8a594f48fabdeb15e4cb01ddcae5d5905558008d5491d2125d258e"
+        "sha256": "be2a826f63fe6ee7af06302bea0cb4bded4381bc60917b6c58c783ca20006b53",
+        "version": "be2a826f63fe6ee7af06302bea0cb4bded4381bc60917b6c58c783ca20006b53"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -90,10 +90,10 @@
         "version": "0aeb980917a470a6d251139b4188f043450f9dc955712318646296be30bf472a"
       },
       {
-        "last_updated": "2026-12-31T00:12:08.456472+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "活動訊息_zh-tw.json",
-        "sha256": "b61e530481f5aca48a55ef9c34ada25e370406ce7573f1f4f622245fa1b80d2b",
-        "version": "b61e530481f5aca48a55ef9c34ada25e370406ce7573f1f4f622245fa1b80d2b"
+        "sha256": "e7069640da3df02a6b680de2f9278b9fb288bde8769ed8ebf435d04f10968c9a",
+        "version": "e7069640da3df02a6b680de2f9278b9fb288bde8769ed8ebf435d04f10968c9a"
       },
       {
         "last_updated": "2026-12-22T00:11:58.284977+08:00",
@@ -764,10 +764,10 @@
         "version": "1d247a95785987d34aab6c2c16460db00fe8cc869c34846f4be35f664ad1a261"
       },
       {
-        "last_updated": "2026-12-22T10:14:46.443367+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "工工榮譽榜_zh-tw.json",
-        "sha256": "706f17d93c6b7795eb691be354bba4677c1dd48aa7f6571f8dca7a7959fc74f4",
-        "version": "706f17d93c6b7795eb691be354bba4677c1dd48aa7f6571f8dca7a7959fc74f4"
+        "sha256": "a8d0464b9226bd0b6d357709c43782786e2c6d6ac4833515e5da5d7280ecc8b8",
+        "version": "a8d0464b9226bd0b6d357709c43782786e2c6d6ac4833515e5da5d7280ecc8b8"
       },
       {
         "last_updated": "2026-12-09T16:18:48.568239+08:00",
@@ -1210,10 +1210,10 @@
         "version": "60778009cec7314b82c62efed5bf482fcc824b9d7e3faea0bf2f1bba5cff9103"
       },
       {
-        "last_updated": "2026-12-24T08:27:09.278606+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "學術活動_zh-tw.json",
-        "sha256": "1f83573062c34bf8b9efb61ba9ecea4be202b6d35584198f0e49ef71658a2a47",
-        "version": "1f83573062c34bf8b9efb61ba9ecea4be202b6d35584198f0e49ef71658a2a47"
+        "sha256": "e304762cf51ac282bc3ecb70801a79f3c7bbb007fb556a4aa064bd9191fc097b",
+        "version": "e304762cf51ac282bc3ecb70801a79f3c7bbb007fb556a4aa064bd9191fc097b"
       },
       {
         "last_updated": "2026-12-30T18:11:15.700684+08:00",
@@ -2348,10 +2348,10 @@
         "version": "fbf2c80f8e769c904bdac26071ef484a2c999a3d5230fa670771e3f89aff93a8"
       },
       {
-        "last_updated": "2026-12-28T14:26:26.801077+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "最新消息_zh-tw.json",
-        "sha256": "ec702c7fa4788b84fe9253c946e32a6732e2283f097f434528a44b67f988b8c0",
-        "version": "ec702c7fa4788b84fe9253c946e32a6732e2283f097f434528a44b67f988b8c0"
+        "sha256": "ee8b69040c54044273da0f8f3d09f73c250a1988992f91dfa4e3a641bb45ccf1",
+        "version": "ee8b69040c54044273da0f8f3d09f73c250a1988992f91dfa4e3a641bb45ccf1"
       }
     ],
     "announcements/總務處南大校區 總務行政組": [
@@ -2992,10 +2992,10 @@
     ],
     "libraries": [
       {
-        "last_updated": "2026-12-09T14:23:48.978899+08:00",
+        "last_updated": "2026-12-31T10:15:05.585322+08:00",
         "name": "calendars.json",
-        "sha256": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4",
-        "version": "ba6e2e5a0fd4b1eb9f5448f61b251b04db4cc294174b2914464c138bd9432db4"
+        "sha256": "cbfde6942d0b142675a0c1c5637c91da0854b0e67e2a650068928f4100b08a73",
+        "version": "cbfde6942d0b142675a0c1c5637c91da0854b0e67e2a650068928f4100b08a73"
       },
       {
         "last_updated": "2026-12-31T00:12:08.456472+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31T08:27:28.687570+08:00"
+  "last_updated": "2026-12-31T10:15:05.585322+08:00"
 }
