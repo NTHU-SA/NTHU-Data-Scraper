@@ -8136,7 +8136,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 40,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8192,7 +8192,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 40,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8248,7 +8248,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 59,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8308,7 +8308,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 64,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8368,7 +8368,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 62,
+    "capacity": 45,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8436,7 +8436,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 66,
+    "capacity": 45,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8504,7 +8504,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 62,
+    "capacity": 61,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8624,7 +8624,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 56,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8684,7 +8684,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": 59,
+    "capacity": 55,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -8813,7 +8813,7 @@
     "id": "11520CHEM222001",
     "chinese_title": "有機化學二",
     "english_title": "Organic Chemistry (II)",
-    "note": "本課程上150分鐘，其餘時間由教授彈性運用。",
+    "note": "本課程上滿四堂課。",
     "limit_note": "限化學系,理學院學士班",
     "object": "",
     "ge_type": "",
@@ -20729,7 +20729,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": 75,
+    "capacity": 111,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -27988,7 +27988,8 @@
     ],
     "expertises": [],
     "programs": [
-      "(跨領域)創新創業學分學程"
+      "(跨領域)創新創業學分學程",
+      "(跨領域)金融科技與區塊鏈學分學程"
     ],
     "curriculum_requirements": [],
     "prerequisite_text": "",
@@ -41979,7 +41980,7 @@
     ],
     "meetings": [
       {
-        "classroom": "ESS工科 501",
+        "classroom": "LTM綠能201",
         "time": "W3W4F3F4",
         "time_codes": [
           "W3",
@@ -50555,7 +50556,7 @@
     "id": "11520FL  405500",
     "chinese_title": "中級西班牙語會話二",
     "english_title": "Intermediate Spanish Conversation II",
-    "note": "",
+    "note": "X-Class",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -80694,7 +80695,7 @@
     "id": "11520JANT620000",
     "chinese_title": "跨領域藝術專題",
     "english_title": "Special Seminar on Interdisciplinary Arts",
-    "note": "合授教師:宮保睿",
+    "note": "",
     "limit_note": "科藝所碩士班1年級2年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -80719,12 +80720,12 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "柯宜均",
-        "name_en": "KO, YI-CHUN"
+        "name_zh": "宮保睿",
+        "name_en": "PAO-JUI PAUL GONG"
       },
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "柯宜均",
+        "name_en": "KO, YI-CHUN"
       },
       {
         "name_zh": "邱誌勇",
@@ -81090,7 +81091,7 @@
     "id": "11520JITA111300",
     "chinese_title": "生物藝術概論",
     "english_title": "Introduction of BioArt",
-    "note": "教師：宮保睿(聘任中)",
+    "note": "",
     "limit_note": "藝術學院學士班大學部1年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -81115,8 +81116,8 @@
     "language_code": "en",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "宮保睿",
+        "name_en": "PAO-JUI PAUL GONG"
       }
     ],
     "meetings": [
@@ -81401,7 +81402,7 @@
     "id": "11520JITA231600",
     "chinese_title": "生命科學與創作實踐",
     "english_title": "Life Sciences and Creative Practices",
-    "note": "授課老師：宮保睿(聘任中)",
+    "note": "",
     "limit_note": "藝術學院學士班大學部2年級優先，第3次選課起開放全校修習",
     "object": "",
     "ge_type": "",
@@ -81426,8 +81427,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "聘任中",
-        "name_en": null
+        "name_zh": "宮保睿",
+        "name_en": "PAO-JUI PAUL GONG"
       }
     ],
     "meetings": [
@@ -82751,8 +82752,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "授課教師",
-        "name_en": null
+        "name_zh": "張善昕",
+        "name_en": "CHANG, SHAN-HSIN"
       }
     ],
     "meetings": [
@@ -83789,8 +83790,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "授課教師",
-        "name_en": null
+        "name_zh": "沈雕龍",
+        "name_en": "SHEN, DIAU-LONG"
       }
     ],
     "meetings": [
@@ -84390,8 +84391,8 @@
     "language_code": "zh",
     "lecturers": [
       {
-        "name_zh": "授課教師",
-        "name_en": null
+        "name_zh": "莊效文",
+        "name_en": "CHUANG, SHIAW-WEN"
       }
     ],
     "meetings": [
@@ -85149,6 +85150,51 @@
     "parsing_issues": []
   },
   {
+    "id": "11520JMU 501100",
+    "chinese_title": "西洋音樂史專題研究",
+    "english_title": "A History of Western Music",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "JMU",
+    "course_number": "501100",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 2,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "沈雕龍",
+        "name_en": "SHEN, DIAU-LONG"
+      }
+    ],
+    "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [
+      {
+        "target": "音樂系115M",
+        "requirement": "必修"
+      }
+    ],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
     "id": "11520JMU 501700",
     "chinese_title": "客家山歌與八音研究二",
     "english_title": "Research on Hakka Mountain Songs & Hakka Ba-Yin (Eight Sounds) II",
@@ -85592,8 +85638,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 2,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 20,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -85673,6 +85719,105 @@
     "parsing_issues": []
   },
   {
+    "id": "11520JMU 506700",
+    "chinese_title": "歌劇研究方法導論",
+    "english_title": "Introduction to Methods of Opera Research",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "JMU",
+    "course_number": "506700",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 2,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "en",
+    "lecturers": [
+      {
+        "name_zh": "黃東漢",
+        "name_en": "HUANG,TON-HAN"
+      }
+    ],
+    "meetings": [
+      {
+        "classroom": "NANDA南6A102",
+        "time": "F7F8",
+        "time_codes": [
+          "F7",
+          "F8"
+        ]
+      }
+    ],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [
+      {
+        "target": "音樂系115M",
+        "requirement": "選修"
+      }
+    ],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
+    "id": "11520JMU 507400",
+    "chinese_title": "認識「序列主義」",
+    "english_title": "Understanding Serialism",
+    "note": "",
+    "limit_note": "",
+    "object": "",
+    "ge_type": "",
+    "ge_category": "",
+    "no_extra_selection": "",
+    "semester_code": "11520",
+    "department_code": "JMU",
+    "course_number": "507400",
+    "department_name": null,
+    "college_name": null,
+    "course_level_code": null,
+    "course_level": null,
+    "remote_teaching": null,
+    "credits": 3,
+    "capacity": null,
+    "capacity_unlimited": true,
+    "enrolled_count": null,
+    "enrollment_after_selection": null,
+    "enrollment_after_withdrawal": null,
+    "reserved_for_freshmen": 0,
+    "is_cancelled": false,
+    "language_code": "zh",
+    "lecturers": [
+      {
+        "name_zh": "沈雕龍",
+        "name_en": "SHEN, DIAU-LONG"
+      }
+    ],
+    "meetings": [],
+    "expertises": [],
+    "programs": [],
+    "curriculum_requirements": [
+      {
+        "target": "音樂系115M",
+        "requirement": "選修"
+      }
+    ],
+    "prerequisite_text": "",
+    "parsing_issues": []
+  },
+  {
     "id": "11520JMU 507500",
     "chinese_title": "主修進階",
     "english_title": "Advanced Major",
@@ -85736,8 +85881,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 2,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 16,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -94858,7 +95003,7 @@
     "id": "11520KHCT402500",
     "chinese_title": "華德福教育韻律與肢體藝術",
     "english_title": "The Art of Rhythm and Movement in Waldorf Education",
-    "note": "",
+    "note": "教師:板垣史織",
     "limit_note": "",
     "object": "",
     "ge_type": "",
@@ -96181,8 +96326,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 29,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -96197,7 +96342,7 @@
     ],
     "meetings": [
       {
-        "classroom": "GEN II綜二409",
+        "classroom": "GEN II綜二410",
         "time": "T7T8T9",
         "time_codes": [
           "T7",
@@ -96481,7 +96626,7 @@
     ],
     "meetings": [
       {
-        "classroom": "GEN II綜二409",
+        "classroom": "GEN II綜二410",
         "time": "TnT5T6",
         "time_codes": [
           "Tn",
@@ -96638,8 +96783,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 29,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -96709,7 +96854,7 @@
     ],
     "meetings": [
       {
-        "classroom": "GEN II綜二410",
+        "classroom": "GEN II綜二409",
         "time": "T5T6T7",
         "time_codes": [
           "T5",
@@ -101457,7 +101602,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": 10,
+    "capacity": 30,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -102498,7 +102643,7 @@
     "chinese_title": "聽覺障礙",
     "english_title": "Hearing Impairment",
     "note": "系專業基礎課程",
-    "limit_note": "特教系優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -102552,7 +102697,7 @@
     "chinese_title": "溝通障礙",
     "english_title": "Communication Disorders",
     "note": "系專業基礎課程",
-    "limit_note": "特教系優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -103223,7 +103368,7 @@
     "chinese_title": "數學資優教育",
     "english_title": "Mathematics Education for Gifted Students",
     "note": "國小資優組特需調整科目，二三年級合開",
-    "limit_note": "特教系優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -103281,7 +103426,7 @@
     "chinese_title": "正向心理與領導",
     "english_title": "Positive Psychology and Leadership",
     "note": "國小資優組特需調整科目。新聘專任陳彥瑋助理教授開課。",
-    "limit_note": "特教系優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -103611,7 +103756,7 @@
     "chinese_title": "教學科技與運用",
     "english_title": "Instructional Technology and Application",
     "note": "國小階段一般專業選修。新聘專任陳彥瑋助理教授開課。特教師資類科得採計為教學媒體與運用",
-    "limit_note": "特教系優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -103832,7 +103977,7 @@
     "chinese_title": "溝通障礙專題研究",
     "english_title": "Seminar in Communication Disorders",
     "note": "",
-    "limit_note": "特教系碩士班優先，第3次選課起開放全校修習",
+    "limit_note": "",
     "object": "",
     "ge_type": "",
     "ge_category": "",
@@ -124278,8 +124423,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 2,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 8,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -127986,8 +128131,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 1,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 60,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -146586,7 +146731,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": 24,
+    "capacity": 30,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -157661,8 +157806,8 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": null,
-    "capacity_unlimited": true,
+    "capacity": 70,
+    "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
@@ -157677,7 +157822,7 @@
     ],
     "meetings": [
       {
-        "classroom": "GEN III綜三 834",
+        "classroom": "GEN III綜三 837",
         "time": "T6T7T8",
         "time_codes": [
           "T6",
@@ -158230,7 +158375,7 @@
     "course_level": null,
     "remote_teaching": null,
     "credits": 3,
-    "capacity": 50,
+    "capacity": 45,
     "capacity_unlimited": false,
     "enrolled_count": null,
     "enrollment_after_selection": null,
@@ -158246,7 +158391,7 @@
     ],
     "meetings": [
       {
-        "classroom": "GEN III綜三 837",
+        "classroom": "GEN III綜三 834",
         "time": "T5T6R4",
         "time_codes": [
           "T5",
@@ -167594,7 +167739,7 @@
     "enrollment_after_selection": null,
     "enrollment_after_withdrawal": null,
     "reserved_for_freshmen": 0,
-    "is_cancelled": false,
+    "is_cancelled": true,
     "language_code": "en",
     "lecturers": [
       {
