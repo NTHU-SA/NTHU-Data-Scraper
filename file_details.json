@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2026-12-31T14:19:03.205062+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "announcements.json",
-        "sha256": "10110d2af7dd7489caeae323231c3ad8d7d9cff6941b6eefd03d4c3c50304475",
-        "version": "10110d2af7dd7489caeae323231c3ad8d7d9cff6941b6eefd03d4c3c50304475"
+        "sha256": "56914200e81a5262af4759c2803cf4baeb26a0beddf12a62b0921c3fe9fc5d34",
+        "version": "56914200e81a5262af4759c2803cf4baeb26a0beddf12a62b0921c3fe9fc5d34"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -38,10 +38,10 @@
         "version": "6e7f582330f89a0967b549a5b8b0053907e4af03f3df7ed76b90d60aff6bcd81"
       },
       {
-        "last_updated": "2026-12-31T12:13:32.417328+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "dining.json",
-        "sha256": "3d406e18c58fe7474276ca512d22c5c28f262108e7b9ad1fb6d92547b5e0a6bd",
-        "version": "3d406e18c58fe7474276ca512d22c5c28f262108e7b9ad1fb6d92547b5e0a6bd"
+        "sha256": "cfe156ce853f74f247d88b46476730d28a0c9693ed35a6adf0b657be35d0300b",
+        "version": "cfe156ce853f74f247d88b46476730d28a0c9693ed35a6adf0b657be35d0300b"
       },
       {
         "last_updated": "2026-10-03T01:18:48.470407+08:00",
@@ -784,10 +784,10 @@
     ],
     "announcements/師資培育中心": [
       {
-        "last_updated": "2026-12-31T00:12:08.456472+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "徵才_研習_zh-tw.json",
-        "sha256": "4cfcc7e97da348c0506a082091b284271d4c59a41cfc4db9131b5115bcc40831",
-        "version": "4cfcc7e97da348c0506a082091b284271d4c59a41cfc4db9131b5115bcc40831"
+        "sha256": "f472fe0622f4b662766ae06c256ddb29806cb1bb2e3485ecd8ee2aadbf965815",
+        "version": "f472fe0622f4b662766ae06c256ddb29806cb1bb2e3485ecd8ee2aadbf965815"
       },
       {
         "last_updated": "2026-12-31T00:12:08.456472+08:00",
@@ -1118,10 +1118,10 @@
         "version": "13b760e5a713f9eadd3b8719ea5acdc8a62b4faa544533750a09c4ced750d18c"
       },
       {
-        "last_updated": "2026-12-08T12:13:54.575086+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "系所公告_zh-tw.json",
-        "sha256": "6019bb1e2dba1369643067886db51ee47fee789e2a028d3cc0f4a84f2b5a142d",
-        "version": "6019bb1e2dba1369643067886db51ee47fee789e2a028d3cc0f4a84f2b5a142d"
+        "sha256": "129a471cac38ece9e1c9dba8689152ecb4e765490b15a13d12a128ddcbf1c468",
+        "version": "129a471cac38ece9e1c9dba8689152ecb4e765490b15a13d12a128ddcbf1c468"
       },
       {
         "last_updated": "2026-11-05T14:20:19.076475+08:00",
@@ -1130,10 +1130,10 @@
         "version": "4117feeb1b9f8f8911872362e3ee4c232945fb938ae220d36bf2a5b6c3c12233"
       },
       {
-        "last_updated": "2026-12-30T16:14:57.864001+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "資格考及學位考試_zh-tw.json",
-        "sha256": "982c01653e134363bcdf8074b17f7cb358b58e3cda258356738f2ee841de2b11",
-        "version": "982c01653e134363bcdf8074b17f7cb358b58e3cda258356738f2ee841de2b11"
+        "sha256": "7922d625429b788c208b768a73ed66c4b4985b2623f6a07601176c340c638db9",
+        "version": "7922d625429b788c208b768a73ed66c4b4985b2623f6a07601176c340c638db9"
       }
     ],
     "announcements/教務處金門教育中心": [
@@ -1884,22 +1884,22 @@
         "version": "996b42264e6d22e676a24911d61f6f72436423a5ff85005b45723e32e877cd09"
       },
       {
-        "last_updated": "2026-12-31T12:13:32.417328+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "學院公告 Announcement_zh-tw.json",
-        "sha256": "0625bf68bb81fd8212666f18bc3801974095b3b2ced88f2c2a8a5938bed51a9c",
-        "version": "0625bf68bb81fd8212666f18bc3801974095b3b2ced88f2c2a8a5938bed51a9c"
+        "sha256": "7c9858688df012a904d0f991422eb2a55808b0eac83411f76d3dabb5d3d119b1",
+        "version": "7c9858688df012a904d0f991422eb2a55808b0eac83411f76d3dabb5d3d119b1"
       },
       {
-        "last_updated": "2026-12-31T12:13:32.417328+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "學院榮譽榜 Roll of Honor_zh-tw.json",
-        "sha256": "480fd6096868d426379b65079960c1252373c880d532ec7ec8cd003731a89e75",
-        "version": "480fd6096868d426379b65079960c1252373c880d532ec7ec8cd003731a89e75"
+        "sha256": "0c41131dad2908cb951beff62c08cbed0bc39744217a6fcede0842ccc4c3f5bb",
+        "version": "0c41131dad2908cb951beff62c08cbed0bc39744217a6fcede0842ccc4c3f5bb"
       },
       {
-        "last_updated": "2026-12-31T12:13:32.417328+08:00",
+        "last_updated": "2026-12-31T16:15:10.986742+08:00",
         "name": "最新消息 News_zh-tw.json",
-        "sha256": "f5d3b0e21c0395a267acc619f65b241881fe31a31d80d74258ed93aae7dc5d2f",
-        "version": "f5d3b0e21c0395a267acc619f65b241881fe31a31d80d74258ed93aae7dc5d2f"
+        "sha256": "d5d2259c30dc96f47086bc37c4aaf2ebcd261ba2ebd4bb47fb1545a39beb154b",
+        "version": "d5d2259c30dc96f47086bc37c4aaf2ebcd261ba2ebd4bb47fb1545a39beb154b"
       },
       {
         "last_updated": "2026-11-17T12:14:12.132623+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2026-12-31T14:19:03.205062+08:00"
+  "last_updated": "2026-12-31T16:15:10.986742+08:00"
 }
