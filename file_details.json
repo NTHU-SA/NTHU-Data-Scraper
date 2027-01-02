@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2027-01-01T00:12:48.768278+08:00",
+        "last_updated": "2027-01-02T14:16:24.388615+08:00",
         "name": "announcements.json",
-        "sha256": "f8fa76ed36e3fe7278e73d6478b8434bbeea8816023483b85ab2f962123197ee",
-        "version": "f8fa76ed36e3fe7278e73d6478b8434bbeea8816023483b85ab2f962123197ee"
+        "sha256": "a80a6264fbc7572790e1aaa69887a1c39da6a5152e2fe717b9f1120308556ee7",
+        "version": "a80a6264fbc7572790e1aaa69887a1c39da6a5152e2fe717b9f1120308556ee7"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2544,10 +2544,10 @@
         "version": "79816ccf3415cf323424c9a66a902e0bea676fafc26039dabf927c5b902c67a9"
       },
       {
-        "last_updated": "2026-10-01T14:34:46.588600+08:00",
+        "last_updated": "2027-01-02T14:16:24.388615+08:00",
         "name": "碩班公告_zh-tw.json",
-        "sha256": "975532b116c53ea2b11075b7066c9c7e1a817bee093128a25a91e33c5e31ee3e",
-        "version": "975532b116c53ea2b11075b7066c9c7e1a817bee093128a25a91e33c5e31ee3e"
+        "sha256": "e95b2c7a7d9e69287e18123dba7ad62c5e30224fb47747d2bfa6236963a1ff7c",
+        "version": "e95b2c7a7d9e69287e18123dba7ad62c5e30224fb47747d2bfa6236963a1ff7c"
       }
     ],
     "announcements/電機資訊學院電子工程研究所": [
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2027-01-01T06:10:26.216865+08:00"
+  "last_updated": "2027-01-02T14:16:24.388615+08:00"
 }
