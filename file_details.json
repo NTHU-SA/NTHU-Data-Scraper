@@ -2,10 +2,10 @@
   "file_details": {
     "/": [
       {
-        "last_updated": "2027-01-02T14:16:24.388615+08:00",
+        "last_updated": "2027-01-02T16:13:20.586660+08:00",
         "name": "announcements.json",
-        "sha256": "a80a6264fbc7572790e1aaa69887a1c39da6a5152e2fe717b9f1120308556ee7",
-        "version": "a80a6264fbc7572790e1aaa69887a1c39da6a5152e2fe717b9f1120308556ee7"
+        "sha256": "2eaefaaa26583678d2cd57ec565fb35d45d6120d063e6fbc35b60202c50d2194",
+        "version": "2eaefaaa26583678d2cd57ec565fb35d45d6120d063e6fbc35b60202c50d2194"
       },
       {
         "last_updated": "2026-10-03T03:34:39.239957+08:00",
@@ -2496,10 +2496,10 @@
         "version": "3034992a33aa61790e7d27d7d5e7dc9b7c25a24519f4be4a23fb3c34a5adcf57"
       },
       {
-        "last_updated": "2026-10-01T14:34:46.588600+08:00",
+        "last_updated": "2027-01-02T16:13:20.586660+08:00",
         "name": "博班公告_zh-tw.json",
-        "sha256": "422ad81dc7eb2648d008001321d23b16f7e08343f89d2759a1b3da5e8c9a6454",
-        "version": "422ad81dc7eb2648d008001321d23b16f7e08343f89d2759a1b3da5e8c9a6454"
+        "sha256": "76b46c20adad21bf29aa83d4b7e50b453979cd61d7fbf44d2023e679387cef92",
+        "version": "76b46c20adad21bf29aa83d4b7e50b453979cd61d7fbf44d2023e679387cef92"
       },
       {
         "last_updated": "2026-09-27T22:24:37.491896+08:00",
@@ -3051,5 +3051,5 @@
       }
     ]
   },
-  "last_updated": "2027-01-02T14:16:24.388615+08:00"
+  "last_updated": "2027-01-02T16:13:20.586660+08:00"
 }
